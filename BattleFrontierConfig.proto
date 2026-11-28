@@ -1,0 +1,108 @@
+syntax = "proto3";
+
+package er;
+
+import "SpeciesEnum.proto";
+import "MoveEnum.proto";
+import "TrainerList.proto";
+import "AbilityEnum.proto";
+import "ItemEnum.proto";
+import "Types.proto";
+
+option java_package = "er.proto";
+option java_multiple_files = true;
+
+// The Battle Frontier's trainers and facilities. tools/codegen's BattleFrontierConfigGenerator turns
+// this into the Frontier trainer list (gBattleFrontierTrainers and its FRONTIER_TRAINER_ IDs), the
+// trainers' Pokemon pools, the trainers met at each point of a win streak, which facilities are open,
+// the Frontier Brains' teams and the Battle Factory's rentals. The Pokemon sets themselves are in
+// BattleFrontierList.textproto.
+
+// The sets a trainer (or the Battle Factory) picks from: every Frontier set of the species listed and
+// of the species with one of the types listed. A pool with neither picks from every set.
+message BattleFrontierPool {
+  // gBattleFrontierPool_<id> in C, e.g. "SWIMMER_M_1"
+  string id = 1;
+  repeated SpeciesEnum species = 2;
+  repeated Type type = 3;
+}
+
+message BattleFrontierTrainer {
+  // FRONTIER_TRAINER_ constant; the trainers are numbered in the order they are listed
+  string id = 1;
+  // FACILITY_CLASS_ constant (include/constants/trainers.h): picture, class name and overworld sprite
+  string facility_class = 2;
+  string name = 3;
+  // Six easy chat words each: EC_WORD_I_AM, EC_MOVE2(STRUGGLE), EC_POKEMON_NATIONAL(PIKACHU), EC_EMPTY_WORD...
+  repeated string speech_before = 4;
+  repeated string speech_win = 5;
+  repeated string speech_lose = 6;
+  // a pool's id; none picks from every set
+  string pool = 7;
+}
+
+// The trainers met in one challenge (seven battles) of a win streak, as ranges of the trainer list.
+message BattleFrontierStreak {
+  // battles 1 to 6
+  string first = 1;
+  string last = 2;
+  // the 7th battle, usually from tougher trainers
+  string last_battle_first = 3;
+  string last_battle_last = 4;
+}
+
+// One of a Frontier Brain's Pokemon
+message BattleFrontierBrainMon {
+  SpeciesEnum species = 1;
+  ItemEnum item = 2;
+  // one of the species' abilities; none leaves it to chance
+  AbilityEnum ability = 3;
+  Nature nature = 4;
+  // the IV of every stat, 0-31
+  int32 iv = 5;
+  int32 hp_ev = 6;
+  int32 atk_ev = 7;
+  int32 def_ev = 8;
+  int32 spatk_ev = 9;
+  int32 spdef_ev = 10;
+  int32 spe_ev = 11;
+  repeated MoveEnum move = 12;
+  // Hidden Power and Secret Power's type; none leaves it to chance
+  optional Type hp_type = 13;
+}
+
+message BattleFrontierFacility {
+  enum Kind {
+    TOWER = 0;
+    DOME = 1;
+    PALACE = 2;
+    ARENA = 3;
+    FACTORY = 4;
+    PIKE = 5;
+    PYRAMID = 6;
+  }
+  Kind kind = 1;
+  // a closed facility's attendants turn players away
+  bool closed = 2;
+  // the Brain's team for the Silver Symbol and for the Gold Symbol: three Pokemon each
+  repeated BattleFrontierBrainMon silver = 3;
+  repeated BattleFrontierBrainMon gold = 4;
+}
+
+// The Battle Factory's rentals, and its trainers' Pokemon, in one challenge of a win streak
+message BattleFactoryRound {
+  // a pool's id; none picks from every set
+  string pool = 1;
+  // for players who have rented many times (GetNumPastRentalsRank); none uses `pool`
+  string experienced_pool = 2;
+}
+
+message BattleFrontierConfig {
+  repeated BattleFrontierPool pool = 1;
+  repeated BattleFrontierTrainer trainer = 2;
+  // challenge 1, 2, ...: the last is used for every challenge after it
+  repeated BattleFrontierStreak streak = 3;
+  repeated BattleFrontierFacility facility = 4;
+  // challenge 1, 2, ...: the last is used for every challenge after it
+  repeated BattleFactoryRound factory_round = 5;
+}
