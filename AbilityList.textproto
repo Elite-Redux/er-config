@@ -6005,8 +6005,8 @@ ability {
   description: "Infiltrator + Competitive."
 }
 ability {
-  id: ABILITY_REAPERS_EMBARCE
-  name: "Reaper's Embarce"
+  id: ABILITY_REAPERS_EMBRACE
+  name: "Reaper's Embrace"
   description: "Tough Claws + Foul Energy."
 }
 ability {
