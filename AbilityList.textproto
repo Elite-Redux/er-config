@@ -6512,7 +6512,7 @@ ability {
 }
 ability {
   id: ABILITY_FAE_DOMAIN
-  name: "Fae Domanin" 
+  name: "Fae Domain" 
   description: "Misty Surge + Aroma Veil"
 }
 ability {
