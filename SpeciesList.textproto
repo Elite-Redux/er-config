@@ -151237,105 +151237,79 @@ species {
       level: 1
       move: MOVE_DISARMING_VOICE
       move: MOVE_LOVELY_BITE
+      move: MOVE_POUNCE
       move: MOVE_PLAY_NICE
-      move: MOVE_COVET
       move: MOVE_SKITTER_SMACK
-      move: MOVE_LEER
+    }
+    level {
+      level: 17
       move: MOVE_DOUBLE_SLAP
-      move: MOVE_BONEMERANG
-      move: MOVE_HEAVY_SLAM
+      move: MOVE_FIRE_FANG
+      move: MOVE_SLAM
       move: MOVE_INCINERATE
-      move: MOVE_COVET
-      move: MOVE_COVET
-      move: MOVE_COVET
+      move: MOVE_BIND
+      move: MOVE_WRAP
+      move: MOVE_LUNGE
       move: MOVE_ARM_THRUST
-      move: MOVE_LEER
+    }
+    level {
+      level: 24
       move: MOVE_BELLY_DRUM
       move: MOVE_ENDEAVOR
       move: MOVE_FAIRY_SPHERES
       move: MOVE_FLAME_TONGUE
-      move: MOVE_LEER
-      move: MOVE_COVET
+    }
+    level {
+      level: 37
+      move: MOVE_WISH
       move: MOVE_SIGNAL_BEAM
       move: MOVE_ROCK_SMASH
-      move: MOVE_LEER
+    }
+    level {
+      level: 46
       move: MOVE_DOUBLE_EDGE
       move: MOVE_PARTY_FAVORS
       move: MOVE_STICKY_WEB
       move: MOVE_NATURAL_GIFT
-      move: MOVE_TEMPER_FLARE
-      move: MOVE_POP_MAYHEM
-      move: MOVE_LEER
+      move: MOVE_TEMPER_FLAME
+      move: MOVE_POPPING_MAYHEM
+    }
+    level {
+      level: 51
       move: MOVE_STAR_CRASH
       move: MOVE_BERRY_SMASH
       move: MOVE_STUFF_CHEEKS
-      move: MOVE_LEER
-      move: MOVE_COVET
+    }
+    level {
+      level: 56
+      move: MOVE_BONK
       move: MOVE_OVERHEAT
     }
-    level {
-      level: 15
-      move: MOVE_FIRE_FANG
-      move: MOVE_SLAM
-    }
-    level {
-      level: 24
-      move: MOVE_BONK
-      move: MOVE_DRAIN_PUNCH
-    }
-    level {
-      level: 30
-      move: MOVE_DECORATE
-      move: MOVE_MEGATON_HAMMER
-      move: MOVE_TRANSMUTE
-      move: MOVE_WISH
-    }
-    level {
-      level: 37
-      move: MOVE_COTTON_GUARD
-      move: MOVE_SQUEAKY_HAMMER
-    }
-    level {
-      level: 46
-      move: MOVE_MOLTEN_STRIKE
-      move: MOVE_SUBMISSION
-    }
-    tutor: MOVE_AURA_SPHERE
     tutor: MOVE_BABY_DOLL_EYES
-    tutor: MOVE_BRAVADO
     tutor: MOVE_CHARM
     tutor: MOVE_COVET
     tutor: MOVE_DAZZLING_GLEAM
     tutor: MOVE_DRAINING_KISS
-    tutor: MOVE_ENERGY_WAVE
+    tutor: MOVE_ENERGY_BALL
     tutor: MOVE_FACADE
     tutor: MOVE_FIRE_PUNCH
-    tutor: MOVE_FOCUS_BLAST
-    tutor: MOVE_GIGA_IMPACT
+    tutor: MOVE_FLAME_CHARGE
+    tutor: MOVE_FORCE_PALM
     tutor: MOVE_HEADBUTT
-    tutor: MOVE_HYPER_BEAM
+    tutor: MOVE_HEAT_CRASH
+    tutor: MOVE_HEAT_WAVE
     tutor: MOVE_HYPER_VOICE
+    tutor: MOVE_LEECH_LIFE
     tutor: MOVE_LICK
+    tutor: MOVE_METRONOME
     tutor: MOVE_MISTY_TERRAIN
     tutor: MOVE_MOONBLAST
     tutor: MOVE_NASTY_PLOT
+    tutor: MOVE_NATURE_POWER
     tutor: MOVE_PLAY_ROUGH
+    tutor: MOVE_PIXIE_BEAM
     tutor: MOVE_SEISMIC_TOSS
     tutor: MOVE_SWORDS_DANCE
-    tutor: MOVE_WIDE_GUARD
-    tutor: MOVE_METRONOME
-    tutor: MOVE_SEARING_SHOT
-    tutor: MOVE_LEER
-    tutor: MOVE_RECOVER
-    tutor: MOVE_ENERGY_BALL
-    tutor: MOVE_FLAME_CHARGE
-    tutor: MOVE_FORCE_PALM
-    tutor: MOVE_HEAT_CRASH
-    tutor: MOVE_HEAT_WAVE
-    tutor: MOVE_LEECH_LIFE
-    tutor: MOVE_DOUBLE_KICK
-    tutor: MOVE_NATURE_POWER
-    tutor: MOVE_PIXIE_BEAM
     tutor: MOVE_TERRAIN_PULSE
   }
   visuals {
