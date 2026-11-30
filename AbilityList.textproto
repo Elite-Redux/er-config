@@ -6546,3 +6546,8 @@ ability {
   name: "Snail Shell"
   description: "Gooey + Shell Armor"
 }
+ability{
+  id: ABILITY_MISTY_SHIELD
+  name: "Misty Shield"
+  description: "Reduces 25% damage from opponents and immune to priority while under Misty Terrain."
+}
