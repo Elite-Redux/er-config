@@ -219972,7 +219972,7 @@ species {
   ability: ABILITY_OVERCHARGE
   ability: ABILITY_NEUTRALIZING_FOG
   ability: ABILITY_STORM_DRAIN
-  innate: ABILITY_DRIZZLE
+  innate: ABILITY_DOWNPOUR
   innate: ABILITY_LIGHTNING_BORN
   innate: ABILITY_FLUFFY
   percent_female: 50
