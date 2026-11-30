@@ -190317,17 +190317,17 @@ species {
   form_of: SPECIES_GOODRA
   type: TYPE_DRAGON
   hp: 90
-  atk: 125
-  def: 85
-  spatk: 140
-  spdef: 170
-  spe: 90
-  ability: ABILITY_POISON_ABSORB
-  ability: ABILITY_OVERCOAT
-  ability: ABILITY_DRIZZLE
-  innate: ABILITY_ACIDIC_SLIME
-  innate: ABILITY_SAP_SIPPER
-  innate: ABILITY_SHELL_ARMOR
+  atk: 121
+  def: 109
+  spatk: 134
+  spdef: 175
+  spe: 71
+  ability: ABILITY_RESILIENCE
+  ability: ABILITY_PARENTAL_BOND
+  ability: ABILITY_RAIN_DISH
+  innate: ABILITY_SNAIL_SHELL
+  innate: ABILITY_HYDRATE
+  innate: ABILITY_SELF_REPAIR
   percent_female: 50
   mega {
     from: SPECIES_GOODRA
@@ -190336,19 +190336,22 @@ species {
   visuals {
     icon {
       path: "goodra/mega/icon"
-      palette: 4
+      palette: 1
     }
     front {
       path: "goodra/mega/front"
+      anim: ANIM_V_JUMPS_H_JUMPS
       coords {
         size: 136
-        y_offset: 3
+        y_offset: 0
       }
     }
     back {
       path: "goodra/mega/back"
+      anim: BACK_ANIM_DIP_RIGHT_SIDE
       coords {
-        size: 120
+        size: 136
+        y_offset: 0
       }
     }
     palette: "goodra/mega/normal"
