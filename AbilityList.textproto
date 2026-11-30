@@ -6557,7 +6557,7 @@ ability {
   description: "Cute Charm + Fur Coat"
 }
 ability {
-  id: ABILITY_HARPOON
-  name: "Harpoon"
+  id: ABILITY_PROJECTAIL
+  name: "Projectail"
   description: "Slashing moves become Mega Launcher and don't make contact. 1.3x boosted."
 }
