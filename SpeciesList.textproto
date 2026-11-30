@@ -35432,6 +35432,10 @@ species {
   innate: ABILITY_STALL
   innate: ABILITY_PREDATOR
   percent_female: 50
+  evo {
+    to: SPECIES_KRAKANZER
+    level: 50
+  }
   learnset {
     level {
       level: 1
@@ -160786,6 +160790,153 @@ species {
         frame {
           image: 2
           duration: 20
+        }
+      }
+    }
+  }
+}
+
+species {
+  id: SPECIES_KRAKANZER
+  dex {
+    name: "Krakanzer"
+    category: "Jet"
+    description: "It ensnares its foe with its suction- cupped tentacles before delivering the finishing blow. If the foe turns out to be too strong, it spews ink to escape."
+    national_dex_num: 1224
+    body_color: BODY_COLOR_RED
+    egg_group: WATER_1
+    egg_group_2: WATER_2
+    height: 9
+    weight: 285
+    pokemon_scale: 296
+    trainer_scale: 256
+    pokemon_offset: 3
+  }
+  type: TYPE_WATER
+  type2: TYPE_FIRE
+  hp: 96
+  atk: 71
+  def: 118
+  spatk: 128
+  spdef: 82
+  spe: 53
+  ability: ABILITY_SIGHTING_SYSTEM
+  ability: ABILITY_STATIC
+  ability: ABILITY_LEAD_COAT
+  innate: ABILITY_LIGHTNING_BORN
+  innate: ABILITY_BATTLE_ARMOR
+  percent_female: 50
+  learnset {
+    level {
+      level: 1
+      move: MOVE_BUBBLE_BEAM
+      move: MOVE_FOCUS_ENERGY
+      move: MOVE_LOCK_ON
+      move: MOVE_OCTOLOCK
+      move: MOVE_WATERLOG
+    }
+    level {
+      level: 15
+      move: MOVE_CHILLING_WATER
+      move: MOVE_ROCK_BLAST
+      move: MOVE_SIGNAL_BEAM
+      move: MOVE_RAPID_RIVER
+    }
+    level {
+      level: 24
+      move: MOVE_MUD_BOMB
+      move: MOVE_MUD_SHOT
+      move: MOVE_OCTAZOOKA
+      move: MOVE_SCORCHING_SANDS
+      move: MOVE_SHARPEN
+      move: MOVE_MUD_SLAP
+      move: MOVE_POCKET_SAND
+    }
+    level {
+      level: 30
+      move: MOVE_BULLET_SEED
+      move: MOVE_CAMOUFLAGE
+      move: MOVE_RECOVER
+      move: MOVE_SNIPE_SHOT
+    }
+    level {
+      level: 37
+      move: MOVE_BRINE
+      move: MOVE_SEARING_SHOT
+    }
+    level {
+      level: 46
+      move: MOVE_WRING_OUT
+      move: MOVE_WATER_SPOUT
+    }
+    tutor: MOVE_AQUA_RING
+    tutor: MOVE_AURORA_BEAM
+    tutor: MOVE_BUBBLE
+    tutor: MOVE_CHARGE_BEAM
+    tutor: MOVE_DIVE
+    tutor: MOVE_EARTH_POWER
+    tutor: MOVE_ENERGY_WAVE
+    tutor: MOVE_FIRE_BLAST
+    tutor: MOVE_FLAMETHROWER
+    tutor: MOVE_FLIP_TURN
+    tutor: MOVE_FOCUS_BLAST
+    tutor: MOVE_GUNK_SHOT
+    tutor: MOVE_HYDRO_PUMP
+    tutor: MOVE_ICE_BEAM
+    tutor: MOVE_ICY_WIND
+    tutor: MOVE_LASER_FOCUS
+    tutor: MOVE_LIQUIDATION
+    tutor: MOVE_MIST
+    tutor: MOVE_RAIN_DANCE
+    tutor: MOVE_ROCK_THROW
+    tutor: MOVE_SPIKES
+    tutor: MOVE_SUPERSONIC
+    tutor: MOVE_SURF
+    tutor: MOVE_TOPSY_TURVY
+    tutor: MOVE_WATER_PULSE
+    tutor: MOVE_WHIRLPOOL
+    tutor: MOVE_ICE_WALL
+  }
+  visuals {
+    icon {
+      path: "krakanzer/icon"
+      palette: 3
+    }
+    front {
+      path: "krakanzer/front"
+      anim: ANIM_V_STRETCH
+      coords {
+        size: 136
+        y_offset: 0
+      }
+    }
+    back {
+      path: "krakanzer/back"
+      anim: BACK_ANIM_SHRINK_GROW
+      coords {
+        size: 136
+        y_offset: 0
+      }
+    }
+    palette: "krakanzer/normal"
+    shiny: "krakanzer/shiny"
+    anim {
+      step {
+        frame {
+          image: 1
+          duration: 10
+        }
+        frame {
+          image: 0
+          duration: 10
+        }
+        frame {
+          image: 1
+          duration: 30
+        }
+        frame {
+          image: 0
+          duration: 10
         }
       }
     }
