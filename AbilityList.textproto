@@ -6559,5 +6559,5 @@ ability {
 ability {
   id: ABILITY_PROJECTAIL
   name: "Projectail"
-  description: ""Slash moves are Mega Launcher, 1.3x power, no contact."
+  description: "Slash moves are Mega Launcher, 1.3x power, no contact."
 }
