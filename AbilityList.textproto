@@ -6549,7 +6549,7 @@ ability {
 ability{
   id: ABILITY_MISTY_SHIELD
   name: "Misty Shield"
-  description: "Take 25% damage from opponents & immune to priority while under Misty Terrain."
+  description: "25% less damage & priority immunity in Misty Terrain."
 }
 ability {
   id: ABILITY_SNUGGIE
@@ -6559,5 +6559,5 @@ ability {
 ability {
   id: ABILITY_PROJECTAIL
   name: "Projectail"
-  description: "Slashing moves become Mega Launcher and don't make contact. 1.3x boosted."
+  description: "Slash moves are Mega Launcher, 1.3x power, no contact."
 }
