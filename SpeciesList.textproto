@@ -151219,19 +151219,18 @@ species {
     weight: 400
   }
   type: TYPE_FAIRY
-  type2: TYPE_FIGHTING
-  hp: 112
-  atk: 82
-  def: 99
-  spatk: 96
-  spdef: 96
-  spe: 65
-  ability: ABILITY_GLADIATOR
-  ability: ABILITY_GOOEY
-  ability: ABILITY_PASTEL_VEIL
+  hp: 143
+  atk: 64
+  def: 82
+  spatk: 94
+  spdef: 93
+  spe: 77
+  ability: ABILITY_MISTY_SHIELD
+  ability: ABILITY_LINGERING_AROMA
+  ability: ABILITY_TECHNICIAN
   innate: ABILITY_SUGAR_RUSH
-  innate: ABILITY_SUPER_SLAMMER
-  innate: ABILITY_READIED_ACTION
+  innate: ABILITY_CUTE_CHARM
+  innate: ABILITY_HEATPROOF
   percent_female: 50
   learnset {
     level {
@@ -151239,41 +151238,66 @@ species {
       move: MOVE_DISARMING_VOICE
       move: MOVE_LOVELY_BITE
       move: MOVE_PLAY_NICE
+      move: MOVE_COVET
+      move: MOVE_SKITTER_SMACK
+      move: MOVE_LEER
+      move: MOVE_DOUBLE_SLAP
+      move: MOVE_BONEMERANG
+      move: MOVE_HEAVY_SLAM
+      move: MOVE_INCINERATE
+      move: MOVE_COVET
+      move: MOVE_COVET
+      move: MOVE_COVET
+      move: MOVE_ARM_THRUST
+      move: MOVE_LEER
+      move: MOVE_BELLY_DRUM
+      move: MOVE_ENDEAVOR
+      move: MOVE_FAIRY_SPHERES
+      move: MOVE_FLAME_TONGUE
+      move: MOVE_LEER
+      move: MOVE_COVET
+      move: MOVE_SIGNAL_BEAM
+      move: MOVE_ROCK_SMASH
+      move: MOVE_LEER
+      move: MOVE_DOUBLE_EDGE
+      move: MOVE_PARTY_FAVORS
+      move: MOVE_STICKY_WEB
+      move: MOVE_NATURAL_GIFT
+      move: MOVE_TEMPER_FLARE
+      move: MOVE_POP_MAYHEM
+      move: MOVE_LEER
+      move: MOVE_STAR_CRASH
+      move: MOVE_BERRY_SMASH
+      move: MOVE_STUFF_CHEEKS
+      move: MOVE_LEER
+      move: MOVE_COVET
+      move: MOVE_OVERHEAT
     }
     level {
-      level: 17
-      move: MOVE_DOUBLE_SLAP
+      level: 15
       move: MOVE_FIRE_FANG
       move: MOVE_SLAM
-      move: MOVE_PARTY_FAVORS
     }
     level {
       level: 24
-      move: MOVE_BELLY_DRUM
       move: MOVE_BONK
       move: MOVE_DRAIN_PUNCH
-      move: MOVE_ENDEAVOR
-      move: MOVE_FAIRY_SPHERES
     }
     level {
-      level: 37
+      level: 30
       move: MOVE_DECORATE
       move: MOVE_MEGATON_HAMMER
       move: MOVE_TRANSMUTE
       move: MOVE_WISH
     }
     level {
-      level: 46
+      level: 37
       move: MOVE_COTTON_GUARD
-      move: MOVE_DOUBLE_EDGE
       move: MOVE_SQUEAKY_HAMMER
-      move: MOVE_STICKY_WEB
     }
     level {
-      level: 51
-      move: MOVE_BERRY_SMASH
+      level: 46
       move: MOVE_MOLTEN_STRIKE
-      move: MOVE_STAR_CRASH
       move: MOVE_SUBMISSION
     }
     tutor: MOVE_AURA_SPHERE
@@ -151300,16 +151324,30 @@ species {
     tutor: MOVE_SWORDS_DANCE
     tutor: MOVE_WIDE_GUARD
     tutor: MOVE_METRONOME
+    tutor: MOVE_SEARING_SHOT
+    tutor: MOVE_LEER
+    tutor: MOVE_RECOVER
+    tutor: MOVE_ENERGY_BALL
+    tutor: MOVE_FLAME_CHARGE
+    tutor: MOVE_FORCE_PALM
+    tutor: MOVE_HEAT_CRASH
+    tutor: MOVE_HEAT_WAVE
+    tutor: MOVE_LEECH_LIFE
+    tutor: MOVE_DOUBLE_KICK
+    tutor: MOVE_NATURE_POWER
+    tutor: MOVE_PIXIE_BEAM
+    tutor: MOVE_TERRAIN_PULSE
   }
   visuals {
     icon {
       path: "lepastry/icon"
-      palette: 4
+      palette: 1
     }
     front {
       path: "lepastry/front"
+      anim: ANIM_V_JUMPS_H_JUMPS
       coords {
-        size: 69
+        size: 136
         y_offset: 1
       }
     }
@@ -151318,6 +151356,7 @@ species {
       anim: BACK_ANIM_H_SLIDE
       coords {
         size: 136
+        y_offset: 0
       }
     }
     palette: "lepastry/normal"
