@@ -8812,6 +8812,10 @@ species {
   innate: ABILITY_EMANATE
   innate: ABILITY_WONDER_SKIN
   percent_female: 50
+  evo {
+    to: SPECIES_ELDUCK
+    level: 50
+  }
   learnset {
     level {
       level: 1
