@@ -151271,7 +151271,7 @@ species {
       move: MOVE_PARTY_FAVORS
       move: MOVE_STICKY_WEB
       move: MOVE_NATURAL_GIFT
-      move: MOVE_TEMPER_FLAME
+      move: MOVE_TEMPER_FLARE
       move: MOVE_POPPING_MAYHEM
     }
     level {
