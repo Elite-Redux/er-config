@@ -6486,12 +6486,12 @@ ability {
 ability {
   id: ABILITY_CRASHOUT
   name: "Crashout"
-  description: "5% chance to use Explosion when hit"
+  description: "15% chance to use Explosion when hit"
 }
 ability {
   id: ABILITY_BEACHBALL
   name: "Beachball"
-  description: "Take 0.5x dmg and +1 Speed when hit by Fighting-types moves."
+  description: "Take 0.5x dmg and +1 Speed when hit by Normal-types moves."
 }
 ability {
   id: ABILITY_PUFFED_OUT
@@ -6549,7 +6549,7 @@ ability {
 ability{
   id: ABILITY_MISTY_SHIELD
   name: "Misty Shield"
-  description: "Reduces 25% damage from opponents and immune to priority while under Misty Terrain."
+  description: "Take 25% damage from opponents & immune to priority while under Misty Terrain."
 }
 ability {
   id: ABILITY_SNUGGIE

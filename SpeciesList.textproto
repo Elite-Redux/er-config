@@ -5770,7 +5770,7 @@ species {
   ability: ABILITY_FLAMING_SOUL
   ability: ABILITY_SPECTRALIZE
   ability: ABILITY_SET_ABLAZE
-  innate: ABILITY_CURSED_BODY
+  innate: ABILITY_FLASH_FIRE
   innate: ABILITY_MAGIC_GUARD
   innate: ABILITY_DROUGHT
   percent_female: 75
@@ -29018,10 +29018,10 @@ species {
   spe: 50
   ability: ABILITY_SUN_DANCE
   ability: ABILITY_SUNS_BOUNTY
-  ability: ABILITY_REGENERATOR
-  innate: ABILITY_OWN_TEMPO
+  ability: ABILITY_RITE_OF_SPRING
+  innate: ABILITY_CUTE_CHARM
   innate: ABILITY_POISON_ABSORB
-  innate: ABILITY_PIXILATE
+  innate: ABILITY_PICKUP
   percent_female: 50
   learnset {
     level {
@@ -34394,7 +34394,7 @@ species {
   ability: ABILITY_PREDATOR
   innate: ABILITY_GUTS
   innate: ABILITY_QUICK_FEET
-  innate: ABILITY_FUR_COAT
+  innate: ABILITY_PRESSURE
   percent_female: 50
   evo {
     to: SPECIES_URSALUNA
@@ -82499,12 +82499,12 @@ species {
   spatk: 80
   spdef: 63
   spe: 116
-  ability: ABILITY_ADRENALINE_RUSH
+  ability: ABILITY_VIOLENT_RUSH
   ability: ABILITY_IMPULSE
-  ability: ABILITY_MOMENTUM
-  innate: ABILITY_RECKLESS
-  innate: ABILITY_SPEED_FORCE
+  ability: ABILITY_ELUDE
+  innate: ABILITY_SLIPSTREAM
   innate: ABILITY_MOTOR_DRIVE
+  innate: ABILITY_SAP_SIPPER
   percent_female: 50
   learnset {
     level {
@@ -86377,12 +86377,12 @@ species {
   spatk: 110
   spdef: 80
   spe: 90
-  ability: ABILITY_SOLAR_POWER
+  ability: ABILITY_RIVALRY
   ability: ABILITY_DANCER
   ability: ABILITY_ABSORBANT
-  innate: ABILITY_CHLOROPHYLL
+  innate: ABILITY_OWN_TEMPO
   innate: ABILITY_PASTEL_VEIL
-  innate: ABILITY_CUTE_CHARM
+  innate: ABILITY_PIXILATE
   percent_female: 100
   no_flip: true
   learnset {
@@ -98248,8 +98248,8 @@ species {
   spe: 80
   ability: ABILITY_JUSTIFIED
   ability: ABILITY_GIANT_WINGS
-  ability: ABILITY_GALE_WINGS
-  innate: ABILITY_FLOCK
+  ability: ABILITY_ADRENALINE_RUSH
+  innate: ABILITY_STEADFAST
   innate: ABILITY_DEFIANT
   innate: ABILITY_BIG_PECKS
   percent_female: 0
@@ -104068,17 +104068,17 @@ species {
   }
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   learnset {
@@ -109924,12 +109924,12 @@ species {
   spatk: 110
   spdef: 135
   spe: 80
-  ability: ABILITY_POISON_HEAL
-  ability: ABILITY_GOOEY
+  ability: ABILITY_HYDRATE
+  ability: ABILITY_WONDER_SKIN
   ability: ABILITY_DRIZZLE
-  innate: ABILITY_ADAPTABILITY
+  innate: ABILITY_GOOEY
   innate: ABILITY_SAP_SIPPER
-  innate: ABILITY_HYDRATE
+  innate: ABILITY_POISON_HEAL
   percent_female: 50
   learnset {
     level {
@@ -124269,7 +124269,7 @@ species {
   ability: ABILITY_MOMENTUM
   ability: ABILITY_DUAL_WIELD
   innate: ABILITY_TORRENT
-  innate: ABILITY_OPPORTUNIST
+  innate: ABILITY_SNIPER
   innate: ABILITY_SNIPER
   percent_female: 12.5
   learnset {
@@ -137403,7 +137403,7 @@ species {
     trainer_scale: 255
   }
   type: TYPE_FAIRY
-  hp: 57
+  hp: 77
   atk: 80
   def: 115
   spatk: 50
@@ -172678,17 +172678,17 @@ species {
   long_name: "Vivillon Polar"
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   form_shift_of: SPECIES_VIVILLON
@@ -172720,17 +172720,17 @@ species {
   long_name: "Vivillon Tundra"
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   form_shift_of: SPECIES_VIVILLON
@@ -172762,17 +172762,17 @@ species {
   long_name: "Vivillon Continental"
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   form_shift_of: SPECIES_VIVILLON
@@ -172805,17 +172805,17 @@ species {
   long_name: "Vivillon Gardens"
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   form_shift_of: SPECIES_VIVILLON
@@ -172848,17 +172848,17 @@ species {
   long_name: "Vivillon Elegant"
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   form_shift_of: SPECIES_VIVILLON
@@ -172890,17 +172890,17 @@ species {
   form_of: SPECIES_VIVILLON
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   uses_learnset: SPECIES_VIVILLON
@@ -172932,17 +172932,17 @@ species {
   form_of: SPECIES_VIVILLON
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   uses_learnset: SPECIES_VIVILLON
@@ -172975,17 +172975,17 @@ species {
   form_of: SPECIES_VIVILLON
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   uses_learnset: SPECIES_VIVILLON
@@ -173017,17 +173017,17 @@ species {
   form_of: SPECIES_VIVILLON
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   uses_learnset: SPECIES_VIVILLON
@@ -173059,17 +173059,17 @@ species {
   long_name: "Vivillon High Plains"
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   form_shift_of: SPECIES_VIVILLON
@@ -173101,17 +173101,17 @@ species {
   form_of: SPECIES_VIVILLON
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   uses_learnset: SPECIES_VIVILLON
@@ -173144,17 +173144,17 @@ species {
   form_of: SPECIES_VIVILLON
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   uses_learnset: SPECIES_VIVILLON
@@ -173187,17 +173187,17 @@ species {
   form_of: SPECIES_VIVILLON
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   uses_learnset: SPECIES_VIVILLON
@@ -173229,17 +173229,17 @@ species {
   form_of: SPECIES_VIVILLON
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   uses_learnset: SPECIES_VIVILLON
@@ -173271,17 +173271,17 @@ species {
   long_name: "Vivillon Sun"
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   form_shift_of: SPECIES_VIVILLON
@@ -173313,17 +173313,17 @@ species {
   form_of: SPECIES_VIVILLON
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   uses_learnset: SPECIES_VIVILLON
@@ -173355,17 +173355,17 @@ species {
   form_of: SPECIES_VIVILLON
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   uses_learnset: SPECIES_VIVILLON
@@ -173397,17 +173397,17 @@ species {
   long_name: "Vivillon Fancy"
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   form_shift_of: SPECIES_VIVILLON
@@ -173440,17 +173440,17 @@ species {
   long_name: "Vivillon Pok\303\251ball"
   type: TYPE_BUG
   type2: TYPE_FLYING
-  hp: 85
+  hp: 95
   atk: 51
-  def: 65
+  def: 75
   spatk: 110
-  spdef: 65
+  spdef: 72
   spe: 109
   ability: ABILITY_MULTISCALE
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_COMPOUND_EYES
   innate: ABILITY_POWDER_BURST
-  innate: ABILITY_COMPOUND_EYES
+  innate: ABILITY_OVERCOAT
   innate: ABILITY_AERIALIST
   percent_female: 50
   form_shift_of: SPECIES_VIVILLON
@@ -202053,15 +202053,15 @@ species {
   form_of: SPECIES_MINIOR
   type: TYPE_WATER
   type2: TYPE_FLYING
-  hp: 120
-  atk: 60
-  def: 70
-  spatk: 70
-  spdef: 80
-  spe: 40
+  hp: 116
+  atk: 40
+  def: 76
+  spatk: 91
+  spdef: 91
+  spe: 26
   ability: ABILITY_PICKUP
   ability: ABILITY_RETRIEVER
-  ability: ABILITY_PERMAFROST_CLONE
+  ability: ABILITY_WONDER_SKIN
   innate: ABILITY_PUFFED_OUT
   innate: ABILITY_VOLT_ABSORB
   innate: ABILITY_INFLATABLE
@@ -202182,12 +202182,12 @@ species {
   form_of: SPECIES_MINIOR
   type: TYPE_WATER
   type2: TYPE_FLYING
-  hp: 120
-  atk: 60
+  hp: 116
+  atk: 40
   def: 65
-  spatk: 90
-  spdef: 105
-  spe: 60
+  spatk: 107
+  spdef: 107
+  spe: 65
   ability: ABILITY_MAGIC_BOUNCE
   ability: ABILITY_CLOUD_NINE
   ability: ABILITY_BLUR
@@ -202515,17 +202515,17 @@ species {
   form_of: SPECIES_AERODACTYL
   type: TYPE_ELECTRIC
   type2: TYPE_BUG
-  hp: 80
+  hp: 100
   atk: 104
-  def: 74
-  spatk: 84
+  def: 84
+  spatk: 54
   spdef: 61
   spe: 112
-  ability: ABILITY_POWER_HORNS
-  ability: ABILITY_STATIC
+  ability: ABILITY_POWER_EDGE
+  ability: ABILITY_SHIELD_DUST
   ability: ABILITY_GENERATOR
   innate: ABILITY_DRAGONFLY
-  innate: ABILITY_OVERCHARGE
+  innate: ABILITY_STATIC
   innate: ABILITY_PRISM_SCALES
   percent_female: 12.5
   tier: 3
@@ -202637,13 +202637,13 @@ species {
   form_of: SPECIES_AERODACTYL
   type: TYPE_ELECTRIC
   type2: TYPE_BUG
-  hp: 80
-  atk: 134
+  hp: 100
+  atk: 64
   def: 89
-  spatk: 94
+  spatk: 144
   spdef: 81
   spe: 137
-  ability: ABILITY_POWER_HORNS
+  ability: ABILITY_MYSTIC_BLADES
   ability: ABILITY_HIGH_TEMPERATURE
   ability: ABILITY_ELECTROMORPHOSIS
   innate: ABILITY_DRAGONFLY
@@ -202799,10 +202799,10 @@ species {
   id: SPECIES_PIKACHU_REDUX
   form_of: SPECIES_PIKACHU
   type: TYPE_FLYING
-  hp: 45
+  hp: 55
   atk: 66
   def: 39
-  spatk: 53
+  spatk: 43
   spdef: 52
   spe: 75
   ability: ABILITY_WIND_RIDER
