@@ -160599,6 +160599,194 @@ species {
     shiny: "plundertow/shiny"
   }
 }
+
+species {
+  id: SPECIES_ELDUCK
+  dex {
+    name: "Elduck"
+    category: "Duck"
+    description: "A Golduck is an adept swimmer. It sometimes joins competitive swimmers in training. It uses psychic powers when its forehead shimmers with light."
+    national_dex_num: 1223
+    hoenn_dex_num: 166
+    body_color: BODY_COLOR_BLUE
+    egg_group: WATER_1
+    egg_group_2: FIELD
+    height: 17
+    weight: 766
+    pokemon_scale: 256
+    trainer_scale: 273
+    pokemon_offset: 1
+    trainer_offset: 1
+  }
+  type: TYPE_WATER
+  type2: TYPE_PSYCHIC
+  hp: 92
+  atk: 62
+  def: 98
+  spatk: 133
+  spdef: 113
+  spe: 102
+  ability: ABILITY_SAGE_POWER
+  ability: ABILITY_SWIFT_SWIM
+  ability: ABILITY_DAMP
+  innate: ABILITY_EMANATE
+  innate: ABILITY_COSMIC_DAZE
+  percent_female: 50
+  learnset {
+    level {
+      level: 1
+      move: MOVE_BUBBLE_BEAM
+      move: MOVE_FURY_SWIPES
+      move: MOVE_SCRATCH
+      move: MOVE_TAIL_WHIP
+      move: MOVE_WATER_SPORT
+    }
+    level {
+      level: 15
+      move: MOVE_AQUA_JET
+      move: MOVE_PSYWAVE
+      move: MOVE_SCREECH
+      move: MOVE_SHARPEN
+    }
+    level {
+      level: 24
+      move: MOVE_HYPNOSIS
+      move: MOVE_MEDITATE
+      move: MOVE_PSYCH_UP
+      move: MOVE_TWIN_BEAM
+      move: MOVE_YAWN
+    }
+    level {
+      level: 30
+      move: MOVE_AMNESIA
+      move: MOVE_CONFUSION
+      move: MOVE_ENCORE
+      move: MOVE_SIGNAL_BEAM
+      move: MOVE_WONDER_ROOM
+    }
+    level {
+      level: 37
+      move: MOVE_BRINE
+      move: MOVE_FUTURE_SIGHT
+      move: MOVE_SCALD
+      move: MOVE_SIMPLE_BEAM
+      move: MOVE_STORED_POWER
+      move: MOVE_WAKE_UP_SLAP
+    }
+    level {
+      level: 46
+      move: MOVE_BARRIER
+      move: MOVE_KINESIS
+      move: MOVE_SYNCHRONOISE
+    }
+    tutor: MOVE_AGILITY
+    tutor: MOVE_AQUA_TAIL
+    tutor: MOVE_AURA_SPHERE
+    tutor: MOVE_AURORA_BEAM
+    tutor: MOVE_BLIZZARD
+    tutor: MOVE_BUBBLE
+    tutor: MOVE_CALM_MIND
+    tutor: MOVE_CLEAR_SKIES
+    tutor: MOVE_CONFUSE_RAY
+    tutor: MOVE_DISABLE
+    tutor: MOVE_DIVE
+    tutor: MOVE_EERIE_SPELL
+    tutor: MOVE_FLASH
+    tutor: MOVE_FLIP_TURN
+    tutor: MOVE_FOCUS_BLAST
+    tutor: MOVE_FORESIGHT
+    tutor: MOVE_GIGA_IMPACT
+    tutor: MOVE_HEAL_BLOCK
+    tutor: MOVE_HYDRO_PUMP
+    tutor: MOVE_HYPER_BEAM
+    tutor: MOVE_ICE_BEAM
+    tutor: MOVE_ICE_PUNCH
+    tutor: MOVE_ICE_WALL
+    tutor: MOVE_ICY_WIND
+    tutor: MOVE_LIFE_DEW
+    tutor: MOVE_LIGHT_SCREEN
+    tutor: MOVE_MIRACLE_EYE
+    tutor: MOVE_NASTY_PLOT
+    tutor: MOVE_PSYBEAM
+    tutor: MOVE_PSYCHIC
+    tutor: MOVE_PSYCHIC_NOISE
+    tutor: MOVE_PSYCHIC_TERRAIN
+    tutor: MOVE_PSYSHOCK
+    tutor: MOVE_RAIN_DANCE
+    tutor: MOVE_SOAK
+    tutor: MOVE_SURF
+    tutor: MOVE_TOPSY_TURVY
+    tutor: MOVE_WATER_PULSE
+    tutor: MOVE_WEATHER_BALL
+    tutor: MOVE_ZEN_HEADBUTT
+    tutor: MOVE_METEOROPATH_BALL
+  }
+  visuals {
+    icon {
+      path: "elduck/icon"
+    }
+    front {
+      path: "elduck/front"
+      anim: ANIM_H_SHAKE_SLOW
+      coords {
+        size: 136
+        y_offset: 2
+      }
+    }
+    back {
+      path: "elduck/back"
+      anim: BACK_ANIM_SHRINK_GROW_VIBRATE
+      coords {
+        size: 136
+        y_offset: 0
+      }
+    }
+    palette: "elduck/normal"
+    shiny: "elduck/shiny"
+    anim {
+      step {
+        frame {
+          image: 0
+          duration: 15
+        }
+        frame {
+          image: 1
+          duration: 20
+        }
+        frame {
+          image: 0
+          duration: 15
+        }
+        frame {
+          image: 1
+          duration: 20
+        }
+        frame {
+          image: 0
+          duration: 15
+        }
+      }
+      step {
+        frame {
+          image: 0
+          duration: 20
+        }
+        frame {
+          image: 2
+          duration: 20
+        }
+        frame {
+          image: 0
+          duration: 20
+        }
+        frame {
+          image: 2
+          duration: 20
+        }
+      }
+    }
+  }
+}
 species {
   id: SPECIES_VENUSAUR_MEGA
   form_of: SPECIES_VENUSAUR
