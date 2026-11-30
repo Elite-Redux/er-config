@@ -151233,7 +151233,6 @@ species {
   innate: ABILITY_HEATPROOF
   percent_female: 50
   learnset {
-learnset {
     level {
       level: 1
       move: MOVE_DISARMING_VOICE
