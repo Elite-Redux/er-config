@@ -6551,3 +6551,8 @@ ability{
   name: "Misty Shield"
   description: "Reduces 25% damage from opponents and immune to priority while under Misty Terrain."
 }
+ability {
+  id: ABILITY_SNUGGIE
+  name: "Snuggie"
+  description: "Cute Charm + Fur Coat"
+}
