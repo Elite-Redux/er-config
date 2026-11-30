@@ -219801,7 +219801,7 @@ species {
   id: SPECIES_BREEZING
   dex {
     name: "Breezing"
-    category: "Poison Gas"
+    category: "Storm Cloud"
     description: "By diluting its toxic gases with a special process, the highest grade of perfume can be extracted. To Weezing, gases emanating from garbage are the ultimate feast."
     national_dex_num: 1081
     body_color: BODY_COLOR_PURPLE
@@ -219847,7 +219847,7 @@ species {
       move: MOVE_SPARK
     }
     level {
-      level: 17
+      level: 15
       move: MOVE_BOUNCE
       move: MOVE_FLOATY_FALL
       move: MOVE_RAPID_RIVER
@@ -219868,7 +219868,7 @@ species {
       move: MOVE_DOUBLE_HIT
     }
     level {
-      level: 37
+      level: 30
       move: MOVE_OUTBURST
       move: MOVE_CHILLING_WATER
       move: MOVE_THUNDER_CAGE
@@ -219877,7 +219877,7 @@ species {
       move: MOVE_PLASMA_PULSE
     }
     level {
-      level: 46
+      level: 37
       move: MOVE_MEMENTO
     }
     tutor: MOVE_ACID_ARMOR
