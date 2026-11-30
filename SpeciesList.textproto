@@ -1396,12 +1396,12 @@ species {
     pokemon_offset: 22
   }
   type: TYPE_BUG
-  hp: 45
-  atk: 30
-  def: 35
-  spatk: 20
-  spdef: 20
-  spe: 45
+  hp: 54
+  atk: 46
+  def: 54
+  spatk: 76
+  spdef: 34
+  spe: 46
   ability: ABILITY_ANTICIPATION
   ability: ABILITY_WEB_SPINNER
   ability: ABILITY_RUN_AWAY
@@ -1413,7 +1413,7 @@ species {
   bp_cost: 2
   evo {
     to: SPECIES_METAPOD
-    level: 7
+    level: 15
   }
   learnset {
     level {
@@ -1518,22 +1518,22 @@ species {
     pokemon_offset: 18
   }
   type: TYPE_BUG
-  hp: 50
-  atk: 20
-  def: 55
-  spatk: 25
-  spdef: 25
+  hp: 67
+  atk: 66
+  def: 107
+  spatk: 66
+  spdef: 76
   spe: 30
   ability: ABILITY_SHED_SKIN
   ability: ABILITY_SHELL_ARMOR
   ability: ABILITY_FORTITUDE
   innate: ABILITY_SWARM
   innate: ABILITY_SHIELD_DUST
-  innate: ABILITY_OVERCOAT
+  innate: ABILITY_GUARDIAN_COAT
   percent_female: 50
   evo {
     to: SPECIES_BUTTERFREE
-    level: 10
+    level: 31
   }
   learnset {
     level {
@@ -1795,12 +1795,12 @@ species {
   type: TYPE_BUG
   type2: TYPE_POISON
   hp: 40
-  atk: 35
-  def: 30
+  atk: 69
+  def: 55
   spatk: 20
-  spdef: 20
-  spe: 50
-  ability: ABILITY_INFILTRATOR
+  spdef: 60
+  spe: 66
+  ability: ABILITY_POISON_POINT
   ability: ABILITY_WEB_SPINNER
   ability: ABILITY_RUN_AWAY
   innate: ABILITY_SWARM
@@ -1811,7 +1811,7 @@ species {
   bp_cost: 2
   evo {
     to: SPECIES_KAKUNA
-    level: 7
+    level: 15
   }
   learnset {
     level {
@@ -1906,11 +1906,11 @@ species {
   }
   type: TYPE_BUG
   type2: TYPE_POISON
-  hp: 45
-  atk: 25
-  def: 50
-  spatk: 25
-  spdef: 25
+  hp: 67
+  atk: 77
+  def: 99
+  spatk: 77
+  spdef: 57
   spe: 35
   ability: ABILITY_SHED_SKIN
   ability: ABILITY_SHELL_ARMOR
@@ -1921,7 +1921,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_BEEDRILL
-    level: 10
+    level: 31
   }
   learnset {
     level {
@@ -2166,24 +2166,24 @@ species {
   }
   type: TYPE_NORMAL
   type2: TYPE_FLYING
-  hp: 40
+  hp: 62
   atk: 35
-  def: 40
-  spatk: 45
-  spdef: 35
-  spe: 56
+  def: 50
+  spatk: 56
+  spdef: 44
+  spe: 66
   ability: ABILITY_NO_GUARD
-  ability: ABILITY_GUTS
-  ability: ABILITY_BIG_PECKS
+  ability: ABILITY_DETERMINATION
+  ability: ABILITY_DUST_CLOUD
   innate: ABILITY_FLOCK
-  innate: ABILITY_KEEN_EYE
-  innate: ABILITY_DUST_CLOUD
+  innate: ABILITY_RUN_AWAY
+  innate: ABILITY_SIMPLE
   percent_female: 50
   tier: 1
   bp_cost: 3
   evo {
     to: SPECIES_PIDGEOTTO
-    level: 16
+    level: 18
   }
   learnset {
     level {
@@ -2349,17 +2349,17 @@ species {
   }
   type: TYPE_NORMAL
   type2: TYPE_FLYING
-  hp: 63
+  hp: 73
   atk: 70
-  def: 55
-  spatk: 65
+  def: 66
+  spatk: 75
   spdef: 50
   spe: 91
-  ability: ABILITY_MAJESTIC_BIRD
-  ability: ABILITY_DUST_CLOUD
+  ability: ABILITY_DETERMINATION
+  ability: ABILITY_COMPETITIVE
   ability: ABILITY_SPEED_BOOST
   innate: ABILITY_FLOCK
-  innate: ABILITY_KEEN_EYE
+  innate: ABILITY_DUST_CLOUD
   innate: ABILITY_GIANT_WINGS
   percent_female: 50
   evo {
@@ -2493,9 +2493,9 @@ species {
   hp: 83
   atk: 80
   def: 75
-  spatk: 85
+  spatk: 97
   spdef: 70
-  spe: 101
+  spe: 111
   ability: ABILITY_MAJESTIC_BIRD
   ability: ABILITY_DUST_CLOUD
   ability: ABILITY_SPEED_BOOST
@@ -2630,24 +2630,24 @@ species {
     pokemon_offset: 21
   }
   type: TYPE_NORMAL
-  hp: 30
-  atk: 56
-  def: 35
+  hp: 38
+  atk: 73
+  def: 44
   spatk: 25
-  spdef: 35
-  spe: 72
+  spdef: 44
+  spe: 82
   ability: ABILITY_HUSTLE
   ability: ABILITY_NORMALIZE
-  ability: ABILITY_LOOTER
+  ability: ABILITY_QUICK_FEET
   innate: ABILITY_GUTS
-  innate: ABILITY_QUICK_FEET
+  innate: ABILITY_LOOTER
   innate: ABILITY_RUN_AWAY
   percent_female: 50
   tier: 1
   bp_cost: 5
   evo {
     to: SPECIES_RATICATE
-    level: 20
+    level: 16
   }
   learnset {
     level {
@@ -2793,7 +2793,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_RATIKING
-    level: 37
+    level: 45
   }
   learnset {
     level {
@@ -2948,23 +2948,23 @@ species {
   }
   type: TYPE_NORMAL
   type2: TYPE_FLYING
-  hp: 40
-  atk: 60
-  def: 30
+  hp: 54
+  atk: 66
+  def: 44
   spatk: 31
   spdef: 31
-  spe: 70
-  ability: ABILITY_ACCELERATE
-  ability: ABILITY_GALE_WINGS
+  spe: 88
+  ability: ABILITY_ANGER_POINT
+  ability: ABILITY_SCAVENGER
   ability: ABILITY_SNIPER
-  innate: ABILITY_FRISK
-  innate: ABILITY_AMBUSH
-  innate: ABILITY_BIG_PECKS
+  innate: ABILITY_CHEAP_TACTICS
+  innate: ABILITY_DEFIANT
+  innate: ABILITY_FEATHERCOAT
   percent_female: 50
   tier: 4
   evo {
     to: SPECIES_FEAROW
-    level: 24
+    level: 20
   }
   learnset {
     level {
@@ -3309,7 +3309,7 @@ species {
   tier: 1
   evo {
     to: SPECIES_ARBOK
-    level: 22
+    level: 24
   }
   learnset {
     level {
@@ -3475,7 +3475,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_ASUDEM
-    level: 55
+    level: 47
   }
   learnset {
     level {
@@ -158359,8 +158359,8 @@ species {
   id: SPECIES_RATIKING
   dex {
     name: "Ratiking"
-    category: "???"
-    description: "Hi i use this for implementing."
+    category: "King"
+    description: "This Pokemon commands a small army of Rattata. "
     national_dex_num: 1099
     body_color: BODY_COLOR_GREEN
     egg_group: FIELD
@@ -160822,9 +160822,9 @@ species {
   hp: 83
   atk: 80
   def: 95
-  spatk: 130
-  spdef: 80
-  spe: 126
+  spatk: 132
+  spdef: 90
+  spe: 136
   ability: ABILITY_NO_GUARD
   ability: ABILITY_DUST_CLOUD
   ability: ABILITY_SPEED_BOOST
@@ -162706,23 +162706,23 @@ species {
   form_of: SPECIES_RATTATA
   type: TYPE_DARK
   type2: TYPE_NORMAL
-  hp: 30
-  atk: 56
-  def: 35
+  hp: 48
+  atk: 66
+  def: 47
   spatk: 25
-  spdef: 35
-  spe: 72
+  spdef: 47
+  spe: 73
   ability: ABILITY_HUSTLE
   ability: ABILITY_GLUTTONY
-  ability: ABILITY_LOOTER
+  ability: ABILITY_HARVEST
   innate: ABILITY_CHEAP_TACTICS
+  innate: ABILITY_LOOTER
   innate: ABILITY_RUN_AWAY
-  innate: ABILITY_THICK_FAT
   percent_female: 50
   tier: 1
   evo {
     to: SPECIES_RATICATE_ALOLAN
-    level: 20
+    level: 16
   }
   learnset {
     level {
@@ -162843,7 +162843,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_RATFIOSO
-    level: 37
+    level: 45
   }
   learnset {
     level {
@@ -193973,12 +193973,12 @@ species {
   id: SPECIES_RATTATA_REDUX
   form_of: SPECIES_RATTATA
   type: TYPE_POISON
-  hp: 35
-  atk: 66
-  def: 40
+  hp: 44
+  atk: 76
+  def: 54
   spatk: 20
-  spdef: 30
-  spe: 62
+  spdef: 44
+  spe: 68
   ability: ABILITY_HUSTLE
   ability: ABILITY_ANGER_POINT
   ability: ABILITY_LOOTER
@@ -193989,7 +193989,7 @@ species {
   tier: 3
   evo {
     to: SPECIES_RATICATE_REDUX
-    level: 20
+    level: 16
   }
   learnset {
     level {
