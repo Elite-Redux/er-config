@@ -6556,3 +6556,8 @@ ability {
   name: "Snuggie"
   description: "Cute Charm + Fur Coat"
 }
+ability {
+  id: ABILITY_HARPOON
+  name: "Harpoon"
+  description: "Slashing moves become Mega Launcher and don't make contact. 1.3x boosted."
+}
