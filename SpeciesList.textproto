@@ -151272,7 +151272,7 @@ species {
       move: MOVE_STICKY_WEB
       move: MOVE_NATURAL_GIFT
       move: MOVE_TEMPER_FLARE
-      move: MOVE_POPPING_MAYHEM
+      move: MOVE_POP_MAYHEM
     }
     level {
       level: 51
