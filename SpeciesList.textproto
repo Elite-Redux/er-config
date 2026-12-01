@@ -160650,7 +160650,6 @@ species {
     category: "Duck"
     description: "A Golduck is an adept swimmer. It sometimes joins competitive swimmers in training. It uses psychic powers when its forehead shimmers with light."
     national_dex_num: 1223
-    hoenn_dex_num: 166
     body_color: BODY_COLOR_BLUE
     egg_group: WATER_1
     egg_group_2: FIELD
