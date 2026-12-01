@@ -24670,7 +24670,6 @@ species {
     trainer_offset: 1
   }
   type: TYPE_GRASS
-  type2: TYPE_FAIRY
   hp: 80
   atk: 82
   def: 100
@@ -24953,7 +24952,6 @@ species {
     pokemon_offset: 11
   }
   type: TYPE_FIRE
-  type2: TYPE_GROUND
   hp: 63
   atk: 64
   def: 58
@@ -25085,7 +25083,6 @@ species {
     trainer_offset: 1
   }
   type: TYPE_FIRE
-  type2: TYPE_GROUND
   hp: 78
   atk: 84
   def: 78
@@ -25907,7 +25904,7 @@ species {
     trainer_scale: 256
     pokemon_offset: -2
   }
-  type: TYPE_PSYCHIC
+  type: TYPE_NORMAL
   type2: TYPE_FLYING
   hp: 60
   atk: 30
@@ -26087,7 +26084,7 @@ species {
     trainer_scale: 256
     pokemon_offset: 3
   }
-  type: TYPE_PSYCHIC
+  type: TYPE_NORMAL
   type2: TYPE_FLYING
   hp: 100
   atk: 50
@@ -26096,11 +26093,11 @@ species {
   spdef: 96
   spe: 70
   ability: ABILITY_TINTED_LENS
-  ability: ABILITY_SPECTRALIZE
-  ability: ABILITY_AIR_BLOWER
-  innate: ABILITY_INSOMNIA
+  ability: ABILITY_FOREWARN
+  ability: ABILITY_TRACE
+  innate: ABILITY_FEATHERCOAT
   innate: ABILITY_NOCTURNAL
-  innate: ABILITY_MAJESTIC_BIRD
+  innate: ABILITY_KEEN_EYE
   percent_female: 50
   evo {
     to: SPECIES_PHANTOWL
@@ -26370,7 +26367,7 @@ species {
     pokemon_offset: 2
   }
   type: TYPE_BUG
-  type2: TYPE_FIGHTING
+  type2: TYPE_FLYING
   hp: 55
   atk: 95
   def: 70
@@ -26382,7 +26379,7 @@ species {
   ability: ABILITY_AERODYNAMICS
   innate: ABILITY_RAGING_BOXER
   innate: ABILITY_IRON_FIST
-  innate: ABILITY_AERILATE
+  innate: ABILITY_FIGHT_SPIRIT
   percent_female: 50
   learnset {
     level {
@@ -30623,7 +30620,6 @@ species {
     pokemon_offset: 15
   }
   type: TYPE_GRASS
-  type2: TYPE_FIRE
   hp: 95
   atk: 75
   def: 55
@@ -39368,7 +39364,7 @@ species {
     trainer_scale: 721
     trainer_offset: 19
   }
-  type: TYPE_WATER
+  type: TYPE_FLYING
   type2: TYPE_PSYCHIC
   hp: 106
   atk: 90
@@ -39572,7 +39568,7 @@ species {
     trainer_offset: 17
   }
   type: TYPE_FIRE
-  type2: TYPE_FAIRY
+  type2: TYPE_FLYING
   hp: 106
   atk: 130
   def: 90
@@ -39725,7 +39721,7 @@ species {
     pokemon_offset: -10
   }
   type: TYPE_GRASS
-  type2: TYPE_FAIRY
+  type2: TYPE_PSYCHIC
   hp: 100
   atk: 100
   def: 100
@@ -40190,7 +40186,6 @@ species {
     trainer_offset: 2
   }
   type: TYPE_GRASS
-  type2: TYPE_DRAGON
   hp: 70
   atk: 105
   def: 70
@@ -42037,19 +42032,19 @@ species {
     pokemon_offset: -1
   }
   type: TYPE_BUG
-  type2: TYPE_FAIRY
-  hp: 65
+  type2: TYPE_FLYING
+  hp: 82
   atk: 50
-  def: 60
-  spatk: 95
-  spdef: 95
-  spe: 85
-  ability: ABILITY_SHIELD_DUST
-  ability: ABILITY_GIANT_WINGS
+  def: 72
+  spatk: 112
+  spdef: 82
+  spe: 114
   ability: ABILITY_AERODYNAMICS
-  innate: ABILITY_MAJESTIC_MOTH
+  ability: ABILITY_SOLAR_POWER
+  ability: ABILITY_GALE_WINGS
+  innate: ABILITY_SHIELD_DUST
   innate: ABILITY_DAZZLING
-  innate: ABILITY_LEVITATE
+  innate: ABILITY_WIND_RIDER
   percent_female: 50
   learnset {
     level {
@@ -42315,18 +42310,18 @@ species {
   }
   type: TYPE_BUG
   type2: TYPE_POISON
-  hp: 85
-  atk: 30
-  def: 100
-  spatk: 70
-  spdef: 100
-  spe: 65
-  ability: ABILITY_POISON_TOUCH
+  hp: 98
+  atk: 50
+  def: 112
+  spatk: 76
+  spdef: 112
+  spe: 64
+  ability: ABILITY_SMOKEY_MANEUVERS
   ability: ABILITY_BIOFILM
-  ability: ABILITY_AERODYNAMICS
-  innate: ABILITY_MAJESTIC_MOTH
+  ability: ABILITY_MAJESTIC_MOTH
   innate: ABILITY_SHIELD_DUST
-  innate: ABILITY_LEVITATE
+  innate: ABILITY_POISON_TOUCH
+  innate: ABILITY_TINTED_LENS
   percent_female: 50
   learnset {
     level {
@@ -44724,19 +44719,19 @@ species {
     pokemon_offset: 8
   }
   type: TYPE_BUG
-  type2: TYPE_WATER
+  type2: TYPE_FLYING
   hp: 70
   atk: 60
   def: 72
   spatk: 100
   spdef: 83
   spe: 100
-  ability: ABILITY_INTIMIDATE
-  ability: ABILITY_SCARE
-  ability: ABILITY_UNNERVE
+  ability: ABILITY_HYDRATE
+  ability: ABILITY_MAJESTIC_MOTH
+  ability: ABILITY_EMERGENCY_EXIT
   innate: ABILITY_COMPOUND_EYES
-  innate: ABILITY_MAJESTIC_MOTH
-  innate: ABILITY_AERIALIST
+  innate: ABILITY_INTIMIDATE
+  innate: ABILITY_UNNERVE
   percent_female: 50
   learnset {
     level {
@@ -46903,7 +46898,7 @@ species {
     trainer_scale: 256
     pokemon_offset: 23
   }
-  type: TYPE_WATER
+  type: TYPE_NORMAL
   type2: TYPE_FAIRY
   hp: 50
   atk: 20
@@ -49000,7 +48995,6 @@ species {
     pokemon_offset: -9
   }
   type: TYPE_ELECTRIC
-  type2: TYPE_FAIRY
   hp: 60
   atk: 50
   def: 50
@@ -49167,7 +49161,6 @@ species {
     pokemon_offset: -7
   }
   type: TYPE_ELECTRIC
-  type2: TYPE_FAIRY
   hp: 60
   atk: 105
   def: 50
@@ -51690,7 +51683,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_GROUND
-  type2: TYPE_BUG
   hp: 45
   atk: 100
   def: 45
@@ -51840,7 +51832,7 @@ species {
     pokemon_offset: 11
   }
   type: TYPE_GROUND
-  type2: TYPE_BUG
+  type2: TYPE_DRAGON
   hp: 50
   atk: 70
   def: 50
@@ -51850,7 +51842,7 @@ species {
   ability: ABILITY_AMPLIFIER
   ability: ABILITY_SAND_FORCE
   ability: ABILITY_SAND_STREAM
-  innate: ABILITY_DRAGONFLY
+  innate: ABILITY_LEVITATE
   innate: ABILITY_TINTED_LENS
   innate: ABILITY_LOUD_BANG
   percent_female: 50
@@ -52016,7 +52008,7 @@ species {
     trainer_offset: 1
   }
   type: TYPE_GROUND
-  type2: TYPE_BUG
+  type2: TYPE_DRAGON
   hp: 80
   atk: 100
   def: 80
@@ -52026,7 +52018,7 @@ species {
   ability: ABILITY_AMPLIFIER
   ability: ABILITY_SAND_STREAM
   ability: ABILITY_SAND_GUARD
-  innate: ABILITY_DRAGONFLY
+  innate: ABILITY_LEVITATE
   innate: ABILITY_SAND_SONG
   innate: ABILITY_TINTED_LENS
   percent_female: 50
@@ -53066,7 +53058,6 @@ species {
     pokemon_offset: 7
   }
   type: TYPE_POISON
-  type2: TYPE_DARK
   hp: 73
   atk: 100
   def: 60
@@ -55456,7 +55447,6 @@ species {
     trainer_offset: 7
   }
   type: TYPE_WATER
-  type2: TYPE_FAIRY
   hp: 95
   atk: 60
   def: 79
@@ -55915,7 +55905,6 @@ species {
     pokemon_offset: 20
   }
   type: TYPE_GHOST
-  type2: TYPE_NORMAL
   hp: 44
   atk: 85
   def: 45
@@ -56099,7 +56088,6 @@ species {
     pokemon_offset: 9
   }
   type: TYPE_GHOST
-  type2: TYPE_NORMAL
   hp: 84
   atk: 125
   def: 85
@@ -58665,7 +58653,6 @@ species {
     pokemon_offset: 2
   }
   type: TYPE_WATER
-  type2: TYPE_FAIRY
   hp: 53
   atk: 30
   def: 55
@@ -60755,7 +60742,6 @@ species {
     trainer_offset: 14
   }
   type: TYPE_GROUND
-  type2: TYPE_FIRE
   hp: 100
   atk: 150
   def: 140
@@ -63583,7 +63569,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_BUG
-  type2: TYPE_NORMAL
   hp: 37
   atk: 25
   def: 41
@@ -63764,7 +63749,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_BUG
-  type2: TYPE_NORMAL
   hp: 77
   atk: 85
   def: 51
@@ -67628,19 +67612,18 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_NORMAL
-  type2: TYPE_FIGHTING
-  hp: 65
-  atk: 76
+  hp: 85
+  atk: 86
   def: 64
   spatk: 54
   spdef: 96
-  spe: 115
-  ability: ABILITY_NORMALIZE
-  ability: ABILITY_FIGHT_SPIRIT
+  spe: 126
+  ability: ABILITY_LIMBER
+  ability: ABILITY_QUICK_FEET
   ability: ABILITY_TECHNICIAN
-  innate: ABILITY_LIMBER
-  innate: ABILITY_FUR_COAT
-  innate: ABILITY_STRIKER
+  innate: ABILITY_CUTE_CHARM
+  innate: ABILITY_SPEED_FORCE
+  innate: ABILITY_FLUFFY
   percent_female: 50
   learnset {
     level {
@@ -75763,7 +75746,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_PSYCHIC
-  type2: TYPE_FAIRY
   hp: 75
   atk: 75
   def: 130
@@ -75919,7 +75901,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_PSYCHIC
-  type2: TYPE_FAIRY
   hp: 80
   atk: 105
   def: 105
@@ -76091,7 +76072,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_PSYCHIC
-  type2: TYPE_FAIRY
   hp: 75
   atk: 125
   def: 70
@@ -79550,7 +79530,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_WATER
-  type2: TYPE_FIGHTING
   hp: 95
   atk: 108
   def: 85
@@ -88545,7 +88524,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_GHOST
-  type2: TYPE_STEEL
   hp: 75
   atk: 50
   def: 145
@@ -89015,7 +88993,7 @@ species {
   ability: ABILITY_ROCK_HEAD
   ability: ABILITY_UNBURDEN
   innate: ABILITY_DEFEATIST
-  innate: ABILITY_GROUNDED
+  innate: ABILITY_FEATHERCOAT
   innate: ABILITY_FOSSILIZED
   percent_female: 12.5
   tier: 3
@@ -89446,7 +89424,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_POISON
-  type2: TYPE_STEEL
   hp: 80
   atk: 95
   def: 102
@@ -98654,7 +98631,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_FIRE
-  type2: TYPE_STEEL
   hp: 85
   atk: 97
   def: 96
@@ -98807,7 +98783,7 @@ species {
   }
   type: TYPE_BUG
   type2: TYPE_STEEL
-  hp: 68
+  hp: 79
   atk: 109
   def: 112
   spatk: 48
@@ -113261,7 +113237,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_WATER
-  type2: TYPE_FAIRY
   hp: 60
   atk: 69
   def: 69
@@ -115198,7 +115173,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_ROCK
-  type2: TYPE_GROUND
   hp: 75
   atk: 115
   def: 65
@@ -117340,7 +117314,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_GRASS
-  type2: TYPE_FIGHTING
   hp: 72
   atk: 120
   def: 90
@@ -119632,7 +119605,7 @@ species {
   ability: ABILITY_WATER_ABSORB
   ability: ABILITY_SOUL_EATER
   ability: ABILITY_SHEER_FORCE
-  innate: ABILITY_METALLIC
+  innate: ABILITY_STEELWORKER
   innate: ABILITY_SEAWEED
   innate: ABILITY_STEELY_SPIRIT
   genderless: true
@@ -122054,7 +122027,7 @@ species {
   ability: ABILITY_RAMPAGE
   ability: ABILITY_MEGA_LAUNCHER
   innate: ABILITY_PRISM_ARMOR
-  innate: ABILITY_METALLIC
+  innate: ABILITY_PSYCHIC_SURGE
   innate: ABILITY_FILTER
   genderless: true
   tier: 5
@@ -128467,7 +128440,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_FIGHTING
-  type2: TYPE_WATER
   hp: 80
   atk: 118
   def: 95
@@ -130737,7 +130709,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_ELECTRIC
-  type2: TYPE_WATER
   hp: 75
   atk: 101
   def: 95
@@ -160746,7 +160717,6 @@ species {
   id: SPECIES_BLASTOISE_MEGA
   form_of: SPECIES_BLASTOISE
   type: TYPE_WATER
-  type2: TYPE_STEEL
   hp: 84
   atk: 103
   def: 120
@@ -162001,7 +161971,6 @@ species {
   id: SPECIES_BANETTE_MEGA
   form_of: SPECIES_BANETTE
   type: TYPE_GHOST
-  type2: TYPE_NORMAL
   hp: 84
   atk: 165
   def: 105
@@ -162296,18 +162265,18 @@ species {
   form_of: SPECIES_LOPUNNY
   type: TYPE_NORMAL
   type2: TYPE_FIGHTING
-  hp: 65
+  hp: 85
   atk: 136
-  def: 74
-  spatk: 64
-  spdef: 96
+  def: 84
+  spatk: 65
+  spdef: 106
   spe: 135
-  ability: ABILITY_SCRAPPY
-  ability: ABILITY_CUTE_CHARM
-  ability: ABILITY_TECHNICIAN
-  innate: ABILITY_LIMBER
-  innate: ABILITY_FUR_COAT
-  innate: ABILITY_STRIKER
+  ability: ABILITY_RECKLESS
+  ability: ABILITY_SPEED_FORCE
+  ability: ABILITY_VITAL_SPIRIT
+  innate: ABILITY_SCRAPPY
+  innate: ABILITY_SNUGGIE
+  innate: ABILITY_COMBAT_SPECIALIST
   percent_female: 50
   mega {
     from: SPECIES_LOPUNNY
@@ -175089,7 +175058,6 @@ species {
   id: SPECIES_LYCANROC_MIDNIGHT
   form_of: SPECIES_LYCANROC
   type: TYPE_ROCK
-  type2: TYPE_DARK
   hp: 85
   atk: 115
   def: 75
@@ -175193,7 +175161,6 @@ species {
   id: SPECIES_LYCANROC_DUSK
   form_of: SPECIES_LYCANROC
   type: TYPE_ROCK
-  type2: TYPE_FIGHTING
   hp: 75
   atk: 117
   def: 65
@@ -186249,7 +186216,6 @@ species {
   id: SPECIES_TYPHLOSION_MEGA
   form_of: SPECIES_TYPHLOSION
   type: TYPE_FIRE
-  type2: TYPE_GROUND
   hp: 78
   atk: 94
   def: 98
