@@ -1783,7 +1783,7 @@ ability {
   id: ABILITY_AMPHIBIOUS
   name: "Amphibious"
   description: "Water moves gain STAB. Can't become drenched."
-  expanded_description: "Grants STAB to Water-type moves regardless of the user's typing. Also provides immunity to being drenched."
+  expanded_description: "Grants STAB to Water-type moves regardless of the user's typing. Also provides immunity to being drenched. Resists Water-type moves."
 }
 ability {
   id: ABILITY_GROUNDED
