@@ -5739,7 +5739,7 @@ ability {
   id: ABILITY_VOLTRON
   name: "Voltron"
   description: "Metallic + Battle Armor."
-  expanded_description: "Upon entering battle, adds Steel to the user's current typing. Retains Steel typing even upon losing the ability, going away only when switching out. Incoming damage is reduced by 20% (x0.8), multiplicative with other damage reduction. Additionally, critical hits are blocked, functioning as regular hits and not activating on-crit effects like To The Bone's bleed."
+  expanded_description: "Upon entering battle, adds Steel to the user's current typing. Incoming damage is reduced by 20% (x0.8), multiplicative with other damage reduction. Additionally, critical hits are blocked, functioning as regular hits and not activating on-crit effects like To The Bone's bleed."
 }
 ability {
   id: ABILITY_FIRES_WRATH
