@@ -161871,12 +161871,12 @@ species {
   spatk: 110
   spdef: 85
   spe: 150
-  ability: ABILITY_BIG_LEAVES
-  ability: ABILITY_BIG_LEAVES
-  ability: ABILITY_BIG_LEAVES
+  ability: ABILITY_PROJECTAIL
+  ability: ABILITY_PROJECTAIL
+  ability: ABILITY_PROJECTAIL
   innate: ABILITY_FOREST_RAGE
-  innate: ABILITY_SPEED_FORCE
-  innate: ABILITY_KEEN_EDGE
+  innate: ABILITY_SLEEK_SCALES
+  innate: ABILITY_PYRO_SHELLS
   percent_female: 50
   mega {
     from: SPECIES_SCEPTILE

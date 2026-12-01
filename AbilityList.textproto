@@ -1783,7 +1783,7 @@ ability {
   id: ABILITY_AMPHIBIOUS
   name: "Amphibious"
   description: "Water moves gain STAB. Can't become drenched."
-  expanded_description: "Grants STAB to Water-type moves regardless of the user's typing. Also provides immunity to being drenched."
+  expanded_description: "Grants STAB to Water-type moves regardless of the user's typing. Also provides immunity to being drenched. Resists Water-type moves."
 }
 ability {
   id: ABILITY_GROUNDED
@@ -3979,6 +3979,7 @@ ability {
   id: ABILITY_FLAME_BUBBLE
   name: "Flame Bubble"
   description: "Water Bubble + Flaming Soul."
+  expanded_description: "Halves Fire dmg taken. Doubles Water dmg dealt. No burns. Grants +1 priority to Fire-type moves when at full HP."
 }
 ability {
   id: ABILITY_ELEMENTAL_VORTEX
@@ -5251,6 +5252,7 @@ ability {
   id: ABILITY_SWAMP_THING
   name: "Swamp Thing"
   description: "Summons the Swamp Pledge effect on entry."
+  expanded_description: "When the user enters the field, the Swamp Pledge effect is activated for 4 turns, which reduces the opponent's Speed by 33%."
 }
 ability {
   id: ABILITY_FROSTY_PRESCENCE
@@ -5332,6 +5334,7 @@ ability {
   id: ABILITY_DEEP_FRIED
   name: "Deep Fried"
   description: "Summons the Sea of Fire Pledge effect on entry."
+  expanded_description: "When the user enters the field, the Rainbow Pledge effect is activated for 4 turns, which causes non-Fire-type Pokémon to lose 1/8 of their maximum HP each turn."
 }
 ability {
   id: ABILITY_FOOD_LOVERS
@@ -5368,16 +5371,19 @@ ability {
   id: ABILITY_SAND_FIEND
   name: "Sand Fiend"
   description: "Sand Force + Sand Guard."
+  expanded_description: "Boosts the Pokemon's highest attacking stat by 50% in sand. Immune to sandstorm damage. Sand Guard blocks priority moves and reduces Special Attack damage by 50% during a sandstorm. Multiplicative with other sources of damage reduction."
 }
 ability {
   id: ABILITY_MOUSTACHE
   name: "Moustache"
   description: "Tangling Hair + Stamina."
+  expanded_description: "When the user is hit by a contact move, the attacker reduces their Speed by one stage. Activates multiple times against multihit moves. When hit, raises the user's Defense by 1 stage or maximizes it on critical hits. Activates on each hit of a multihit move."
 }
 ability {
   id: ABILITY_DEPTH_EXPLORER
   name: "Depth Explorer"
   description: "Field Explorer + Illuminate."
+  expanded_description: "Boosts the power of moves that can be used in the overworld by 50%. Includes all HM moves, (Zen) Headbutt, Ice Spinner, Hidden/Secret Power, and Dig. Boosts the user's accuracy by 1.2x. Removes Ghost-type from the target when landing an attack."
 }
 ability {
   id: ABILITY_DUNE_VEIL
@@ -5459,6 +5465,7 @@ ability {
   id: ABILITY_DRAGONFRUIT
   name: "Dragonfruit"
   description: "Half Drake + Rough Skin."
+  expanded_description: "Upon entering battle, adds Dragon to the user's current typing. Retains Dragon typing even upon losing the ability, going away only when switching out. Damages attackers using contact moves for 1/8 of their max HP. Activates on every hit for multihitting moves."
 }
 ability {
   id: ABILITY_ROCKY_EXTERIOR
@@ -5469,11 +5476,13 @@ ability {
   id: ABILITY_LEAD_CLAWS
   name: "Lead Claws"
   description: "Tough Claws + Mineralize."
+  expanded_description: "Contact moves are boosted by 30%. Changes the user's Normal-type moves to Rock-type. If the user is Rock-type its Rock-type moves have a 10% bleed chance, otherwise it gains Rock STAB."
 }
 ability {
   id: ABILITY_FLAWLESS_PRECISION
   name: "Flawless Precision"
-  description: "Fatal + Deadly Precision."
+  description: "Fatal Precision + Deadly Precision."
+  expanded_description: "Super-effective damaging moves never miss and always land critical hits. Allows super effective attacks to ignore the target's abilities and innates that interfere with effects or reduce damage."
 }
 ability {
   id: ABILITY_CHAINSAW
@@ -5489,6 +5498,7 @@ ability {
   id: ABILITY_EMPRESS
   name: "Empress"
   description: "Queenly Majesty + Rivalry."
+  expanded_description: "Queenly Majesty prevents the user and its ally from being targeted by priority moves with priority higher than 0. Boosts the user's damage by 25% against same-gender Pokemon and reduces damage taken by 25% from opposite-gender Pokemon. No effect with genderless Pokemon."
 }
 ability {
   id: ABILITY_MASHED_POTATO
@@ -5499,11 +5509,13 @@ ability {
   id: ABILITY_RAINBOW_SCALES
   name: "Rainbow Scales"
   description: "Fire Scales + Taste the Rainbow."
+  expanded_description: "Halves all incoming special attack damage. SpDef stat is unaffected. Multiplicative with other sources of damage reduction. When the user enters the field, the Rainbow Pledge effect is activated for 4 turns, which doubles the activation chance of the team's secondary effects on their attacks."
 }
 ability {
   id: ABILITY_TASTE_THE_RAINBOW
   name: "Taste the Rainbow"
   description: "Summons the Rainbow Pledge effect on entry."
+  expanded_description: "When the user enters the field, the Rainbow Pledge effect is activated for 4 turns, which doubles the activation chance of the team's secondary effects on their attacks."
 }
 ability {
   id: ABILITY_HYPNOTIC_TOUCH
@@ -5525,11 +5537,13 @@ ability {
   id: ABILITY_SUNDAE
   name: "Sundae"
   description: "Snow Warning + Ice Body."
+  expanded_description: "Summons hailstorm for 8 turns (12 with Icy Rock) on entry. Damages non-Ice types by 1/16 HP per turn. Boosts the Defense stat of Ice-type Pokemon by 50%. Halves the effectiveness of sun related moves. Restores 1/8 max HP at the end of each turn in hail. Also grants immunity to hail damage."
 }
 ability {
   id: ABILITY_ICE_PICK
   name: "Ice Picks"
   description: "Tough Claws + Slush Rush."
+  expanded_description: "Contact moves are boosted by 30%. Boosts the Pokemon's Speed stat by 50% during hail. Also grants immunity to hail damage."
 }
 ability {
   id: ABILITY_HAMMER_FIST
@@ -5540,6 +5554,7 @@ ability {
   id: ABILITY_MACH_3
   name: "Mach 3"
   description: "Deadly Precision + Slipstream."
+  expanded_description: "Always land super effective attacks on the opponent. Allows super effective attacks to ignore the target's abilities and innates that interfere with effects or reduce damage. Adds 20% of the user's Speed stat to damage when using attacks. Choice Scarf does not affect this ability."
 }
 ability {
   id: ABILITY_RAGING_STORM
@@ -5550,6 +5565,7 @@ ability {
   id: ABILITY_SUMO_GUARD
   name: "Sumo Guard"
   description: "Juggernaut + Thick Fat."
+  expanded_description: "Juggernaut boosts contact moves by adding 20% of the user's Defense stat to attack calculations. Prevents paralysis and immediately cures the status if inflicted on the user. Reduces damage received from Fire and Ice-type moves by 50%. Multiplicative with other sources of damage reduction."
 }
 ability {
   id: ABILITY_SUMO_WRESTLER
@@ -5565,6 +5581,7 @@ ability {
   id: ABILITY_COSMIC_DUST
   name: "Cosmic Dust"
   description: "Magic Guard + Cosmic Daze."
+  expanded_description: "Grants immunity to all non-attack damage sources including entry hazards, weather damage, status conditions, and recoil. Attacks against confused and enraged targets deal double damage. Additionally, confused and enraged enemies take twice as much damage when they hurt themselves from those statuses."
 }
 ability {
   id: ABILITY_COOL_EXIT
@@ -5600,6 +5617,7 @@ ability {
   id: ABILITY_MASSIVE_PELT
   name: "Massive Pelt"
   description: "Tangling Hair + Fluffy."
+  expanded_description: "When the user is hit by a contact move, the attacker reduces their Speed by one stage. Activates multiple times against multihit moves. Reduces damage from contact moves by 50%. Fire-type moves to deal double damage to the user. Multiplicative with other forms of damage reduction."
 }
 ability {
   id: ABILITY_I_AM_STEVE
@@ -5633,6 +5651,7 @@ ability {
   id: ABILITY_TUMMYACHE
   name: "Tummyache"
   description: "Thick Fat + Corrosion."
+  expanded_description: "Reduces damage received from Fire and Ice-type moves by 50%. Multiplicative with other sources of damage reduction. Poison-type moves become super effective against Steel-type Pokemon. Additionally, this Pokemon can inflict poison status on any type."
 }
 ability {
   id: ABILITY_HYPNOTIC_TRANCE
@@ -5653,6 +5672,7 @@ ability {
   id: ABILITY_CHESTNUT_SHIELD
   name: "Chestnut Shield"
   description: "Impenetrable + Bulletproof"
+  expanded_description: "Grants immunity to all non-attack damage sources including entry hazards, weather damage, status conditions, recoil as well as ball, bomb, and projectile moves. Includes Acid Spray, Rock Wrecker, Pollen Puff, and Barrage."
 }
 ability {
   id: ABILITY_CHESTNUT_AXE
@@ -5673,11 +5693,13 @@ ability {
   id: ABILITY_WITCH_BROOM
   name: "Witch Broom"
   description: "Hyper Aggressive + Hover."
+  expanded_description: "Makes all attacks hit twice in succession. The first hit deals 100%, while the second hit deals 25%. Each hit rolls secondary effects independently (except flinch). Upon entering battle, adds Psychic to the user's current typing. The user is immune to Ground-type moves and other ground effects such as Spikes and terrains."
 }
 ability {
   id: ABILITY_ANGELIC_WINGS
   name: "Angelic Wings"
   description: "Prism Scales + Imposing Wings."
+  expanded_description: "Reduces damage from all Special attacks by 30%. Stacks multiplicatively with other damage reduction sources. Boosts the power of all wing, wind, and air-based moves by 30%. The user is immune to Ground-type moves and other ground effects such as Spikes or terrains, and boosts the power of Flying-type moves by 25%."
 }
 ability {
   id: ABILITY_WRESTLE_SHOWMAN
@@ -5694,6 +5716,7 @@ ability {
   id: ABILITY_CHANDELIER
   name: "Chandelier"
   description: "Illuminate + Pyromancy."
+  expanded_description: "Boosts the user's accuracy by 1.2x. Removes Ghost-type from the target when landing an attack. Multiplies the burn chance of all moves by 5x. Does not interact with Flame Body."
 }
 ability {
   id: ABILITY_FOGGY_EYE
@@ -5704,16 +5727,19 @@ ability {
   id: ABILITY_TOXIC_SHELL
   name: "Toxic Shell"
   description: "Shell Armor + Poison Point."
+  expanded_description: "Incoming damage is reduced by 20% (x0.8), multiplicative with other damage reduction. Additionally, critical hits are blocked, functioning as regular hits and not activating on-crit effects like To The Bone's bleed. Has a 30% chance to inflict poison on contact moves, both when attacking and being attacked."
 }
 ability {
   id: ABILITY_HAND_BARNACLES
   name: "Hand Barnacles"
   description: "Multi-Headed + Water STAB."
+  expanded_description: "Attack 2-3 times per move based on number of heads. Two-headed Pokemon strike twice (1st hit does 100%, 2nd does 25%), three-headed hit thrice (1st hit does 100%, 2nd does 20%, 3rd does 15%). Each hit rolls secondary effects independently (except flinch). Bypasses Fort Knox/Wonder Skin. Also grants STAB to Water-type moves."
 }
 ability {
   id: ABILITY_VOLTRON
   name: "Voltron"
   description: "Metallic + Battle Armor."
+  expanded_description: "Upon entering battle, adds Steel to the user's current typing. Incoming damage is reduced by 20% (x0.8), multiplicative with other damage reduction. Additionally, critical hits are blocked, functioning as regular hits and not activating on-crit effects like To The Bone's bleed."
 }
 ability {
   id: ABILITY_FIRES_WRATH
@@ -5724,11 +5750,13 @@ ability {
   id: ABILITY_EMPERORS_WRATH
   name: "Emperor's Wrath"
   description: "King's Wrath + Queen's Mourning."
+  expanded_description: "Triggers when the user or their ally has their stats lowered, immediately boosting the user's Attack, Special Attack, Defense, and Special Defense by one stage. Does not activate from self drops."
 }
 ability {
   id: ABILITY_LEPIDOPTERAN
   name: "Lepidopteran"
   description: "Swarm + Unaware."
+  expanded_description: "Boosts the power of Bug-type moves by 20%, or by 50% at 1/3 HP or lower. Ignores all the foes' stat stage changes during damage calculations."
 }
 ability {
   id: ABILITY_BREAK_IT_DOWN
@@ -5765,6 +5793,7 @@ ability {
   id: ABILITY_NIHIL_BLASTER
   name: "Nihil Blaster"
   description: "Aura Break + Mega Launcher."
+  expanded_description: "Causes Dark Aura and Fairy Aura to reduce their respective type moves by 25% instead of boosting them by 33%. Boosts pulse, beam, ball, and aura moves by 30%."
 }
 ability {
   id: ABILITY_HOLLOW_ICE_ZONE
@@ -6183,7 +6212,7 @@ ability {
 ability {
   id: ABILITY_LETHALTOUCH
   name: "Lethal Touch"
-  description: "Toxic Chains + Sharp Edges."
+  description: "Toxic Chain + Sharp Edges."
 }
 
 ability {
