@@ -13407,24 +13407,24 @@ species {
   }
   type: TYPE_NORMAL
   type2: TYPE_FLYING
-  hp: 65
+  hp: 75
   atk: 85
-  def: 45
+  def: 65
   spatk: 35
-  spdef: 35
-  spe: 85
+  spdef: 55
+  spe: 105
   ability: ABILITY_SPEED_FORCE
   ability: ABILITY_MOODY
   ability: ABILITY_BIG_PECKS
   innate: ABILITY_MULTI_HEADED
-  innate: ABILITY_GROUNDED
+  innate: ABILITY_KEEN_EYE
   innate: ABILITY_MOXIE
   percent_female: 50
   tier: 4
   heads: 2
   evo {
     to: SPECIES_DODRIO
-    level: 31
+    level: 38
   }
   learnset {
     level {
@@ -13573,7 +13573,7 @@ species {
   ability: ABILITY_MOODY
   ability: ABILITY_BIG_PECKS
   innate: ABILITY_MULTI_HEADED
-  innate: ABILITY_GROUNDED
+  innate: ABILITY_VITAL_SPIRIT
   innate: ABILITY_MOXIE
   percent_female: 50
   heads: 3
@@ -14064,7 +14064,7 @@ species {
   bp_cost: 10
   evo {
     to: SPECIES_MUK
-    level: 36
+    level: 31
   }
   learnset {
     level {
@@ -14422,7 +14422,7 @@ species {
   tier: 4
   evo {
     to: SPECIES_CLOYSTER
-    level: 23
+    level: 31
   }
   learnset {
     level {
@@ -14746,7 +14746,7 @@ species {
   tier: 2
   evo {
     to: SPECIES_HAUNTER
-    level: 23
+    level: 16
   }
   learnset {
     level {
@@ -14907,7 +14907,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_GENGAR
-    level: 32
+    level: 38
   }
   learnset {
     level {
@@ -15235,11 +15235,11 @@ species {
   tier: 4
   evo {
     to: SPECIES_STEELIX
-    level: 30
+    level: 38
   }
   evo {
     to: SPECIES_CARBONIX
-    level: 30
+    level: 38
   }
   learnset {
     level {
@@ -15393,7 +15393,7 @@ species {
   tier: 4
   evo {
     to: SPECIES_HYPNO
-    level: 26
+    level: 31
   }
   learnset {
     level {
@@ -15736,7 +15736,7 @@ species {
   tier: 1
   evo {
     to: SPECIES_KINGLER
-    level: 28
+    level: 31
   }
   learnset {
     level {
@@ -16044,12 +16044,12 @@ species {
     pokemon_offset: -8
   }
   type: TYPE_ELECTRIC
-  hp: 40
+  hp: 72
   atk: 30
-  def: 50
-  spatk: 55
-  spdef: 55
-  spe: 100
+  def: 56
+  spatk: 61
+  spdef: 61
+  spe: 121
   ability: ABILITY_SOUNDPROOF
   ability: ABILITY_DOWNLOAD
   ability: ABILITY_MOMENTUM
@@ -16060,7 +16060,7 @@ species {
   tier: 4
   evo {
     to: SPECIES_ELECTRODE
-    level: 30
+    level: 36
   }
   learnset {
     level {
@@ -16190,7 +16190,7 @@ species {
     trainer_scale: 256
   }
   type: TYPE_ELECTRIC
-  hp: 60
+  hp: 82
   atk: 50
   def: 70
   spatk: 100
@@ -16340,10 +16340,10 @@ species {
   }
   type: TYPE_GRASS
   type2: TYPE_PSYCHIC
-  hp: 60
+  hp: 72
   atk: 40
-  def: 80
-  spatk: 60
+  def: 92
+  spatk: 73
   spdef: 45
   spe: 40
   ability: ABILITY_MAGIC_BOUNCE
@@ -16357,11 +16357,11 @@ species {
   heads: 3
   evo {
     to: SPECIES_EXEGGUTOR
-    level: 24
+    level: 31
   }
   evo {
     to: SPECIES_EXEGGUTOR_ALOLAN
-    level: 24
+    level: 31
   }
   learnset {
     level {
@@ -16816,13 +16816,13 @@ species {
     pokemon_offset: 12
   }
   type: TYPE_GROUND
-  hp: 75
+  hp: 60
   atk: 80
   def: 110
   spatk: 50
   spdef: 80
   spe: 60
-  ability: ABILITY_TECHNICIAN
+  ability: ABILITY_EARTHBOUND
   ability: ABILITY_STAMINA
   ability: ABILITY_SKILL_LINK
   innate: ABILITY_BONE_ZONE
@@ -17268,12 +17268,12 @@ species {
     pokemon_offset: 4
   }
   type: TYPE_NORMAL
-  hp: 90
-  atk: 65
+  hp: 113
+  atk: 85
   def: 75
-  spatk: 70
+  spatk: 80
   spdef: 75
-  spe: 30
+  spe: 50
   ability: ABILITY_SIMPLE
   ability: ABILITY_REGENERATOR
   ability: ABILITY_UNAWARE
@@ -17284,7 +17284,7 @@ species {
   tier: 2
   evo {
     to: SPECIES_LICKILICKY
-    level: 24
+    level: 36
   }
   learnset {
     level {
@@ -17426,11 +17426,11 @@ species {
   tier: 4
   evo {
     to: SPECIES_WEEZING
-    level: 35
+    level: 31
   }
   evo {
     to: SPECIES_WEEZING_GALARIAN
-    level: 35
+    level: 31
   }
   learnset {
     level {
@@ -17761,7 +17761,7 @@ species {
   tier: 2
   evo {
     to: SPECIES_RHYDON
-    level: 32
+    level: 28
   }
   learnset {
     level {
@@ -17937,7 +17937,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_RHYPERIOR
-    level: 50
+    level: 38
   }
   learnset {
     level {
@@ -18118,7 +18118,7 @@ species {
   percent_female: 100
   evo {
     to: SPECIES_BLISSEY
-    level: 32
+    level: 50
   }
   learnset {
     level {
@@ -18254,7 +18254,7 @@ species {
   tier: 2
   evo {
     to: SPECIES_TANGROWTH
-    level: 26
+    level: 31
   }
   learnset {
     level {
@@ -18557,23 +18557,23 @@ species {
     pokemon_offset: -1
   }
   type: TYPE_WATER
-  hp: 30
+  hp: 46
   atk: 40
-  def: 70
-  spatk: 70
-  spdef: 25
-  spe: 60
+  def: 71
+  spatk: 82
+  spdef: 61
+  spe: 61
   ability: ABILITY_SWIFT_SWIM
-  ability: ABILITY_FATAL_PRECISION
-  ability: ABILITY_DUST_CLOUD
-  innate: ABILITY_POISON_POINT
+  ability: ABILITY_EMERGENCY_EXIT
+  ability: ABILITY_SNIPER
+  innate: ABILITY_DEADEYE
   innate: ABILITY_IMMUNITY
-  innate: ABILITY_SNIPER
+  innate: ABILITY_FATAL_PRECISION
   percent_female: 50
   tier: 1
   evo {
     to: SPECIES_SEADRA
-    level: 23
+    level: 29
   }
   learnset {
     level {
@@ -18739,14 +18739,14 @@ species {
   spe: 85
   ability: ABILITY_DAMP
   ability: ABILITY_SNIPER
-  ability: ABILITY_NATURAL_CURE
+  ability: ABILITY_SWIFT_SWIM
   innate: ABILITY_POISON_POINT
-  innate: ABILITY_PARENTAL_BOND
-  innate: ABILITY_POISON_ABSORB
+  innate: ABILITY_NATURAL_CURE
+  innate: ABILITY_IMMUNITY
   percent_female: 50
   evo {
     to: SPECIES_KINGDRA
-    level: 36
+    level: 45
   }
   learnset {
     level {
@@ -18916,7 +18916,7 @@ species {
   tier: 2
   evo {
     to: SPECIES_SEAKING
-    level: 24
+    level: 31
   }
   learnset {
     level {
@@ -19752,11 +19752,11 @@ species {
   tier: 3
   evo {
     to: SPECIES_SCIZOR
-    level: 36
+    level: 38
   }
   evo {
     to: SPECIES_KLEAVOR
-    level: 36
+    level: 38
   }
   learnset {
     level {
@@ -19918,7 +19918,7 @@ species {
   percent_female: 100
   evo {
     to: SPECIES_SOPRANICE
-    level: 45
+    level: 38
   }
   learnset {
     level {
@@ -20092,7 +20092,7 @@ species {
   no_flip: true
   evo {
     to: SPECIES_ELECTIVIRE
-    level: 45
+    level: 38
   }
   learnset {
     level {
@@ -20249,7 +20249,7 @@ species {
   percent_female: 25
   evo {
     to: SPECIES_MAGMORTAR
-    level: 45
+    level: 38
   }
   learnset {
     level {
@@ -20690,27 +20690,27 @@ species {
     pokemon_offset: 4
   }
   type: TYPE_WATER
-  hp: 20
-  atk: 15
+  hp: 69
+  atk: 49
   def: 55
   spatk: 15
-  spdef: 20
+  spdef: 55
   spe: 80
   ability: ABILITY_MARVEL_SCALE
   ability: ABILITY_GUILT_TRIP
-  ability: ABILITY_RATTLED
+  ability: ABILITY_UNAWARE
   innate: ABILITY_MULTISCALE
   innate: ABILITY_ADAPTABILITY
-  innate: ABILITY_LIMBER
+  innate: ABILITY_RATTLED
   percent_female: 50
   tier: 3
   evo {
     to: SPECIES_GYARADOS
-    level: 20
+    level: 41
   }
   evo {
     to: SPECIES_GYARADEATH
-    level: 20
+    level: 41
   }
   learnset {
     level {
@@ -21278,35 +21278,35 @@ species {
   tier: 4
   evo {
     to: SPECIES_JOLTEON
-    level: 23
+    level: 31
   }
   evo {
     to: SPECIES_VAPOREON
-    level: 23
+    level: 31
   }
   evo {
     to: SPECIES_FLAREON
-    level: 23
+    level: 31
   }
   evo {
     to: SPECIES_ESPEON
-    level: 23
+    level: 31
   }
   evo {
     to: SPECIES_UMBREON
-    level: 23
+    level: 31
   }
   evo {
     to: SPECIES_LEAFEON
-    level: 23
+    level: 31
   }
   evo {
     to: SPECIES_GLACEON
-    level: 23
+    level: 31
   }
   evo {
     to: SPECIES_SYLVEON
-    level: 23
+    level: 31
   }
   learnset {
     level {
@@ -21822,7 +21822,7 @@ species {
   bp_cost: 30
   evo {
     to: SPECIES_PORYGON2
-    level: 26
+    level: 31
   }
   learnset {
     level {
@@ -21964,12 +21964,12 @@ species {
   }
   type: TYPE_ROCK
   type2: TYPE_WATER
-  hp: 35
-  atk: 40
-  def: 100
-  spatk: 90
-  spdef: 55
-  spe: 35
+  hp: 60
+  atk: 50
+  def: 105
+  spatk: 95
+  spdef: 60
+  spe: 45
   ability: ABILITY_WEAK_ARMOR
   ability: ABILITY_SWIFT_SWIM
   ability: ABILITY_MYSTIC_POWER
@@ -21980,7 +21980,7 @@ species {
   tier: 4
   evo {
     to: SPECIES_OMASTAR
-    level: 28
+    level: 36
   }
   learnset {
     level {
@@ -22270,12 +22270,12 @@ species {
   }
   type: TYPE_ROCK
   type2: TYPE_WATER
-  hp: 30
-  atk: 80
-  def: 90
+  hp: 50
+  atk: 100
+  def: 95
   spatk: 55
-  spdef: 45
-  spe: 55
+  spdef: 55
+  spe: 60
   ability: ABILITY_SWIFT_SWIM
   ability: ABILITY_LOOSE_ROCKS
   ability: ABILITY_ADAPTABILITY
@@ -22286,7 +22286,7 @@ species {
   tier: 4
   evo {
     to: SPECIES_KABUTOPS
-    level: 28
+    level: 36
   }
   learnset {
     level {
@@ -23359,7 +23359,7 @@ species {
   tier: 4
   evo {
     to: SPECIES_DRAGONAIR
-    level: 23
+    level: 29
   }
   learnset {
     level {
@@ -37501,31 +37501,31 @@ species {
     pokemon_offset: 9
   }
   type: TYPE_FIGHTING
-  hp: 55
-  atk: 55
-  def: 35
+  hp: 67
+  atk: 65
+  def: 65
   spatk: 35
-  spdef: 55
-  spe: 55
-  ability: ABILITY_INNER_FOCUS
-  ability: ABILITY_TECHNICIAN
-  ability: ABILITY_IRON_FIST
-  innate: ABILITY_GUTS
+  spdef: 67
+  spe: 67
+  ability: ABILITY_STEADFAST
+  ability: ABILITY_OBLIVIOUS
+  ability: ABILITY_SCRAPPY
+  innate: ABILITY_COMBAT_SPECIALIST
   innate: ABILITY_VITAL_SPIRIT
   innate: ABILITY_QUICK_FEET
   percent_female: 0
   tier: 3
   evo {
     to: SPECIES_HITMONCHAN
-    level: 20
+    level: 31
   }
   evo {
     to: SPECIES_HITMONLEE
-    level: 20
+    level: 31
   }
   evo {
     to: SPECIES_HITMONTOP
-    level: 20
+    level: 31
   }
   learnset {
     level {
@@ -37821,7 +37821,7 @@ species {
   tier: 4
   evo {
     to: SPECIES_JYNX
-    level: 23
+    level: 25
   }
   learnset {
     level {
@@ -37968,7 +37968,7 @@ species {
   no_flip: true
   evo {
     to: SPECIES_ELECTABUZZ
-    level: 30
+    level: 25
   }
   learnset {
     level {
@@ -38110,7 +38110,7 @@ species {
   no_flip: true
   evo {
     to: SPECIES_MAGMAR
-    level: 30
+    level: 25
   }
   learnset {
     level {
@@ -69372,11 +69372,11 @@ species {
   tier: 2
   evo {
     to: SPECIES_MR_MIME
-    level: 23
+    level: 16
   }
   evo {
     to: SPECIES_MR_MIME_GALARIAN
-    level: 23
+    level: 16
   }
   learnset {
     level {
@@ -69517,23 +69517,23 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_NORMAL
-  hp: 100
-  atk: 5
+  hp: 166
+  atk: 17
   def: 5
-  spatk: 15
-  spdef: 65
+  spatk: 22
+  spdef: 76
   spe: 30
   ability: ABILITY_REGENERATOR
   ability: ABILITY_SERENE_GRACE
-  ability: ABILITY_GUILT_TRIP
+  ability: ABILITY_HEALER
   innate: ABILITY_CUTE_CHARM
-  innate: ABILITY_HEALER
   innate: ABILITY_NATURAL_CURE
+  innate: ABILITY_HUGE_POWER
   percent_female: 100
   tier: 4
   evo {
     to: SPECIES_CHANSEY
-    level: 15
+    level: 25
   }
   learnset {
     level {
@@ -70441,7 +70441,7 @@ species {
   bp_cost: 30
   evo {
     to: SPECIES_SNORLAX
-    level: 22
+    level: 31
   }
   learnset {
     level {
@@ -164824,7 +164824,7 @@ species {
   tier: 2
   evo {
     to: SPECIES_MUK_ALOLAN
-    level: 36
+    level: 31
   }
   learnset {
     level {
@@ -165179,18 +165179,18 @@ species {
   form_of: SPECIES_MAROWAK
   type: TYPE_FIRE
   type2: TYPE_GHOST
-  hp: 75
+  hp: 60
   atk: 80
   def: 110
   spatk: 50
   spdef: 80
-  spe: 60
-  ability: ABILITY_ILL_WILL
+  spe: 45
+  ability: ABILITY_ROCK_HEAD
   ability: ABILITY_GREATER_SPIRIT
-  ability: ABILITY_SKILL_LINK
+  ability: ABILITY_ILL_WILL
   innate: ABILITY_BONE_ZONE
-  innate: ABILITY_EARLY_GRAVE
-  innate: ABILITY_ROCK_HEAD
+  innate: ABILITY_BATTLE_ARMOR
+  innate: ABILITY_FLAME_BODY
   percent_female: 50
   learnset {
     level {
@@ -179147,12 +179147,12 @@ species {
   form_of: SPECIES_VOLTORB
   type: TYPE_ELECTRIC
   type2: TYPE_GRASS
-  hp: 40
+  hp: 72
   atk: 30
-  def: 50
-  spatk: 55
-  spdef: 55
-  spe: 100
+  def: 56
+  spatk: 61
+  spdef: 61
+  spe: 121
   ability: ABILITY_CHLOROPLAST
   ability: ABILITY_SAP_SIPPER
   ability: ABILITY_SPEED_FORCE
@@ -179162,7 +179162,7 @@ species {
   genderless: true
   evo {
     to: SPECIES_ELECTRODE_HISUIAN
-    level: 30
+    level: 36
   }
   learnset {
     level {
@@ -179257,7 +179257,7 @@ species {
   form_of: SPECIES_ELECTRODE
   type: TYPE_ELECTRIC
   type2: TYPE_GRASS
-  hp: 60
+  hp: 82
   atk: 50
   def: 70
   spatk: 100
@@ -197942,11 +197942,11 @@ species {
   form_of: SPECIES_EXEGGCUTE
   type: TYPE_GRASS
   type2: TYPE_NORMAL
-  hp: 60
+  hp: 72
   atk: 56
-  def: 55
-  spatk: 54
-  spdef: 80
+  def: 63
+  spatk: 64
+  spdef: 87
   spe: 20
   ability: ABILITY_GRASSY_SURGE
   ability: ABILITY_SUN_BASKING
@@ -197959,7 +197959,7 @@ species {
   heads: 3
   evo {
     to: SPECIES_EXEGGUTOR_REDUX
-    level: 24
+    level: 31
   }
   learnset {
     level {
@@ -198250,7 +198250,7 @@ species {
   tier: 2
   evo {
     to: SPECIES_MUK_REDUX
-    level: 36
+    level: 31
   }
   learnset {
     level {
@@ -209887,23 +209887,23 @@ species {
   form_of: SPECIES_DODUO
   type: TYPE_POISON
   type2: TYPE_DARK
-  hp: 65
-  atk: 95
-  def: 55
+  hp: 75
+  atk: 105
+  def: 75
   spatk: 25
-  spdef: 35
-  spe: 75
-  ability: ABILITY_MOODY
-  ability: ABILITY_BIG_PECKS
-  ability: ABILITY_DRAGONS_MAW
-  innate: ABILITY_SOLENOGLYPHS
+  spdef: 55
+  spe: 85
+  ability: ABILITY_RUN_AWAY
+  ability: ABILITY_FEATHERCOAT
+  ability: ABILITY_ANGER_POINT
   innate: ABILITY_HALF_DRAKE
   innate: ABILITY_MULTI_HEADED
+  innate: ABILITY_POISON_TOUCH
   percent_female: 50
   heads: 2
   evo {
     to: SPECIES_DODRIO_REDUX
-    level: 31
+    level: 38
   }
   learnset {
     level {
@@ -210006,12 +210006,12 @@ species {
   spatk: 50
   spdef: 60
   spe: 100
-  ability: ABILITY_MOODY
-  ability: ABILITY_BIG_PECKS
-  ability: ABILITY_DRAGONS_MAW
-  innate: ABILITY_SOLENOGLYPHS
+  ability: ABILITY_HEMOTOXIN
+  ability: ABILITY_PETRIFY
+  ability: ABILITY_STRONG_JAW
   innate: ABILITY_HALF_DRAKE
   innate: ABILITY_MULTI_HEADED
+  innate: ABILITY_FEATHERCOAT
   percent_female: 50
   heads: 3
   learnset {
@@ -216910,11 +216910,11 @@ species {
   id: SPECIES_HAPPINY_REDUX
   form_of: SPECIES_HAPPINY
   type: TYPE_FIGHTING
-  hp: 15
-  atk: 75
-  def: 5
-  spatk: 10
-  spdef: 5
+  hp: 22
+  atk: 85
+  def: 7
+  spatk: 85
+  spdef: 7
   spe: 110
   ability: ABILITY_WIMP_OUT
   ability: ABILITY_CUTE_CHARM
@@ -216926,7 +216926,7 @@ species {
   tier: 4
   evo {
     to: SPECIES_CHANSEY_REDUX
-    level: 15
+    level: 25
   }
   learnset {
     level {
@@ -217000,7 +217000,7 @@ species {
   percent_female: 100
   evo {
     to: SPECIES_BLISSEY_REDUX
-    level: 32
+    level: 50
   }
   learnset {
     level {
@@ -218128,11 +218128,11 @@ species {
   tier: 3
   evo {
     to: SPECIES_SCIZOR_REDUX
-    level: 36
+    level: 38
   }
   evo {
     to: SPECIES_KLEAVOR_REDUX
-    level: 36
+    level: 38
   }
   learnset {
     level {
@@ -218525,7 +218525,7 @@ species {
   tier: 1
   evo {
     to: SPECIES_KINGLER_REDUX
-    level: 28
+    level: 31
   }
   learnset {
     level {
@@ -221315,7 +221315,7 @@ species {
   bp_cost: 30
   evo {
     to: SPECIES_SNORLAX_REDUX
-    level: 45
+    level: 31
   }
   learnset {
     level {
