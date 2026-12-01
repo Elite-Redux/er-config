@@ -1210,6 +1210,6 @@ item {
   talk_to_nurse_joy: true
   grouping: POCKET_BATTLE
   hold_effect: HOLD_EFFECT_CUSTOM
-  image: "question_mark"
-  palette: "question_mark"
+  image: "metaphor_cloak"
+  palette: "metaphor_cloak"
 }
