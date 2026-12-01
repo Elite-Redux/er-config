@@ -7773,18 +7773,18 @@ species {
   }
   type: TYPE_BUG
   type2: TYPE_POISON
-  hp: 70
+  hp: 92
   atk: 65
-  def: 60
-  spatk: 85
-  spdef: 75
-  spe: 100
-  ability: ABILITY_TINTED_LENS
+  def: 70
+  spatk: 93
+  spdef: 96
+  spe: 102
+  ability: ABILITY_TOXIC_DEBRIS
   ability: ABILITY_BIOFILM
-  ability: ABILITY_MAGIC_GUARD
-  innate: ABILITY_COMPOUND_EYES
+  ability: ABILITY_MAJESTIC_MOTH
+  innate: ABILITY_SHIELD_DUST
   innate: ABILITY_WONDER_SKIN
-  innate: ABILITY_MAJESTIC_MOTH
+  innate: ABILITY_MAGIC_GUARD
   percent_female: 50
   learnset {
     level {
@@ -15228,7 +15228,7 @@ species {
   ability: ABILITY_ROCK_HEAD
   ability: ABILITY_STAMINA
   ability: ABILITY_SAND_STREAM
-  innate: ABILITY_STURDY
+  innate: ABILITY_EARTH_EATER
   innate: ABILITY_ROUGH_SKIN
   innate: ABILITY_SOLID_ROCK
   percent_female: 50
@@ -25653,12 +25653,12 @@ species {
     pokemon_offset: 12
   }
   type: TYPE_NORMAL
-  hp: 35
-  atk: 56
+  hp: 67
+  atk: 58
   def: 34
   spatk: 35
-  spdef: 60
-  spe: 70
+  spdef: 66
+  spe: 81
   ability: ABILITY_RUN_AWAY
   ability: ABILITY_SAP_SIPPER
   ability: ABILITY_QUICK_FEET
@@ -25669,7 +25669,7 @@ species {
   tier: 1
   evo {
     to: SPECIES_FURRET
-    level: 15
+    level: 31
   }
   learnset {
     level {
@@ -25786,11 +25786,11 @@ species {
     pokemon_offset: 11
   }
   type: TYPE_NORMAL
-  hp: 85
-  atk: 86
+  hp: 97
+  atk: 99
   def: 64
   spatk: 40
-  spdef: 70
+  spdef: 87
   spe: 115
   ability: ABILITY_MOMENTUM
   ability: ABILITY_NORMALIZE
