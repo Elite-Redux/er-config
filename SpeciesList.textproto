@@ -8012,11 +8012,11 @@ species {
     pokemon_offset: 25
   }
   type: TYPE_GROUND
-  hp: 10
-  atk: 55
-  def: 25
+  hp: 29
+  atk: 69
+  def: 36
   spatk: 35
-  spdef: 45
+  spdef: 47
   spe: 95
   ability: ABILITY_SAND_RUSH
   ability: ABILITY_ARENA_TRAP
@@ -8029,7 +8029,7 @@ species {
   bp_cost: 10
   evo {
     to: SPECIES_DUGTRIO
-    level: 26
+    level: 25
   }
   learnset {
     level {
@@ -8167,7 +8167,7 @@ species {
   heads: 3
   evo {
     to: SPECIES_PENTADUG
-    level: 30
+    level: 47
   }
   learnset {
     level {
@@ -8318,24 +8318,24 @@ species {
     pokemon_offset: 19
   }
   type: TYPE_NORMAL
-  hp: 40
-  atk: 55
-  def: 35
-  spatk: 65
-  spdef: 40
+  hp: 46
+  atk: 57
+  def: 41
+  spatk: 52
+  spdef: 52
   spe: 90
   ability: ABILITY_SNIPER
-  ability: ABILITY_LIMBER
+  ability: ABILITY_PERFECTIONIST
   ability: ABILITY_PRANKSTER
-  innate: ABILITY_PERFECTIONIST
+  innate: ABILITY_LIMBER
   innate: ABILITY_TECHNICIAN
-  innate: ABILITY_OPPORTUNIST
+  innate: ABILITY_SUPER_LUCK
   percent_female: 50
   tier: 3
   bp_cost: 10
   evo {
     to: SPECIES_PERSIAN
-    level: 28
+    level: 45
   }
   learnset {
     level {
@@ -8476,18 +8476,18 @@ species {
     pokemon_offset: 10
   }
   type: TYPE_NORMAL
-  hp: 65
-  atk: 85
-  def: 60
-  spatk: 105
-  spdef: 65
-  spe: 115
+  hp: 72
+  atk: 97
+  def: 70
+  spatk: 92
+  spdef: 75
+  spe: 123
   ability: ABILITY_PERFECTIONIST
-  ability: ABILITY_HUBRIS
-  ability: ABILITY_SKILL_LINK
-  innate: ABILITY_SNIPER
+  ability: ABILITY_SNIPER
+  ability: ABILITY_NORMALIZE
+  innate: ABILITY_RAZOR_SHARP
   innate: ABILITY_TECHNICIAN
-  innate: ABILITY_OPPORTUNIST
+  innate: ABILITY_SUPER_LUCK
   percent_female: 50
   learnset {
     level {
@@ -8632,7 +8632,7 @@ species {
   tier: 4
   evo {
     to: SPECIES_GOLDUCK
-    level: 33
+    level: 26
   }
   learnset {
     level {
@@ -9163,7 +9163,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_ANNIHILAPE
-    level: 38
+    level: 47
   }
   learnset {
     level {
@@ -9303,23 +9303,23 @@ species {
     pokemon_offset: 14
   }
   type: TYPE_FIRE
-  hp: 55
+  hp: 75
   atk: 70
   def: 50
   spatk: 70
-  spdef: 45
-  spe: 60
-  ability: ABILITY_INTIMIDATE
+  spdef: 64
+  spe: 71
+  ability: ABILITY_FLASH_FIRE
   ability: ABILITY_STRONG_JAW
-  ability: ABILITY_IMMOLATE
+  ability: ABILITY_JUSTIFIED
   innate: ABILITY_GUARD_DOG
-  innate: ABILITY_JUSTIFIED
+  innate: ABILITY_INTIMIDATE
   innate: ABILITY_FLUFFY
   percent_female: 25
   tier: 4
   evo {
     to: SPECIES_ARCANINE
-    level: 45
+    level: 50
   }
   learnset {
     level {
@@ -9616,24 +9616,24 @@ species {
     pokemon_offset: 20
   }
   type: TYPE_WATER
-  hp: 50
+  hp: 57
   atk: 60
   def: 40
   spatk: 50
   spdef: 40
   spe: 90
-  ability: ABILITY_HYDRATE
-  ability: ABILITY_DAMP
+  ability: ABILITY_HYPNOTIST
+  ability: ABILITY_HYDRATION
   ability: ABILITY_UNAWARE
-  innate: ABILITY_HYPNOTIST
+  innate: ABILITY_HYDRATE
   innate: ABILITY_SWIFT_SWIM
-  innate: ABILITY_HYDRATION
+  innate: ABILITY_DAMP
   percent_female: 50
   tier: 4
   no_flip: true
   evo {
     to: SPECIES_POLIWHIRL
-    level: 23
+    level: 25
   }
   learnset {
     level {
@@ -9752,17 +9752,17 @@ species {
     pokemon_offset: 11
   }
   type: TYPE_WATER
-  hp: 75
+  hp: 81
   atk: 75
-  def: 65
-  spatk: 60
+  def: 76
+  spatk: 75
   spdef: 50
   spe: 90
   ability: ABILITY_HYDRATION
-  ability: ABILITY_SWIFT_SWIM
-  ability: ABILITY_DAMP
+  ability: ABILITY_POWER_FISTS
+  ability: ABILITY_CUTE_CHARM
   innate: ABILITY_HYPNOTIST
-  innate: ABILITY_HYDRATE
+  innate: ABILITY_SWIFT_SWIM
   innate: ABILITY_WATER_ABSORB
   percent_female: 50
   no_flip: true
@@ -10066,7 +10066,7 @@ species {
   tier: 1
   evo {
     to: SPECIES_KADABRA
-    level: 23
+    level: 16
   }
   learnset {
     level {
@@ -10237,7 +10237,7 @@ species {
   no_flip: true
   evo {
     to: SPECIES_ALAKAZAM
-    level: 32
+    level: 39
   }
   learnset {
     level {
@@ -10562,7 +10562,7 @@ species {
   tier: 1
   evo {
     to: SPECIES_MACHOKE
-    level: 23
+    level: 16
   }
   learnset {
     level {
@@ -10733,7 +10733,7 @@ species {
   no_flip: true
   evo {
     to: SPECIES_MACHAMP
-    level: 32
+    level: 39
   }
   learnset {
     level {
@@ -11554,7 +11554,7 @@ species {
   tier: 1
   evo {
     to: SPECIES_TENTACRUEL
-    level: 30
+    level: 28
   }
   learnset {
     level {
@@ -11714,7 +11714,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_TENTAGREWL
-    level: 50
+    level: 45
   }
   learnset {
     level {
@@ -11865,23 +11865,23 @@ species {
   }
   type: TYPE_ROCK
   type2: TYPE_GROUND
-  hp: 40
-  atk: 80
-  def: 100
+  hp: 54
+  atk: 81
+  def: 106
   spatk: 30
-  spdef: 30
-  spe: 20
-  ability: ABILITY_ROCK_HEAD
-  ability: ABILITY_SAND_FORCE
+  spdef: 41
+  spe: 26
+  ability: ABILITY_STURDY
+  ability: ABILITY_SAND_GUARD
   ability: ABILITY_FORT_KNOX
   innate: ABILITY_LETS_ROLL
-  innate: ABILITY_STURDY
+  innate: ABILITY_IRON_FIST
   innate: ABILITY_SOLID_ROCK
   percent_female: 50
   tier: 1
   evo {
     to: SPECIES_GRAVELER
-    level: 23
+    level: 22
   }
   learnset {
     level {
@@ -12016,22 +12016,22 @@ species {
   }
   type: TYPE_ROCK
   type2: TYPE_GROUND
-  hp: 55
-  atk: 95
+  hp: 69
+  atk: 109
   def: 115
   spatk: 45
-  spdef: 45
+  spdef: 58
   spe: 35
-  ability: ABILITY_ROCK_HEAD
+  ability: ABILITY_STURDY
   ability: ABILITY_SAND_FORCE
   ability: ABILITY_FORT_KNOX
   innate: ABILITY_LETS_ROLL
-  innate: ABILITY_STURDY
+  innate: ABILITY_AFTERMATH
   innate: ABILITY_SOLID_ROCK
   percent_female: 50
   evo {
     to: SPECIES_GOLEM
-    level: 32
+    level: 39
   }
   learnset {
     level {
@@ -12174,12 +12174,12 @@ species {
   spatk: 55
   spdef: 65
   spe: 45
-  ability: ABILITY_ROCK_HEAD
+  ability: ABILITY_SOLID_ROCK
   ability: ABILITY_FORT_KNOX
   ability: ABILITY_LOOSE_ROCKS
   innate: ABILITY_LETS_ROLL
-  innate: ABILITY_STURDY
-  innate: ABILITY_MINERALIZE
+  innate: ABILITY_AFTERMATH
+  innate: ABILITY_ROCK_HEAD
   percent_female: 50
   learnset {
     level {
@@ -12332,7 +12332,7 @@ species {
   tier: 3
   evo {
     to: SPECIES_RAPIDASH
-    level: 36
+    level: 31
   }
   learnset {
     level {
@@ -12578,11 +12578,11 @@ species {
   }
   type: TYPE_WATER
   type2: TYPE_PSYCHIC
-  hp: 90
-  atk: 65
-  def: 65
-  spatk: 65
-  spdef: 40
+  hp: 92
+  atk: 70
+  def: 78
+  spatk: 78
+  spdef: 72
   spe: 15
   ability: ABILITY_REGENERATOR
   ability: ABILITY_WATER_VEIL
@@ -12594,11 +12594,11 @@ species {
   tier: 4
   evo {
     to: SPECIES_SLOWBRO
-    level: 36
+    level: 38
   }
   evo {
     to: SPECIES_SLOWKING
-    level: 36
+    level: 38
   }
   learnset {
     level {
@@ -12736,7 +12736,7 @@ species {
   }
   type: TYPE_WATER
   type2: TYPE_PSYCHIC
-  hp: 95
+  hp: 107
   atk: 75
   def: 110
   spatk: 100
@@ -12744,7 +12744,7 @@ species {
   spe: 30
   ability: ABILITY_REGENERATOR
   ability: ABILITY_UNAWARE
-  ability: ABILITY_TWISTED_DIMENSION
+  ability: ABILITY_ARMOR_TAIL
   innate: ABILITY_OBLIVIOUS
   innate: ABILITY_NATURAL_CURE
   innate: ABILITY_SHELL_ARMOR
@@ -31702,7 +31702,7 @@ species {
   }
   type: TYPE_WATER
   type2: TYPE_PSYCHIC
-  hp: 95
+  hp: 107
   atk: 75
   def: 80
   spatk: 100
@@ -31710,7 +31710,7 @@ species {
   spe: 30
   ability: ABILITY_REGENERATOR
   ability: ABILITY_UNAWARE
-  ability: ABILITY_TWISTED_DIMENSION
+  ability: ABILITY_CLOUD_NINE
   innate: ABILITY_OBLIVIOUS
   innate: ABILITY_ANALYTIC
   innate: ABILITY_SHELL_ARMOR
@@ -129694,18 +129694,18 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_STEEL
-  hp: 90
-  atk: 110
-  def: 100
+  hp: 99
+  atk: 127
+  def: 108
   spatk: 65
   spdef: 70
   spe: 60
-  ability: ABILITY_FUR_COAT
+  ability: ABILITY_STEELWORKER
   ability: ABILITY_LOOTER
-  ability: ABILITY_IRON_BARBS
+  ability: ABILITY_UNNERVE
   innate: ABILITY_TOUGH_CLAWS
   innate: ABILITY_BATTLE_ARMOR
-  innate: ABILITY_STEELY_SPIRIT
+  innate: ABILITY_IRON_BARBS
   percent_female: 50
   learnset {
     level {
@@ -152926,7 +152926,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_SLYDUCK
-    level: 56
+    level: 50
   }
   learnset {
     level {
@@ -161279,7 +161279,7 @@ species {
   form_of: SPECIES_SLOWBRO
   type: TYPE_WATER
   type2: TYPE_PSYCHIC
-  hp: 95
+  hp: 107
   atk: 75
   def: 180
   spatk: 130
@@ -163970,11 +163970,11 @@ species {
   form_of: SPECIES_DIGLETT
   type: TYPE_GROUND
   type2: TYPE_STEEL
-  hp: 10
-  atk: 55
-  def: 30
+  hp: 29
+  atk: 69
+  def: 41
   spatk: 35
-  spdef: 45
+  spdef: 47
   spe: 90
   ability: ABILITY_SAND_RUSH
   ability: ABILITY_ARENA_TRAP
@@ -163986,7 +163986,7 @@ species {
   tier: 1
   evo {
     to: SPECIES_DUGTRIO_ALOLAN
-    level: 26
+    level: 25
   }
   learnset {
     level {
@@ -164100,7 +164100,7 @@ species {
   no_flip: true
   evo {
     to: SPECIES_PENTADUG_ALOLAN
-    level: 30
+    level: 47
   }
   learnset {
     level {
@@ -164199,10 +164199,10 @@ species {
   id: SPECIES_MEOWTH_ALOLAN
   form_of: SPECIES_MEOWTH
   type: TYPE_DARK
-  hp: 40
-  atk: 45
-  def: 35
-  spatk: 75
+  hp: 52
+  atk: 52
+  def: 47
+  spatk: 57
   spdef: 40
   spe: 90
   ability: ABILITY_PICKPOCKET
@@ -164215,7 +164215,7 @@ species {
   tier: 2
   evo {
     to: SPECIES_PERSIAN_ALOLAN
-    level: 28
+    level: 45
   }
   learnset {
     level {
@@ -164314,18 +164314,18 @@ species {
   id: SPECIES_PERSIAN_ALOLAN
   form_of: SPECIES_PERSIAN
   type: TYPE_DARK
-  hp: 65
-  atk: 78
-  def: 65
-  spatk: 105
-  spdef: 65
-  spe: 117
-  ability: ABILITY_FUR_COAT
-  ability: ABILITY_PRANKSTER
-  ability: ABILITY_ELUDE
-  innate: ABILITY_COWARD
-  innate: ABILITY_PRIM_AND_PROPER
-  innate: ABILITY_LOW_BLOW
+  hp: 77
+  atk: 64
+  def: 67
+  spatk: 106
+  spdef: 88
+  spe: 127
+  ability: ABILITY_SURPRISE
+  ability: ABILITY_OVERCOAT
+  ability: ABILITY_PICKPOCKET
+  innate: ABILITY_WONDER_SKIN
+  innate: ABILITY_FUR_COAT
+  innate: ABILITY_ON_THE_PROWL
   percent_female: 50
   learnset {
     level {
@@ -164430,23 +164430,23 @@ species {
   form_of: SPECIES_GEODUDE
   type: TYPE_ROCK
   type2: TYPE_ELECTRIC
-  hp: 40
-  atk: 80
-  def: 75
+  hp: 52
+  atk: 81
+  def: 81
   spatk: 30
-  spdef: 40
+  spdef: 59
   spe: 35
-  ability: ABILITY_MAGNET_PULL
-  ability: ABILITY_GALVANIZE
+  ability: ABILITY_ELECTRO_BOOSTER
+  ability: ABILITY_LOOSE_ROCKS
   ability: ABILITY_FORT_KNOX
   innate: ABILITY_LETS_ROLL
-  innate: ABILITY_STURDY
+  innate: ABILITY_MAGNET_PULL
   innate: ABILITY_STATIC
   percent_female: 50
   tier: 1
   evo {
     to: SPECIES_GRAVELER_ALOLAN
-    level: 23
+    level: 22
   }
   learnset {
     level {
@@ -164559,22 +164559,22 @@ species {
   form_of: SPECIES_GRAVELER
   type: TYPE_ROCK
   type2: TYPE_ELECTRIC
-  hp: 55
-  atk: 95
-  def: 90
+  hp: 69
+  atk: 101
+  def: 101
   spatk: 45
-  spdef: 60
+  spdef: 70
   spe: 45
-  ability: ABILITY_MAGNET_PULL
-  ability: ABILITY_GALVANIZE
+  ability: ABILITY_GROUND_SHOCK
+  ability: ABILITY_LOOSE_ROCKS
   ability: ABILITY_FORT_KNOX
   innate: ABILITY_LETS_ROLL
-  innate: ABILITY_STURDY
-  innate: ABILITY_STATIC
+  innate: ABILITY_MAGNET_PULL
+  innate: ABILITY_GALVANIZE
   percent_female: 50
   evo {
     to: SPECIES_GOLEM_ALOLAN
-    level: 32
+    level: 39
   }
   learnset {
     level {
@@ -164685,11 +164685,11 @@ species {
   spatk: 45
   spdef: 95
   spe: 45
-  ability: ABILITY_MAGNET_PULL
-  ability: ABILITY_MEGA_LAUNCHER
+  ability: ABILITY_STURDY
+  ability: ABILITY_AFTERMATH
   ability: ABILITY_FORT_KNOX
-  innate: ABILITY_GROUND_SHOCK
-  innate: ABILITY_STURDY
+  innate: ABILITY_MEGA_LAUNCHER
+  innate: ABILITY_MAGNET_PULL
   innate: ABILITY_GALVANIZE
   percent_female: 50
   learnset {
@@ -165306,23 +165306,23 @@ species {
   id: SPECIES_MEOWTH_GALARIAN
   form_of: SPECIES_MEOWTH
   type: TYPE_STEEL
-  hp: 50
-  atk: 75
-  def: 55
-  spatk: 65
-  spdef: 40
+  hp: 68
+  atk: 66
+  def: 66
+  spatk: 47
+  spdef: 51
   spe: 40
-  ability: ABILITY_SNIPER
-  ability: ABILITY_ROUGH_SKIN
-  ability: ABILITY_UNNERVE
+  ability: ABILITY_STEELWORKER
+  ability: ABILITY_STALL
+  ability: ABILITY_LOOTER
   innate: ABILITY_TOUGH_CLAWS
-  innate: ABILITY_OPPORTUNIST
-  innate: ABILITY_PERFECTIONIST
+  innate: ABILITY_ROUGH_SKIN
+  innate: ABILITY_UNNERVE
   percent_female: 50
   tier: 2
   evo {
     to: SPECIES_PERRSERKER
-    level: 28
+    level: 45
   }
   learnset {
     level {
@@ -165445,7 +165445,7 @@ species {
   tier: 3
   evo {
     to: SPECIES_RAPIDASH_GALARIAN
-    level: 36
+    level: 31
   }
   learnset {
     level {
@@ -165647,11 +165647,11 @@ species {
   id: SPECIES_SLOWPOKE_GALARIAN
   form_of: SPECIES_SLOWPOKE
   type: TYPE_PSYCHIC
-  hp: 90
-  atk: 65
-  def: 65
-  spatk: 65
-  spdef: 40
+  hp: 92
+  atk: 70
+  def: 78
+  spatk: 78
+  spdef: 72
   spe: 15
   ability: ABILITY_UNAWARE
   ability: ABILITY_CLOUD_NINE
@@ -165663,11 +165663,11 @@ species {
   tier: 4
   evo {
     to: SPECIES_SLOWBRO_GALARIAN
-    level: 36
+    level: 38
   }
   evo {
     to: SPECIES_SLOWKING_GALARIAN
-    level: 36
+    level: 38
   }
   learnset {
     level {
@@ -165780,7 +165780,7 @@ species {
   form_of: SPECIES_SLOWBRO
   type: TYPE_POISON
   type2: TYPE_PSYCHIC
-  hp: 95
+  hp: 107
   atk: 110
   def: 90
   spatk: 110
@@ -166634,7 +166634,7 @@ species {
   form_of: SPECIES_SLOWKING
   type: TYPE_POISON
   type2: TYPE_PSYCHIC
-  hp: 95
+  hp: 107
   atk: 65
   def: 80
   spatk: 110
@@ -186921,7 +186921,7 @@ species {
   id: SPECIES_SLOWKING_MEGA
   form_of: SPECIES_SLOWKING
   type: TYPE_PSYCHIC
-  hp: 95
+  hp: 107
   atk: 85
   def: 80
   spatk: 130
@@ -190740,7 +190740,7 @@ species {
   form_of: SPECIES_SLOWBRO
   type: TYPE_POISON
   type2: TYPE_PSYCHIC
-  hp: 95
+  hp: 107
   atk: 150
   def: 110
   spatk: 150
@@ -190784,7 +190784,7 @@ species {
   form_of: SPECIES_SLOWKING
   type: TYPE_POISON
   type2: TYPE_PSYCHIC
-  hp: 95
+  hp: 107
   atk: 70
   def: 110
   spatk: 135
@@ -205108,7 +205108,7 @@ species {
   no_flip: true
   evo {
     to: SPECIES_ALAKAZAM_REDUX
-    level: 32
+    level: 39
   }
   learnset {
     level {
@@ -207267,7 +207267,7 @@ species {
   percent_female: 25
   evo {
     to: SPECIES_MACHOKE_REDUX
-    level: 23
+    level: 16
   }
   learnset {
     level {
@@ -207379,7 +207379,7 @@ species {
   no_flip: true
   evo {
     to: SPECIES_MACHAMP_REDUX
-    level: 32
+    level: 39
   }
   learnset {
     level {
@@ -207986,22 +207986,22 @@ species {
   form_of: SPECIES_GROWLITHE
   type: TYPE_FIRE
   type2: TYPE_GRASS
-  hp: 55
-  atk: 60
+  hp: 75
+  atk: 70
   def: 65
   spatk: 50
-  spdef: 60
-  spe: 60
+  spdef: 63
+  spe: 77
+  ability: ABILITY_OVERGROW
+  ability: ABILITY_STENCH
   ability: ABILITY_SCARE
-  ability: ABILITY_FERTILIZE
-  ability: ABILITY_TOUGH_CLAWS
   innate: ABILITY_RAW_WOOD
-  innate: ABILITY_STENCH
+  innate: ABILITY_TOUGH_CLAWS
   innate: ABILITY_FLASH_FIRE
   percent_female: 25
   evo {
     to: SPECIES_ARCANINE_REDUX
-    level: 45
+    level: 50
   }
   learnset {
     level {
@@ -215942,7 +215942,7 @@ species {
   tier: 4
   evo {
     to: SPECIES_SHYDUCK
-    level: 33
+    level: 26
   }
   learnset {
     level {
@@ -221592,11 +221592,11 @@ species {
   id: SPECIES_SPEAROW_REDUX
   form_of: SPECIES_SPEAROW
   type: TYPE_FIGHTING
-  hp: 45
-  atk: 62
-  def: 29
+  hp: 56
+  atk: 68
+  def: 44
   spatk: 26
-  spdef: 32
+  spdef: 52
   spe: 68
   ability: ABILITY_DEFIANT
   ability: ABILITY_SHARP_TALONS
@@ -221608,7 +221608,7 @@ species {
   tier: 3
   evo {
     to: SPECIES_FEAROW_REDUX
-    level: 24
+    level: 16
   }
   learnset {
     level {
@@ -221721,7 +221721,7 @@ species {
   tier: 3
   evo {
     to: SPECIES_FEAROW_REDUX_EVO
-    level: 40
+    level: 46
   }
   learnset {
     level {
