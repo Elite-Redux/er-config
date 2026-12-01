@@ -7443,10 +7443,10 @@ species {
   spdef: 140
   spe: 30
   ability: ABILITY_SELF_SUFFICIENT
-  ability: ABILITY_SHADOW_TAG
-  ability: ABILITY_SOUL_EATER
+  ability: ABILITY_ARENA_TRAP
+  ability: ABILITY_EFFECT_SPORE
   innate: ABILITY_PARASITIC_SPORES
-  innate: ABILITY_PHANTOM
+  innate: ABILITY_DRY_SKIN
   innate: ABILITY_OPPORTUNIST
   percent_female: 50
   learnset {
