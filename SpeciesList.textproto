@@ -221028,21 +221028,22 @@ species {
   }
   visuals {
     icon {
-      path: "munchlax/icon"
+      path: "munchlax/redux/icon"
       palette: 3
     }
     front {
       path: "munchlax/redux/front"
       anim: ANIM_V_SQUISH_AND_BOUNCE_SLOW
       coords {
-        size: 116
-        y_offset: 10
+        size: 102
+        y_offset: 7
       }
     }
     back {
       path: "munchlax/redux/back"
+      anim: BACK_ANIM_DIP_RIGHT_SIDE
       coords {
-        size: 103
+        size: 102
         y_offset: 5
       }
     }
@@ -221147,15 +221148,15 @@ species {
   }
   visuals {
     icon {
-      path: "snorlax/icon"
+      path: "snorlax/redux/icon"
       palette: 3
     }
     front {
       path: "snorlax/redux/front"
       anim: ANIM_V_STRETCH
       coords {
-        size: 135
-        y_offset: 1
+        size: 136
+        y_offset: 0
       }
     }
     back {
@@ -221163,6 +221164,7 @@ species {
       anim: BACK_ANIM_DIP_RIGHT_SIDE
       coords {
         size: 133
+        y_offset: 0
       }
     }
     palette: "snorlax/redux/normal"
