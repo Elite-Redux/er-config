@@ -4331,18 +4331,18 @@ species {
     pokemon_offset: 21
   }
   type: TYPE_POISON
-  hp: 55
-  atk: 47
-  def: 52
-  spatk: 40
-  spdef: 40
+  hp: 66
+  atk: 49
+  def: 68
+  spatk: 42
+  spdef: 57
   spe: 41
-  ability: ABILITY_GROWING_TOOTH
-  ability: ABILITY_HUSTLE
+  ability: ABILITY_POISON_ABSORB
+  ability: ABILITY_CUTE_CHARM
   ability: ABILITY_ANTICIPATION
   innate: ABILITY_POISON_POINT
   innate: ABILITY_RIVALRY
-  innate: ABILITY_RUN_AWAY
+  innate: ABILITY_ROUGH_SKIN
   percent_female: 100
   tier: 1
   evo {
@@ -4505,22 +4505,22 @@ species {
     pokemon_offset: 15
   }
   type: TYPE_POISON
-  hp: 70
-  atk: 62
-  def: 67
-  spatk: 55
-  spdef: 55
+  hp: 82
+  atk: 63
+  def: 77
+  spatk: 63
+  spdef: 77
   spe: 56
   ability: ABILITY_FRIEND_GUARD
-  ability: ABILITY_HUSTLE
-  ability: ABILITY_PARENTAL_BOND
+  ability: ABILITY_DAZZLING
+  ability: ABILITY_STALL
   innate: ABILITY_POISON_POINT
   innate: ABILITY_RIVALRY
-  innate: ABILITY_ANTICIPATION
+  innate: ABILITY_ROUGH_SKIN
   percent_female: 100
   evo {
     to: SPECIES_NIDOQUEEN
-    level: 20
+    level: 36
   }
   learnset {
     level {
@@ -4789,12 +4789,12 @@ species {
     pokemon_offset: 20
   }
   type: TYPE_POISON
-  hp: 46
-  atk: 57
-  def: 40
+  hp: 56
+  atk: 77
+  def: 42
   spatk: 40
-  spdef: 40
-  spe: 50
+  spdef: 42
+  spe: 66
   ability: ABILITY_GROWING_TOOTH
   ability: ABILITY_HUSTLE
   ability: ABILITY_ANTICIPATION
@@ -4925,12 +4925,12 @@ species {
     pokemon_offset: 15
   }
   type: TYPE_POISON
-  hp: 61
-  atk: 72
-  def: 57
+  hp: 76
+  atk: 82
+  def: 64
   spatk: 55
-  spdef: 55
-  spe: 65
+  spdef: 59
+  spe: 82
   ability: ABILITY_VIOLENT_RUSH
   ability: ABILITY_HUSTLE
   ability: ABILITY_HYPER_AGGRESSIVE
@@ -4940,7 +4940,7 @@ species {
   percent_female: 0
   evo {
     to: SPECIES_NIDOKING
-    level: 20
+    level: 36
   }
   learnset {
     level {
@@ -5213,24 +5213,24 @@ species {
     pokemon_offset: 20
   }
   type: TYPE_FAIRY
-  hp: 70
+  hp: 84
   atk: 45
-  def: 48
-  spatk: 60
-  spdef: 65
-  spe: 35
-  ability: ABILITY_FAIRY_AURA
+  def: 69
+  spatk: 68
+  spdef: 88
+  spe: 55
+  ability: ABILITY_FRIEND_GUARD
   ability: ABILITY_UNAWARE
-  ability: ABILITY_MAGIC_GUARD
+  ability: ABILITY_CUTE_CHARM
   innate: ABILITY_WONDER_SKIN
-  innate: ABILITY_OVERCOAT
   innate: ABILITY_MOON_SPIRIT
+  innate: ABILITY_MAGIC_GUARD
   percent_female: 75
   tier: 1
   no_flip: true
   evo {
     to: SPECIES_CLEFABLE
-    level: 20
+    level: 36
   }
   learnset {
     level {
@@ -5572,7 +5572,7 @@ species {
   bp_cost: 10
   evo {
     to: SPECIES_NINETALES
-    level: 20
+    level: 36
   }
   learnset {
     level {
@@ -5963,23 +5963,23 @@ species {
   }
   type: TYPE_NORMAL
   type2: TYPE_FAIRY
-  hp: 105
+  hp: 122
   atk: 45
-  def: 30
-  spatk: 80
-  spdef: 43
-  spe: 20
-  ability: ABILITY_LULLABY
+  def: 59
+  spatk: 89
+  spdef: 68
+  spe: 26
+  ability: ABILITY_CUTE_CHARM
   ability: ABILITY_COMPETITIVE
   ability: ABILITY_MAGIC_GUARD
-  innate: ABILITY_CUTE_CHARM
+  innate: ABILITY_LULLABY
   innate: ABILITY_INFLATABLE
-  innate: ABILITY_LETS_ROLL
+  innate: ABILITY_DREAMCATCHER
   percent_female: 75
   no_flip: true
   evo {
     to: SPECIES_WIGGLYTUFF
-    level: 20
+    level: 36
   }
   learnset {
     level {
@@ -6147,16 +6147,16 @@ species {
   }
   type: TYPE_NORMAL
   type2: TYPE_FAIRY
-  hp: 120
-  atk: 70
+  hp: 144
+  atk: 77
   def: 45
-  spatk: 113
+  spatk: 117
   spdef: 80
   spe: 45
-  ability: ABILITY_LULLABY
-  ability: ABILITY_COMPETITIVE
-  ability: ABILITY_MAGIC_GUARD
-  innate: ABILITY_CUTE_CHARM
+  ability: ABILITY_BEAUTIFUL_MUSIC
+  ability: ABILITY_DREAMCATCHER
+  ability: ABILITY_FRISK
+  innate: ABILITY_LULLABY
   innate: ABILITY_INFLATABLE
   innate: ABILITY_FUR_COAT
   percent_female: 75
@@ -6335,23 +6335,23 @@ species {
   }
   type: TYPE_POISON
   type2: TYPE_FLYING
-  hp: 40
-  atk: 45
-  def: 35
-  spatk: 40
-  spdef: 40
-  spe: 55
-  ability: ABILITY_INNER_FOCUS
+  hp: 49
+  atk: 56
+  def: 39
+  spatk: 51
+  spdef: 47
+  spe: 77
+  ability: ABILITY_DEVIATE
   ability: ABILITY_INFILTRATOR
-  ability: ABILITY_OPPORTUNIST
+  ability: ABILITY_AMBUSH
   innate: ABILITY_SNIPER
-  innate: ABILITY_NOCTURNAL
+  innate: ABILITY_INNER_FOCUS
   innate: ABILITY_MOUNTAINEER
   percent_female: 50
   tier: 1
   evo {
     to: SPECIES_GOLBAT
-    level: 22
+    level: 21
   }
   learnset {
     level {
@@ -6545,7 +6545,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_CROBAT
-    level: 32
+    level: 38
   }
   learnset {
     level {
@@ -6934,11 +6934,11 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_VILEPLUME
-    level: 30
+    level: 36
   }
   evo {
     to: SPECIES_BELLOSSOM
-    level: 30
+    level: 36
   }
   learnset {
     level {
@@ -7249,7 +7249,7 @@ species {
   tier: 2
   evo {
     to: SPECIES_PARASECT
-    level: 24
+    level: 25
   }
   learnset {
     level {
@@ -27549,24 +27549,24 @@ species {
     pokemon_offset: 23
   }
   type: TYPE_FAIRY
-  hp: 50
+  hp: 66
   atk: 25
-  def: 28
-  spatk: 45
-  spdef: 55
-  spe: 15
-  ability: ABILITY_FAIRY_AURA
+  def: 54
+  spatk: 48
+  spdef: 66
+  spe: 48
+  ability: ABILITY_MOON_SPIRIT
   ability: ABILITY_UNAWARE
-  ability: ABILITY_MAGIC_GUARD
+  ability: ABILITY_CUTE_CHARM
   innate: ABILITY_WONDER_SKIN
   innate: ABILITY_OVERCOAT
-  innate: ABILITY_MOON_SPIRIT
+  innate: ABILITY_MAGIC_GUARD
   percent_female: 75
   tier: 2
   no_flip: true
   evo {
     to: SPECIES_CLEFAIRY
-    level: 10
+    level: 16
   }
   learnset {
     level {
@@ -27715,24 +27715,24 @@ species {
   }
   type: TYPE_NORMAL
   type2: TYPE_FAIRY
-  hp: 90
-  atk: 30
-  def: 15
-  spatk: 48
-  spdef: 20
-  spe: 15
+  hp: 99
+  atk: 36
+  def: 36
+  spatk: 68
+  spdef: 46
+  spe: 22
   ability: ABILITY_LULLABY
   ability: ABILITY_COMPETITIVE
-  ability: ABILITY_MAGIC_GUARD
-  innate: ABILITY_CUTE_CHARM
+  ability: ABILITY_CUTE_CHARM
+  innate: ABILITY_SWEET_DREAMS
   innate: ABILITY_INFLATABLE
-  innate: ABILITY_LETS_ROLL
+  innate: ABILITY_MAGIC_GUARD
   percent_female: 75
   tier: 1
   no_flip: true
   evo {
     to: SPECIES_JIGGLYPUFF
-    level: 10
+    level: 16
   }
   learnset {
     level {
@@ -163712,7 +163712,7 @@ species {
   tier: 4
   evo {
     to: SPECIES_NINETALES_ALOLAN
-    level: 20
+    level: 36
   }
   learnset {
     level {
@@ -187437,9 +187437,9 @@ species {
   form_of: SPECIES_WIGGLYTUFF
   type: TYPE_FIGHTING
   type2: TYPE_FAIRY
-  hp: 120
+  hp: 144
   atk: 133
-  def: 45
+  def: 56
   spatk: 100
   spdef: 40
   spe: 135
@@ -187527,9 +187527,9 @@ species {
   form_of: SPECIES_WIGGLYTUFF
   type: TYPE_FIRE
   type2: TYPE_FAIRY
-  hp: 120
+  hp: 144
   atk: 90
-  def: 55
+  def: 66
   spatk: 140
   spdef: 108
   spe: 60
@@ -215388,24 +215388,24 @@ species {
   id: SPECIES_CLEFFA_REDUX
   form_of: SPECIES_CLEFFA
   type: TYPE_ROCK
-  hp: 50
+  hp: 56
   atk: 15
-  def: 28
-  spatk: 55
-  spdef: 55
-  spe: 15
+  def: 64
+  spatk: 66
+  spdef: 66
+  spe: 40
   ability: ABILITY_FRIEND_GUARD
-  ability: ABILITY_MAGIC_GUARD
-  ability: ABILITY_LOOSE_ROCKS
-  innate: ABILITY_SOLID_ROCK
-  innate: ABILITY_DAZZLING
+  ability: ABILITY_SOLID_ROCK
+  ability: ABILITY_DAZZLING
+  innate: ABILITY_ROUGH_SKIN
   innate: ABILITY_NOCTURNAL
+  innate: ABILITY_LOOSE_ROCKS
   percent_female: 75
   tier: 2
   no_flip: true
   evo {
     to: SPECIES_CLEFAIRY_REDUX
-    level: 10
+    level: 16
   }
   learnset {
     level {
@@ -215481,24 +215481,24 @@ species {
   id: SPECIES_CLEFAIRY_REDUX
   form_of: SPECIES_CLEFAIRY
   type: TYPE_ROCK
-  hp: 70
-  atk: 20
-  def: 58
-  spatk: 70
-  spdef: 65
-  spe: 40
+  hp: 74
+  atk: 38
+  def: 88
+  spatk: 77
+  spdef: 79
+  spe: 53
   ability: ABILITY_FRIEND_GUARD
-  ability: ABILITY_MAGIC_GUARD
-  ability: ABILITY_LOOSE_ROCKS
+  ability: ABILITY_DAZZLING
+  ability: ABILITY_PHOTON_BURST
+  innate: ABILITY_SYNCHRONIZE
   innate: ABILITY_SOLID_ROCK
-  innate: ABILITY_DAZZLING
-  innate: ABILITY_NOCTURNAL
+  innate: ABILITY_LOOSE_ROCKS
   percent_female: 75
   tier: 1
   no_flip: true
   evo {
     to: SPECIES_CLEFABLE_REDUX
-    level: 20
+    level: 36
   }
   learnset {
     level {
