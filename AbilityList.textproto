@@ -5716,7 +5716,7 @@ ability {
   id: ABILITY_CHANDELIER
   name: "Chandelier"
   description: "Illuminate + Pyromancy."
-  expanded_description: "Boosts the user's accuracy by 1.2x. Removes Ghost-type from the target when landing an attack. Multiplies the burn chance of all moves by 5x. Does not interact with Flame Body.""
+  expanded_description: "Boosts the user's accuracy by 1.2x. Removes Ghost-type from the target when landing an attack. Multiplies the burn chance of all moves by 5x. Does not interact with Flame Body."
 }
 ability {
   id: ABILITY_FOGGY_EYE
