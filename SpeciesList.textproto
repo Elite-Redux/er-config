@@ -12899,7 +12899,7 @@ species {
   tier: 3
   evo {
     to: SPECIES_MAGNETON
-    level: 30
+    level: 31
   }
   learnset {
     level {
@@ -178913,22 +178913,22 @@ species {
   form_of: SPECIES_GROWLITHE
   type: TYPE_FIRE
   type2: TYPE_ROCK
-  hp: 60
+  hp: 80
   atk: 75
-  def: 45
-  spatk: 65
-  spdef: 50
-  spe: 55
-  ability: ABILITY_ROCK_HEAD
-  ability: ABILITY_INTIMIDATE
-  ability: ABILITY_MINERALIZE
-  innate: ABILITY_FLUFFY
-  innate: ABILITY_PREDATOR
-  innate: ABILITY_VIOLENT_RUSH
+  def: 64
+  spatk: 54
+  spdef: 52
+  spe: 75
+  ability: ABILITY_MOUNTAINEER
+  ability: ABILITY_SCARE
+  ability: ABILITY_OVERCOAT
+  innate: ABILITY_FRISK
+  innate: ABILITY_ROCK_HEAD
+  innate: ABILITY_MINERALIZE
   percent_female: 25
   evo {
     to: SPECIES_ARCANINE_HISUIAN
-    level: 45
+    level: 50
   }
   learnset {
     level {
