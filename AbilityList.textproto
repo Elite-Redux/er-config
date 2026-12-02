@@ -3649,8 +3649,8 @@ ability {
 ability {
   id: ABILITY_PARASITIC_SPORES
   name: "Parasitic Spores"
-  description: "Deals 1/8 HP damage to non-Ghost. Spreads on contact."
-  expanded_description: "Gain parasitic spores on entry. Each turn, affected Pokemon lose 1/8 max HP (Ghost types immune). When using contact moves, spread spores to the target. Spores persist until switch-out."
+  description: "Deals 1/8 HP damage to non-Grass. Spreads on contact."
+  expanded_description: "Gain parasitic spores on entry. Each turn, affected Pokemon lose 1/8 max HP (Grass types immune). When using contact moves, spread spores to the target. Spores persist until switch-out."
 }
 ability {
   id: ABILITY_POISON_PUPPETEER
