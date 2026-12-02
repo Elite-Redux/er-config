@@ -124208,7 +124208,7 @@ species {
   ability: ABILITY_DUAL_WIELD
   innate: ABILITY_TORRENT
   innate: ABILITY_SNIPER
-  innate: ABILITY_SUPER_LUCK
+  innate: ABILITY_SNIPER
   percent_female: 12.5
   learnset {
     level {
@@ -170470,7 +170470,6 @@ species {
   id: SPECIES_CHERRIM_SUNSHINE
   form_of: SPECIES_CHERRIM
   type: TYPE_GRASS
-  type2: TYPE_FIRE
   hp: 70
   atk: 100
   def: 70
