@@ -5234,7 +5234,7 @@ moves {
   type: TYPE_FIRE
   target: SELECTED
   power: 130
-  accuracy: 100
+  accuracy: 90
   pp: 5
   effect_chance: 100
   mirror_move_affected: true
@@ -5897,7 +5897,7 @@ moves {
   type: TYPE_PSYCHIC
   target: SELECTED
   power: 140
-  accuracy: 100
+  accuracy: 90
   pp: 5
   effect_chance: 100
   mirror_move_affected: true
@@ -7248,7 +7248,7 @@ moves {
   type: TYPE_DRAGON
   target: SELECTED
   power: 130
-  accuracy: 100
+  accuracy: 90
   pp: 5
   effect_chance: 100
   mirror_move_affected: true
@@ -7297,7 +7297,7 @@ moves {
   type: TYPE_GRASS
   target: SELECTED
   power: 130
-  accuracy: 100
+  accuracy: 91
   pp: 5
   effect_chance: 100
   mirror_move_affected: true
@@ -10934,7 +10934,7 @@ moves {
   type: TYPE_FAIRY
   target: SELECTED
   power: 130
-  accuracy: 100
+  accuracy: 90
   pp: 5
   effect_chance: 100
   mirror_move_affected: true

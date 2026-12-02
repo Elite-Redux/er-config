@@ -24944,6 +24944,7 @@ species {
     pokemon_offset: 11
   }
   type: TYPE_FIRE
+  type2: TYPE_GROUND
   hp: 63
   atk: 64
   def: 58
@@ -25075,6 +25076,7 @@ species {
     trainer_offset: 1
   }
   type: TYPE_FIRE
+  type2: TYPE_GROUND
   hp: 78
   atk: 84
   def: 78
@@ -46893,11 +46895,11 @@ species {
   spdef: 40
   spe: 20
   ability: ABILITY_FRIEND_GUARD
-  ability: ABILITY_ANTICIPATION
+  ability: ABILITY_RUN_AWAY
   ability: ABILITY_SAP_SIPPER
   innate: ABILITY_THICK_FAT
-  innate: ABILITY_WATER_VEIL
-  innate: ABILITY_RUN_AWAY
+  innate: ABILITY_HUGE_POWER
+  innate: ABILITY_AMPHIBIOUS
   percent_female: 75
   tier: 3
   evo {
@@ -53041,6 +53043,7 @@ species {
     pokemon_offset: 7
   }
   type: TYPE_POISON
+  type2: TYPE_DARK
   hp: 73
   atk: 100
   def: 60
@@ -63728,18 +63731,18 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_BUG
-  hp: 77
+  hp: 87
   atk: 85
-  def: 51
-  spatk: 85
-  spdef: 51
+  def: 71
+  spatk: 92
+  spdef: 71
   spe: 85
-  ability: ABILITY_HYDRATE
-  ability: ABILITY_PERFECTIONIST
-  ability: ABILITY_DRIZZLE
-  innate: ABILITY_MOUNTAINEER
-  innate: ABILITY_TECHNICIAN
-  innate: ABILITY_SOUNDPROOF
+  ability: ABILITY_PRESTO
+  ability: ABILITY_HEALER
+  ability: ABILITY_AMPLIFIER
+  innate: ABILITY_POLLINATE
+  innate: ABILITY_RESONANCE
+  innate: ABILITY_SWARM
   percent_female: 50
   learnset {
     level {
