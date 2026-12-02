@@ -15021,7 +15021,7 @@ moves {
   type: TYPE_NORMAL
   target: SELECTED
   power: 120
-  accuracy: 100
+  accuracy: 85
   pp: 5
   contact: true
   ignores_protect: true

@@ -177968,7 +177968,7 @@ species {
   id: SPECIES_ZARUDE_DADA
   randomizer_banned: LEGENDARY
   form_of: SPECIES_ZARUDE
-  type: TYPE_FAIRY
+  type: TYPE_DARK
   type2: TYPE_GRASS
   hp: 105
   atk: 100
@@ -183595,7 +183595,7 @@ species {
   spdef: 106
   spe: 88
   ability: ABILITY_FRISK
-  ability: ABILITY_ANTICIPATION
+  ability: ABILITY_SPIKE_ARMOR
   ability: ABILITY_VITAL_SPIRIT
   innate: ABILITY_HAND_BARNACLES
   innate: ABILITY_TOUGH_CLAWS
