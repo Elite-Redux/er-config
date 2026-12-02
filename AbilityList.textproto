@@ -6590,3 +6590,8 @@ ability {
   name: "Projectail"
   description: "Slash moves are Mega Launcher, 1.3x power, no contact."
 }
+ability {
+  id: ABILITY_CURSED_DOLL
+  name: "Cursed Doll"
+  description: "Bad Omen + Fearless"
+}
