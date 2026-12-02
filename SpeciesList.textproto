@@ -124029,10 +124029,12 @@ species {
     tutor: MOVE_FLIP_TURN
     tutor: MOVE_FOCUS_BLAST
     tutor: MOVE_HAZE
+    tutor: MOVE_HYDRO_PUMP
     tutor: MOVE_ICE_BEAM
     tutor: MOVE_LIFE_DEW
     tutor: MOVE_LIQUIDATION
     tutor: MOVE_MIST
+    tutor: MOVE_RAIN_DANCE
     tutor: MOVE_SOAK
     tutor: MOVE_SPIKES
     tutor: MOVE_SURF
@@ -124041,8 +124043,6 @@ species {
     tutor: MOVE_TRICK
     tutor: MOVE_WATER_PULSE
     tutor: MOVE_WHIRLPOOL
-    tutor: MOVE_HYDRO_PUMP
-    tutor: MOVE_RAIN_DANCE
   }
   visuals {
     icon {
@@ -124142,10 +124142,12 @@ species {
     tutor: MOVE_FLIP_TURN
     tutor: MOVE_FOCUS_BLAST
     tutor: MOVE_HAZE
+    tutor: MOVE_HYDRO_PUMP
     tutor: MOVE_ICE_BEAM
     tutor: MOVE_LIFE_DEW
     tutor: MOVE_LIQUIDATION
     tutor: MOVE_MIST
+    tutor: MOVE_RAIN_DANCE
     tutor: MOVE_SOAK
     tutor: MOVE_SPIKES
     tutor: MOVE_SURF
@@ -124154,8 +124156,6 @@ species {
     tutor: MOVE_TRICK
     tutor: MOVE_WATER_PULSE
     tutor: MOVE_WHIRLPOOL
-    tutor: MOVE_HYDRO_PUMP
-    tutor: MOVE_RAIN_DANCE
   }
   visuals {
     icon {
@@ -124229,6 +124229,7 @@ species {
       move: MOVE_LOCK_ON
       move: MOVE_SUCKER_PUNCH
       move: MOVE_WATER_PLEDGE
+      move: MOVE_DOUBLE_HIT
     }
     level {
       level: 24
@@ -124237,6 +124238,8 @@ species {
       move: MOVE_SMOKESCREEN
       move: MOVE_SNIPE_SHOT
       move: MOVE_RAPID_RIVER
+      move: MOVE_AIR_CUTTER
+      move: MOVE_DEVIOUS_SHOT
     }
     level {
       level: 37
@@ -124246,6 +124249,7 @@ species {
       move: MOVE_SPIKE_CANNON
       move: MOVE_ZING_ZAP
       move: MOVE_LIGHTNING_BULLET
+      move: MOVE_AURA_FORCE
     }
     level {
       level: 46
@@ -124271,11 +124275,13 @@ species {
     tutor: MOVE_FOCUS_BLAST
     tutor: MOVE_GIGA_IMPACT
     tutor: MOVE_HAZE
+    tutor: MOVE_HYDRO_PUMP
     tutor: MOVE_HYPER_BEAM
     tutor: MOVE_ICE_BEAM
     tutor: MOVE_LIFE_DEW
     tutor: MOVE_LIQUIDATION
     tutor: MOVE_MIST
+    tutor: MOVE_RAIN_DANCE
     tutor: MOVE_SOAK
     tutor: MOVE_SPIKES
     tutor: MOVE_SURF
@@ -124284,8 +124290,7 @@ species {
     tutor: MOVE_TRICK
     tutor: MOVE_WATER_PULSE
     tutor: MOVE_WHIRLPOOL
-    tutor: MOVE_HYDRO_PUMP
-    tutor: MOVE_RAIN_DANCE
+    tutor: MOVE_X_SCISSOR
   }
   visuals {
     icon {
