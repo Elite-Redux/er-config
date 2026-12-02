@@ -184043,19 +184043,19 @@ species {
   }
   visuals {
     icon {
-      path: "question_mark/icon"
+      path: "heatran/mega/icon"
     }
     front {
-      path: "question_mark/circled/front"
+      path: "heatran/mega/front"
     }
     back {
-      path: "question_mark/circled/back"
+      path: "heatran/mega/back"
       coords {
-        y_offset: 1
+        y_offset: 15
       }
     }
-    palette: "question_mark/circled/normal"
-    shiny: "question_mark/circled/shiny"
+    palette: "heatran/mega/normal"
+    shiny: "heatran/mega/shiny"
   }
 }
 species {
@@ -184081,19 +184081,19 @@ species {
   }
   visuals {
     icon {
-      path: "question_mark/icon"
+      path: "darkrai/mega/icon"
     }
     front {
-      path: "question_mark/circled/front"
+      path: "darkrai/mega/front"
     }
     back {
-      path: "question_mark/circled/back"
+      path: "darkrai/mega/back"
       coords {
-        y_offset: 1
+        y_offset: 0
       }
     }
-    palette: "question_mark/circled/normal"
-    shiny: "question_mark/circled/shiny"
+    palette: "darkrai/mega/normal"
+    shiny: "darkrai/mega/shiny"
   }
 }
 species {
@@ -184334,19 +184334,19 @@ species {
   }
   visuals {
     icon {
-      path: "question_mark/icon"
+      path: "zeraora/mega/icon"
     }
     front {
-      path: "question_mark/circled/front"
+      path: "zeraora/mega/front"
     }
     back {
-      path: "question_mark/circled/back"
+      path: "zeraora/mega/back"
       coords {
-        y_offset: 1
+        y_offset: 9
       }
     }
-    palette: "question_mark/circled/normal"
-    shiny: "question_mark/circled/shiny"
+    palette: "zeraora/mega/normal"
+    shiny: "zeraora/mega/shiny"
   }
 }
 species {
