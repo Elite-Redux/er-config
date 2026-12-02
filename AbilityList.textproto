@@ -1979,8 +1979,8 @@ ability {
 ability {
   id: ABILITY_MAJESTIC_MOTH
   name: "Majestic Moth"
-  description: "On entry, raises highest calculated stat by one stage."
-  expanded_description: "Majestic Moth raises the user's highest calculated base stat by 1 stage when it enters battle."
+  description: "On entry, raises highest defensive by one stage."
+  expanded_description: "Majestic Moth raises the user\'s highest defensive base stat by 1 stage when it enters battle."
 }
 ability {
   id: ABILITY_SOUL_EATER
