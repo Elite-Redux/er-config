@@ -21217,6 +21217,7 @@ species {
     }
     palette: "ditto/normal"
     shiny: "ditto/shiny"
+    legendary: "ditto/legendaryshiny"
     anim {
       step {
         frame {
