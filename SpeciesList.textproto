@@ -1427,8 +1427,8 @@ species {
     }
     tutor: MOVE_BUG_BITE
     tutor: MOVE_ELECTROWEB
-    tutor: MOVE_STRING_SHOT
     tutor: MOVE_METEOROPATH_BALL
+    tutor: MOVE_STRING_SHOT
   }
   visuals {
     icon {
@@ -1550,9 +1550,9 @@ species {
     tutor: MOVE_COUNTER
     tutor: MOVE_ELECTROWEB
     tutor: MOVE_IRON_DEFENSE
+    tutor: MOVE_METEOROPATH_BALL
     tutor: MOVE_MIRROR_COAT
     tutor: MOVE_STRING_SHOT
-    tutor: MOVE_METEOROPATH_BALL
   }
   visuals {
     icon {
@@ -1640,6 +1640,7 @@ species {
       move: MOVE_CAMOUFLAGE
       move: MOVE_CAPTIVATE
       move: MOVE_SILVER_WIND
+      move: MOVE_ROUND
     }
     level {
       level: 24
@@ -1652,6 +1653,7 @@ species {
       level: 37
       move: MOVE_DREAM_EATER
       move: MOVE_TELEPORT
+      move: MOVE_WRING_OUT
     }
     level {
       level: 46
@@ -1676,6 +1678,7 @@ species {
     tutor: MOVE_HURRICANE
     tutor: MOVE_HYPER_BEAM
     tutor: MOVE_IRON_DEFENSE
+    tutor: MOVE_METEOROPATH_BALL
     tutor: MOVE_MIRROR_COAT
     tutor: MOVE_PSYBEAM
     tutor: MOVE_PSYCHIC
@@ -1694,7 +1697,7 @@ species {
     tutor: MOVE_WEATHER_BALL
     tutor: MOVE_WHIRLWIND
     tutor: MOVE_WING_ATTACK
-    tutor: MOVE_METEOROPATH_BALL
+    tutor: MOVE_HYPER_VOICE
   }
   visuals {
     icon {
@@ -13452,10 +13455,6 @@ species {
       level: 46
       move: MOVE_FISSURE
       move: MOVE_FLAIL
-    }
-    level {
-      level: 51
-      move: MOVE_BATON_PASS
     }
     tutor: MOVE_AGILITY
     tutor: MOVE_COVET
@@ -27587,7 +27586,6 @@ species {
       move: MOVE_LUCKY_CHANT
       move: MOVE_MOONLIGHT
       move: MOVE_SING
-      move: MOVE_BATON_PASS
     }
     level {
       level: 46
@@ -27760,7 +27758,6 @@ species {
     }
     level {
       level: 56
-      move: MOVE_BATON_PASS
       move: MOVE_HEALING_WISH
       move: MOVE_MEMENTO
       move: MOVE_PERISH_SONG
@@ -106988,6 +106985,7 @@ species {
     tutor: MOVE_MIND_BREAK
     tutor: MOVE_MIRACLE_EYE
     tutor: MOVE_NASTY_PLOT
+    tutor: MOVE_NATURE_POWER
     tutor: MOVE_NIGHT_SLASH
     tutor: MOVE_PLUCK
     tutor: MOVE_PSYCHIC
@@ -106999,12 +106997,14 @@ species {
     tutor: MOVE_RETALIATE
     tutor: MOVE_STEALTH_ROCK
     tutor: MOVE_TAUNT
+    tutor: MOVE_TERRAIN_PULSE
     tutor: MOVE_TOPSY_TURVY
     tutor: MOVE_TRICK
     tutor: MOVE_TRICK_ROOM
     tutor: MOVE_X_SCISSOR
-    tutor: MOVE_TERRAIN_PULSE
-    tutor: MOVE_NATURE_POWER
+    tutor: MOVE_AURA_SPHERE
+    tutor: MOVE_FOCUS_BLAST
+    tutor: MOVE_POWER_GEM
   }
   visuals {
     icon {
@@ -107110,6 +107110,7 @@ species {
       move: MOVE_INSTRUCT
       move: MOVE_QUASH
       move: MOVE_STRENGTH
+      move: MOVE_SIGNAL_BEAM
     }
     level {
       level: 37
@@ -107151,6 +107152,7 @@ species {
     tutor: MOVE_MIND_BREAK
     tutor: MOVE_MIRACLE_EYE
     tutor: MOVE_NASTY_PLOT
+    tutor: MOVE_NATURE_POWER
     tutor: MOVE_NIGHT_SLASH
     tutor: MOVE_PLUCK
     tutor: MOVE_PSYCHIC
@@ -107162,12 +107164,14 @@ species {
     tutor: MOVE_RETALIATE
     tutor: MOVE_STEALTH_ROCK
     tutor: MOVE_TAUNT
+    tutor: MOVE_TERRAIN_PULSE
     tutor: MOVE_TOPSY_TURVY
     tutor: MOVE_TRICK
     tutor: MOVE_TRICK_ROOM
     tutor: MOVE_X_SCISSOR
-    tutor: MOVE_TERRAIN_PULSE
-    tutor: MOVE_NATURE_POWER
+    tutor: MOVE_AURA_SPHERE
+    tutor: MOVE_FOCUS_BLAST
+    tutor: MOVE_POWER_GEM
   }
   visuals {
     icon {
@@ -143708,7 +143712,6 @@ species {
     }
     level {
       level: 51
-      move: MOVE_BATON_PASS
       move: MOVE_JAW_LOCK
     }
     tutor: MOVE_BITE
@@ -150393,7 +150396,6 @@ species {
     }
     level {
       level: 51
-      move: MOVE_BATON_PASS
       move: MOVE_LUNAR_DANCE
       move: MOVE_PSYCHO_BOOST
       move: MOVE_PSYCHO_WAVE
