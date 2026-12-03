@@ -124221,7 +124221,7 @@ species {
   ability: ABILITY_DUAL_WIELD
   innate: ABILITY_TORRENT
   innate: ABILITY_SNIPER
-  innate: ABILITY_SNIPER
+  innate: ABILITY_SUPER_LUCK
   percent_female: 12.5
   learnset {
     level {
