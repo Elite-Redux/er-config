@@ -63951,6 +63951,8 @@ species {
     tutor: MOVE_THUNDER_WAVE
     tutor: MOVE_VOLT_SWITCH
     tutor: MOVE_WILD_CHARGE
+    tutor: MOVE_FACADE
+    tutor: MOVE_BRAVADO
   }
   visuals {
     icon {
@@ -64095,6 +64097,8 @@ species {
     tutor: MOVE_THUNDER_WAVE
     tutor: MOVE_VOLT_SWITCH
     tutor: MOVE_WILD_CHARGE
+    tutor: MOVE_FACADE
+    tutor: MOVE_BRAVADO
   }
   visuals {
     icon {
@@ -64221,6 +64225,7 @@ species {
     tutor: MOVE_ELECTRIC_TERRAIN
     tutor: MOVE_FLASH
     tutor: MOVE_FORESIGHT
+    tutor: MOVE_KNOCK_OFF
     tutor: MOVE_LASER_FOCUS
     tutor: MOVE_LIGHT_SCREEN
     tutor: MOVE_MAGNET_RISE
@@ -64234,7 +64239,8 @@ species {
     tutor: MOVE_THUNDER_WAVE
     tutor: MOVE_VOLT_SWITCH
     tutor: MOVE_WILD_CHARGE
-    tutor: MOVE_KNOCK_OFF
+    tutor: MOVE_FACADE
+    tutor: MOVE_BRAVADO
   }
   visuals {
     icon {
