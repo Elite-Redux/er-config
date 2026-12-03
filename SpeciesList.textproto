@@ -5265,7 +5265,6 @@ species {
       move: MOVE_LUCKY_CHANT
       move: MOVE_MOONLIGHT
       move: MOVE_SING
-      move: MOVE_BATON_PASS
     }
     level {
       level: 37
@@ -5428,7 +5427,6 @@ species {
       move: MOVE_LUCKY_CHANT
       move: MOVE_MOONLIGHT
       move: MOVE_SING
-      move: MOVE_BATON_PASS
       move: MOVE_FAIRY_WIND
     }
     level {
@@ -6020,7 +6018,6 @@ species {
     }
     level {
       level: 56
-      move: MOVE_BATON_PASS
       move: MOVE_HEALING_WISH
       move: MOVE_MEMENTO
       move: MOVE_PERISH_SONG
@@ -6207,7 +6204,6 @@ species {
     }
     level {
       level: 56
-      move: MOVE_BATON_PASS
       move: MOVE_HEALING_WISH
       move: MOVE_MEMENTO
       move: MOVE_PERISH_SONG
@@ -7813,7 +7809,7 @@ species {
       move: MOVE_VENOSHOCK
     }
     level {
-      level: 30
+      level: 37
       move: MOVE_BATON_PASS
       move: MOVE_GIGA_DRAIN
       move: MOVE_MAGIC_POWDER
@@ -13569,7 +13565,7 @@ species {
   spatk: 60
   spdef: 60
   spe: 120
-  ability: ABILITY_VITAL_SPIRIT
+  ability: ABILITY_VIOLENT_RUSH
   ability: ABILITY_MOODY
   ability: ABILITY_BIG_PECKS
   innate: ABILITY_MULTI_HEADED
@@ -13620,7 +13616,7 @@ species {
       move: MOVE_FLAIL
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
       move: MOVE_POWER_TRIP
     }
@@ -18921,10 +18917,10 @@ species {
   learnset {
     level {
       level: 1
-      move: MOVE_HYPER_DRILL
       move: MOVE_PECK
       move: MOVE_WATER_SPORT
       move: MOVE_BUBBLE_BEAM
+      move: MOVE_HORN_DRILL
     }
     level {
       level: 15
@@ -18943,9 +18939,10 @@ species {
       move: MOVE_RAZOR_WIND
     }
     level {
-      level: 37
+      level: 46
       move: MOVE_HORN_DRILL
       move: MOVE_TRIPLE_DIVE
+      move: MOVE_HYPER_DRILL
     }
     tutor: MOVE_ACROBATICS
     tutor: MOVE_AGILITY
@@ -19081,10 +19078,10 @@ species {
   learnset {
     level {
       level: 1
-      move: MOVE_HYPER_DRILL
       move: MOVE_PECK
       move: MOVE_WATER_SPORT
       move: MOVE_BUBBLE_BEAM
+      move: MOVE_HORN_DRILL
     }
     level {
       level: 15
@@ -19104,9 +19101,10 @@ species {
       move: MOVE_SKULL_BASH
     }
     level {
-      level: 37
+      level: 46
       move: MOVE_HORN_DRILL
       move: MOVE_TRIPLE_DIVE
+      move: MOVE_HYPER_DRILL
     }
     tutor: MOVE_ACROBATICS
     tutor: MOVE_AGILITY
@@ -19240,7 +19238,7 @@ species {
       move: MOVE_SWIFT
     }
     level {
-      level: 30
+      level: 37
       move: MOVE_BATON_PASS
       move: MOVE_CHILLING_WATER
     }
@@ -19415,7 +19413,7 @@ species {
       move: MOVE_SWIFT
     }
     level {
-      level: 30
+      level: 37
       move: MOVE_BATON_PASS
       move: MOVE_CHILLING_WATER
     }
@@ -20388,6 +20386,7 @@ species {
       move: MOVE_ME_FIRST
       move: MOVE_QUICK_ATTACK
       move: MOVE_REVENGE
+      move: MOVE_WRAP
     }
     level {
       level: 15
@@ -24957,6 +24956,7 @@ species {
     pokemon_offset: 11
   }
   type: TYPE_FIRE
+  type2: TYPE_GROUND
   hp: 63
   atk: 64
   def: 58
@@ -25088,6 +25088,7 @@ species {
     trainer_offset: 1
   }
   type: TYPE_FIRE
+  type2: TYPE_GROUND
   hp: 78
   atk: 84
   def: 78
@@ -29064,7 +29065,7 @@ species {
       move: MOVE_REVELATION_DANCE
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
       move: MOVE_LEAF_STORM
       move: MOVE_QUIVER_DANCE
@@ -29887,7 +29888,7 @@ species {
       move: MOVE_STRENGTH_SAP
     }
     level {
-      level: 37
+      level: 46
       move: MOVE_BATON_PASS
       move: MOVE_HEALING_WISH
       move: MOVE_LEAF_STORM
@@ -30050,7 +30051,7 @@ species {
       move: MOVE_STRENGTH_SAP
     }
     level {
-      level: 37
+      level: 46
       move: MOVE_BATON_PASS
       move: MOVE_HEALING_WISH
       move: MOVE_LEAF_STORM
@@ -30222,7 +30223,7 @@ species {
       move: MOVE_GIGA_DRAIN
     }
     level {
-      level: 37
+      level: 46
       move: MOVE_BATON_PASS
       move: MOVE_HEALING_WISH
       move: MOVE_LEAF_STORM
@@ -37014,8 +37015,8 @@ species {
     level {
       level: 30
       move: MOVE_HIGH_JUMP_KICK
-      move: MOVE_HYPER_DRILL
       move: MOVE_SMART_STRIKE
+      move: MOVE_HORN_DRILL
     }
     level {
       level: 37
@@ -37024,9 +37025,10 @@ species {
       move: MOVE_WONDER_ROOM
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_HORN_DRILL
       move: MOVE_LAST_RESORT
+      move: MOVE_HYPER_DRILL
     }
     tutor: MOVE_AGILITY
     tutor: MOVE_BERSERKER_HORN
@@ -40381,7 +40383,7 @@ species {
       move: MOVE_EMBER
     }
     level {
-      level: 30
+      level: 37
       move: MOVE_BATON_PASS
       move: MOVE_MIRROR_MOVE
     }
@@ -40532,7 +40534,7 @@ species {
       move: MOVE_EMBER
     }
     level {
-      level: 30
+      level: 37
       move: MOVE_BATON_PASS
       move: MOVE_MIRROR_MOVE
     }
@@ -40675,7 +40677,7 @@ species {
       move: MOVE_EMBER
     }
     level {
-      level: 30
+      level: 37
       move: MOVE_BATON_PASS
       move: MOVE_MIRROR_MOVE
       move: MOVE_SUPERPOWER
@@ -42082,7 +42084,7 @@ species {
       move: MOVE_MAGICAL_LEAF
     }
     level {
-      level: 30
+      level: 37
       move: MOVE_BATON_PASS
       move: MOVE_RAZOR_WIND
       move: MOVE_STRUGGLE_BUG
@@ -42359,7 +42361,7 @@ species {
       move: MOVE_SWAGGER
     }
     level {
-      level: 30
+      level: 37
       move: MOVE_BATON_PASS
       move: MOVE_STRUGGLE_BUG
     }
@@ -44965,9 +44967,11 @@ species {
     tutor: MOVE_SUNNY_DAY
     tutor: MOVE_TOXIC
     tutor: MOVE_TOXIC_SPIKES
+    tutor: MOVE_TOXIC_TERRAIN
     tutor: MOVE_WORK_UP
     tutor: MOVE_WORRY_SEED
-    tutor: MOVE_TOXIC_TERRAIN
+    tutor: MOVE_ONE_INCH_PUNCH
+    tutor: MOVE_BRAVADO
   }
   visuals {
     icon {
@@ -45087,6 +45091,7 @@ species {
       move: MOVE_POISON_POWDER
       move: MOVE_STUN_SPORE
       move: MOVE_TRAILBLAZE
+      move: MOVE_FOCUS_ENERGY
     }
     level {
       level: 15
@@ -45152,9 +45157,11 @@ species {
     tutor: MOVE_SUNNY_DAY
     tutor: MOVE_TOXIC
     tutor: MOVE_TOXIC_SPIKES
+    tutor: MOVE_TOXIC_TERRAIN
     tutor: MOVE_WORK_UP
     tutor: MOVE_WORRY_SEED
-    tutor: MOVE_TOXIC_TERRAIN
+    tutor: MOVE_ONE_INCH_PUNCH
+    tutor: MOVE_BRAVADO
   }
   visuals {
     icon {
@@ -45805,7 +45812,6 @@ species {
     level {
       level: 1
       move: MOVE_AERIAL_ACE
-      move: MOVE_BATON_PASS
       move: MOVE_FINAL_GAMBIT
       move: MOVE_HARDEN
       move: MOVE_MUD_SLAP
@@ -46045,7 +46051,7 @@ species {
       move: MOVE_WHIRLING_STRIKES
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
       move: MOVE_LAST_RESPECTS
     }
@@ -46916,11 +46922,11 @@ species {
   spdef: 40
   spe: 20
   ability: ABILITY_FRIEND_GUARD
-  ability: ABILITY_ANTICIPATION
+  ability: ABILITY_RUN_AWAY
   ability: ABILITY_SAP_SIPPER
   innate: ABILITY_THICK_FAT
-  innate: ABILITY_WATER_VEIL
-  innate: ABILITY_RUN_AWAY
+  innate: ABILITY_HUGE_POWER
+  innate: ABILITY_AMPHIBIOUS
   percent_female: 75
   tier: 3
   evo {
@@ -49056,7 +49062,7 @@ species {
       move: MOVE_PLASMA_FISTS
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
       move: MOVE_TRUMP_CARD
     }
@@ -49222,7 +49228,7 @@ species {
       move: MOVE_STAR_CRASH
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
       move: MOVE_FLAIL
     }
@@ -51618,7 +51624,6 @@ species {
     level {
       level: 56
       move: MOVE_ASSIST
-      move: MOVE_BATON_PASS
     }
     tutor: MOVE_AURA_SPHERE
     tutor: MOVE_CALM_MIND
@@ -53067,6 +53072,7 @@ species {
     pokemon_offset: 7
   }
   type: TYPE_POISON
+  type2: TYPE_DARK
   hp: 73
   atk: 100
   def: 60
@@ -56103,12 +56109,12 @@ species {
   spatk: 65
   spdef: 83
   spe: 98
-  ability: ABILITY_SURPRISE
-  ability: ABILITY_TAG
-  ability: ABILITY_CHEAP_TACTICS
+  ability: ABILITY_ILL_WILL
+  ability: ABILITY_FEARLESS
+  ability: ABILITY_HYPER_AGGRESSIVE
   innate: ABILITY_SCARE
-  innate: ABILITY_HAUNTED_SPIRIT
-  innate: ABILITY_SOUL_EATER
+  innate: ABILITY_PRANKSTER
+  innate: ABILITY_CURSED_BODY
   percent_female: 50
   learnset {
     level {
@@ -56836,7 +56842,6 @@ species {
     }
     level {
       level: 56
-      move: MOVE_BATON_PASS
       move: MOVE_REVIVAL_BLESSING
       move: MOVE_STEEL_BEAM
     }
@@ -57019,12 +57024,11 @@ species {
     }
     level {
       level: 56
-      move: MOVE_LIGHT_OF_RUIN
+      move: MOVE_PSYCHO_WAVE
     }
     level {
       level: 61
       move: MOVE_TERROR_LOCKS
-      move: MOVE_LAST_RESPECTS
     }
     tutor: MOVE_AGILITY
     tutor: MOVE_AIR_SLASH
@@ -58254,7 +58258,7 @@ species {
       move: MOVE_SUCKER_PUNCH
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
       move: MOVE_DEATHROLL
     }
@@ -58402,7 +58406,7 @@ species {
       move: MOVE_GIGA_DRAIN
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
       move: MOVE_DRAIN_BRAIN
     }
@@ -63758,18 +63762,18 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_BUG
-  hp: 77
+  hp: 87
   atk: 85
-  def: 51
-  spatk: 85
-  spdef: 51
+  def: 71
+  spatk: 92
+  spdef: 71
   spe: 85
-  ability: ABILITY_HYDRATE
-  ability: ABILITY_PERFECTIONIST
-  ability: ABILITY_DRIZZLE
-  innate: ABILITY_MOUNTAINEER
-  innate: ABILITY_TECHNICIAN
-  innate: ABILITY_SOUNDPROOF
+  ability: ABILITY_PRESTO
+  ability: ABILITY_HEALER
+  ability: ABILITY_AMPLIFIER
+  innate: ABILITY_POLLINATE
+  innate: ABILITY_RESONANCE
+  innate: ABILITY_SWARM
   percent_female: 50
   learnset {
     level {
@@ -65288,9 +65292,9 @@ species {
     level {
       level: 1
       move: MOVE_GROWTH
-      move: MOVE_LEAFAGE
       move: MOVE_STICKY_WEB
       move: MOVE_SYNTHESIS
+      move: MOVE_BULLET_SEED
     }
     level {
       level: 15
@@ -68430,10 +68434,6 @@ species {
       move: MOVE_AMNESIA
       move: MOVE_MISTY_EXPLOSION
       move: MOVE_PERISH_SONG
-    }
-    level {
-      level: 56
-      move: MOVE_BATON_PASS
     }
     tutor: MOVE_AIR_SLASH
     tutor: MOVE_CALM_MIND
@@ -72021,7 +72021,11 @@ species {
     tutor: MOVE_DIVE
     tutor: MOVE_FLASH
     tutor: MOVE_FLIP_TURN
+    tutor: MOVE_HYDRO_PUMP
     tutor: MOVE_ICE_BEAM
+    tutor: MOVE_LIGHT_SCREEN
+    tutor: MOVE_RAIN_DANCE
+    tutor: MOVE_REFLECT
     tutor: MOVE_ROOST
     tutor: MOVE_SAFEGUARD
     tutor: MOVE_SOAK
@@ -72031,11 +72035,9 @@ species {
     tutor: MOVE_WATER_PULSE
     tutor: MOVE_WHIRLPOOL
     tutor: MOVE_WHIRLWIND
-    tutor: MOVE_REFLECT
-    tutor: MOVE_LIGHT_SCREEN
-    tutor: MOVE_HYDRO_PUMP
-    tutor: MOVE_RAIN_DANCE
-    tutor: MOVE_METRONOME
+    tutor: MOVE_CALM_MIND
+    tutor: MOVE_LIFE_DEW
+    tutor: MOVE_MISTY_TERRAIN
   }
   visuals {
     icon {
@@ -72181,9 +72183,14 @@ species {
     tutor: MOVE_FLASH
     tutor: MOVE_FLIP_TURN
     tutor: MOVE_GIGA_IMPACT
+    tutor: MOVE_HURRICANE
+    tutor: MOVE_HYDRO_PUMP
     tutor: MOVE_HYPER_BEAM
     tutor: MOVE_ICE_BEAM
     tutor: MOVE_ICY_WIND
+    tutor: MOVE_LIGHT_SCREEN
+    tutor: MOVE_RAIN_DANCE
+    tutor: MOVE_REFLECT
     tutor: MOVE_ROOST
     tutor: MOVE_SAFEGUARD
     tutor: MOVE_SOAK
@@ -72193,12 +72200,9 @@ species {
     tutor: MOVE_WATER_PULSE
     tutor: MOVE_WHIRLPOOL
     tutor: MOVE_WHIRLWIND
-    tutor: MOVE_REFLECT
-    tutor: MOVE_LIGHT_SCREEN
-    tutor: MOVE_HYDRO_PUMP
-    tutor: MOVE_RAIN_DANCE
-    tutor: MOVE_METRONOME
-    tutor: MOVE_HURRICANE
+    tutor: MOVE_CALM_MIND
+    tutor: MOVE_LIFE_DEW
+    tutor: MOVE_MISTY_TERRAIN
   }
   visuals {
     icon {
@@ -85514,7 +85518,7 @@ species {
       move: MOVE_CROSS_POISON
     }
     level {
-      level: 37
+      level: 46
       move: MOVE_BATON_PASS
       move: MOVE_FURY_CUTTER
       move: MOVE_NOXIOUS_TORQUE
@@ -85662,7 +85666,7 @@ species {
       move: MOVE_CROSS_POISON
     }
     level {
-      level: 37
+      level: 46
       move: MOVE_BATON_PASS
       move: MOVE_FURY_CUTTER
       move: MOVE_NOXIOUS_TORQUE
@@ -85798,7 +85802,7 @@ species {
       move: MOVE_TWINEEDLE
     }
     level {
-      level: 37
+      level: 46
       move: MOVE_BATON_PASS
       move: MOVE_FURY_CUTTER
       move: MOVE_NOXIOUS_TORQUE
@@ -89944,7 +89948,10 @@ species {
     tutor: MOVE_TAUNT
     tutor: MOVE_U_TURN
     tutor: MOVE_WORK_UP
-    tutor: MOVE_METRONOME
+    tutor: MOVE_GIGA_IMPACT
+    tutor: MOVE_HYPER_BEAM
+    tutor: MOVE_FACADE
+    tutor: MOVE_BRAVADO
   }
   visuals {
     icon {
@@ -90074,7 +90081,10 @@ species {
     tutor: MOVE_TAUNT
     tutor: MOVE_U_TURN
     tutor: MOVE_WORK_UP
-    tutor: MOVE_METRONOME
+    tutor: MOVE_GIGA_IMPACT
+    tutor: MOVE_HYPER_BEAM
+    tutor: MOVE_FACADE
+    tutor: MOVE_BRAVADO
   }
   visuals {
     icon {
@@ -91982,7 +91992,7 @@ species {
       move: MOVE_ROCK_CLIMB
     }
     level {
-      level: 37
+      level: 46
       move: MOVE_HYPER_DRILL
       move: MOVE_ROCK_BLAST
     }
@@ -91996,7 +92006,7 @@ species {
     }
     level {
       level: 56
-      move: MOVE_HORN_DRILL
+      move: MOVE_HYPER_DRILL
     }
     level {
       level: 61
@@ -96501,7 +96511,7 @@ species {
       move: MOVE_PIN_MISSILE
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
     }
     tutor: MOVE_ABSORB
@@ -96660,7 +96670,7 @@ species {
       move: MOVE_BEATDOWN
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
       move: MOVE_QUIVER_DANCE
     }
@@ -98640,18 +98650,18 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_FIRE
-  hp: 85
-  atk: 97
-  def: 96
-  spatk: 96
-  spdef: 96
-  spe: 65
-  ability: ABILITY_DEADLY_PRECISION
-  ability: ABILITY_TOUGH_CLAWS
+  hp: 95
+  atk: 67
+  def: 88
+  spatk: 122
+  spdef: 88
+  spe: 85
+  ability: ABILITY_MAGMA_ARMOR
+  ability: ABILITY_PREDATOR
   ability: ABILITY_FURNACE
-  innate: ABILITY_STEELWORKER
   innate: ABILITY_GLUTTONY
-  innate: ABILITY_FATAL_PRECISION
+  innate: ABILITY_LEAD_COAT
+  innate: ABILITY_CLEAR_BODY
   percent_female: 50
   tier: 2
   learnset {
@@ -98794,7 +98804,7 @@ species {
   type2: TYPE_STEEL
   hp: 79
   atk: 109
-  def: 112
+  def: 122
   spatk: 48
   spdef: 78
   spe: 109
@@ -102141,6 +102151,7 @@ species {
     tutor: MOVE_CIRCLE_THROW
     tutor: MOVE_COUNTER
     tutor: MOVE_COVET
+    tutor: MOVE_CREEPING_THORNS
     tutor: MOVE_DOUBLE_LARIAT
     tutor: MOVE_ENERGY_BALL
     tutor: MOVE_FOCUS_PUNCH
@@ -102165,7 +102176,7 @@ species {
     tutor: MOVE_SWORDS_DANCE
     tutor: MOVE_TAKE_DOWN
     tutor: MOVE_WIDE_GUARD
-    tutor: MOVE_CREEPING_THORNS
+    tutor: MOVE_THUNDER_PUNCH
   }
   visuals {
     icon {
@@ -106445,7 +106456,7 @@ species {
       move: MOVE_WISH
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
     }
     tutor: MOVE_AROMATHERAPY
@@ -106590,7 +106601,7 @@ species {
       move: MOVE_WISH
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
       move: MOVE_ECHOED_VOICE
     }
@@ -107012,10 +107023,6 @@ species {
       move: MOVE_STORED_POWER
       move: MOVE_LUSTER_GLOW
     }
-    level {
-      level: 56
-      move: MOVE_BATON_PASS
-    }
     tutor: MOVE_CHEAP_STAB
     tutor: MOVE_CONFUSE_RAY
     tutor: MOVE_CUT
@@ -107172,7 +107179,6 @@ species {
     }
     level {
       level: 56
-      move: MOVE_BATON_PASS
       move: MOVE_PSYCHO_BOOST
     }
     tutor: MOVE_CHEAP_STAB
@@ -114700,7 +114706,7 @@ species {
       move: MOVE_PYRO_BALL
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
       move: MOVE_PERISH_SONG
       move: MOVE_QUIVER_DANCE
@@ -114840,7 +114846,7 @@ species {
       move: MOVE_STRUGGLE_BUG
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
       move: MOVE_QUIVER_DANCE
     }
@@ -114968,7 +114974,7 @@ species {
       move: MOVE_STRUGGLE_BUG
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
       move: MOVE_QUIVER_DANCE
     }
@@ -124073,10 +124079,12 @@ species {
     tutor: MOVE_FLIP_TURN
     tutor: MOVE_FOCUS_BLAST
     tutor: MOVE_HAZE
+    tutor: MOVE_HYDRO_PUMP
     tutor: MOVE_ICE_BEAM
     tutor: MOVE_LIFE_DEW
     tutor: MOVE_LIQUIDATION
     tutor: MOVE_MIST
+    tutor: MOVE_RAIN_DANCE
     tutor: MOVE_SOAK
     tutor: MOVE_SPIKES
     tutor: MOVE_SURF
@@ -124085,8 +124093,6 @@ species {
     tutor: MOVE_TRICK
     tutor: MOVE_WATER_PULSE
     tutor: MOVE_WHIRLPOOL
-    tutor: MOVE_HYDRO_PUMP
-    tutor: MOVE_RAIN_DANCE
   }
   visuals {
     icon {
@@ -124186,10 +124192,12 @@ species {
     tutor: MOVE_FLIP_TURN
     tutor: MOVE_FOCUS_BLAST
     tutor: MOVE_HAZE
+    tutor: MOVE_HYDRO_PUMP
     tutor: MOVE_ICE_BEAM
     tutor: MOVE_LIFE_DEW
     tutor: MOVE_LIQUIDATION
     tutor: MOVE_MIST
+    tutor: MOVE_RAIN_DANCE
     tutor: MOVE_SOAK
     tutor: MOVE_SPIKES
     tutor: MOVE_SURF
@@ -124198,8 +124206,6 @@ species {
     tutor: MOVE_TRICK
     tutor: MOVE_WATER_PULSE
     tutor: MOVE_WHIRLPOOL
-    tutor: MOVE_HYDRO_PUMP
-    tutor: MOVE_RAIN_DANCE
   }
   visuals {
     icon {
@@ -124273,6 +124279,7 @@ species {
       move: MOVE_LOCK_ON
       move: MOVE_SUCKER_PUNCH
       move: MOVE_WATER_PLEDGE
+      move: MOVE_DOUBLE_HIT
     }
     level {
       level: 24
@@ -124281,6 +124288,8 @@ species {
       move: MOVE_SMOKESCREEN
       move: MOVE_SNIPE_SHOT
       move: MOVE_RAPID_RIVER
+      move: MOVE_AIR_CUTTER
+      move: MOVE_DEVIOUS_SHOT
     }
     level {
       level: 30
@@ -124290,6 +124299,7 @@ species {
       move: MOVE_SPIKE_CANNON
       move: MOVE_ZING_ZAP
       move: MOVE_LIGHTNING_BULLET
+      move: MOVE_AURA_FORCE
     }
     level {
       level: 37
@@ -124315,11 +124325,13 @@ species {
     tutor: MOVE_FOCUS_BLAST
     tutor: MOVE_GIGA_IMPACT
     tutor: MOVE_HAZE
+    tutor: MOVE_HYDRO_PUMP
     tutor: MOVE_HYPER_BEAM
     tutor: MOVE_ICE_BEAM
     tutor: MOVE_LIFE_DEW
     tutor: MOVE_LIQUIDATION
     tutor: MOVE_MIST
+    tutor: MOVE_RAIN_DANCE
     tutor: MOVE_SOAK
     tutor: MOVE_SPIKES
     tutor: MOVE_SURF
@@ -124328,8 +124340,7 @@ species {
     tutor: MOVE_TRICK
     tutor: MOVE_WATER_PULSE
     tutor: MOVE_WHIRLPOOL
-    tutor: MOVE_HYDRO_PUMP
-    tutor: MOVE_RAIN_DANCE
+    tutor: MOVE_X_SCISSOR
   }
   visuals {
     icon {
@@ -125967,7 +125978,7 @@ species {
       move: MOVE_SWAGGER
     }
     level {
-      level: 37
+      level: 46
       move: MOVE_BATON_PASS
       move: MOVE_HEAD_SMASH
       move: MOVE_ICE_SPINNER
@@ -131371,13 +131382,13 @@ species {
     level {
       level: 30
       move: MOVE_BATON_PASS
-      move: MOVE_HYPER_DRILL
       move: MOVE_WONDER_ROOM
+      move: MOVE_HORN_DRILL
     }
     level {
       level: 37
       move: MOVE_EXPANDING_FORCE
-      move: MOVE_HORN_DRILL
+      move: MOVE_HYPER_DRILL
       move: MOVE_HORN_LEECH
       move: MOVE_MATCHA_GOTCHA
       move: MOVE_PSYSTRIKE
@@ -132486,10 +132497,6 @@ species {
       move: MOVE_DRACO_METEOR
       move: MOVE_PHANTOM_FORCE
     }
-    level {
-      level: 56
-      move: MOVE_BATON_PASS
-    }
     tutor: MOVE_AGILITY
     tutor: MOVE_BREAKING_SWIPE
     tutor: MOVE_CONFUSE_RAY
@@ -132620,10 +132627,6 @@ species {
       level: 46
       move: MOVE_DRACO_METEOR
       move: MOVE_PHANTOM_FORCE
-    }
-    level {
-      level: 56
-      move: MOVE_BATON_PASS
     }
     tutor: MOVE_AGILITY
     tutor: MOVE_BREAKING_SWIPE
@@ -132758,7 +132761,6 @@ species {
     }
     level {
       level: 56
-      move: MOVE_BATON_PASS
       move: MOVE_RAIN_FLUSH
     }
     tutor: MOVE_AGILITY
@@ -134197,9 +134199,9 @@ species {
     level {
       level: 30
       move: MOVE_HIGH_JUMP_KICK
-      move: MOVE_HYPER_DRILL
       move: MOVE_PSYSHIELD_BASH
       move: MOVE_SMART_STRIKE
+      move: MOVE_HORN_DRILL
     }
     level {
       level: 37
@@ -134208,10 +134210,11 @@ species {
       move: MOVE_WONDER_ROOM
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_HORN_DRILL
       move: MOVE_LAST_RESORT
       move: MOVE_PSYCHOKINETIC_SLAM
+      move: MOVE_HYPER_DRILL
     }
     level {
       level: 56
@@ -140700,7 +140703,7 @@ species {
       move: MOVE_EXPANDING_FORCE
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
     }
     tutor: MOVE_AURA_SPHERE
@@ -140817,7 +140820,7 @@ species {
       move: MOVE_FREEZING_GLARE
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
       move: MOVE_STORED_POWER
     }
@@ -143162,10 +143165,6 @@ species {
       move: MOVE_EXCALIBUR
     }
     level {
-      level: 56
-      move: MOVE_BATON_PASS
-    }
-    level {
       level: 61
       move: MOVE_FISHIOUS_REND
     }
@@ -144237,7 +144236,6 @@ species {
     }
     level {
       level: 24
-      move: MOVE_BATON_PASS
       move: MOVE_FIRE_FANG
       move: MOVE_FOLLOW_ME
       move: MOVE_PSYWAVE
@@ -149937,7 +149935,7 @@ species {
       move: MOVE_WISH
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_BATON_PASS
       move: MOVE_ECHOED_VOICE
       move: MOVE_VIRAL_STRIKE
@@ -151332,7 +151330,6 @@ species {
       anim: BACK_ANIM_H_SLIDE
       coords {
         size: 136
-        y_offset: 0
       }
     }
     palette: "lepastry/normal"
@@ -152675,11 +152672,11 @@ species {
   learnset {
     level {
       level: 1
-      move: MOVE_HYPER_DRILL
       move: MOVE_PECK
       move: MOVE_SHARPEN
       move: MOVE_WATER_SPORT
       move: MOVE_BUBBLE_BEAM
+      move: MOVE_HORN_DRILL
     }
     level {
       level: 15
@@ -152699,9 +152696,10 @@ species {
       move: MOVE_RAZOR_WIND
     }
     level {
-      level: 37
+      level: 46
       move: MOVE_HORN_DRILL
       move: MOVE_TRIPLE_DIVE
+      move: MOVE_HYPER_DRILL
     }
     level {
       level: 46
@@ -154761,10 +154759,16 @@ species {
     tutor: MOVE_FLASH
     tutor: MOVE_FLIP_TURN
     tutor: MOVE_GIGA_IMPACT
+    tutor: MOVE_HURRICANE
+    tutor: MOVE_HYDRO_PUMP
     tutor: MOVE_HYPER_BEAM
     tutor: MOVE_ICE_BEAM
     tutor: MOVE_ICY_WIND
+    tutor: MOVE_LIGHT_SCREEN
     tutor: MOVE_MOONBLAST
+    tutor: MOVE_PIXIE_BEAM
+    tutor: MOVE_RAIN_DANCE
+    tutor: MOVE_REFLECT
     tutor: MOVE_ROOST
     tutor: MOVE_SAFEGUARD
     tutor: MOVE_SOAK
@@ -154774,13 +154778,9 @@ species {
     tutor: MOVE_WATER_PULSE
     tutor: MOVE_WHIRLPOOL
     tutor: MOVE_WHIRLWIND
-    tutor: MOVE_HYDRO_PUMP
-    tutor: MOVE_RAIN_DANCE
-    tutor: MOVE_METRONOME
-    tutor: MOVE_HURRICANE
-    tutor: MOVE_PIXIE_BEAM
-    tutor: MOVE_REFLECT
-    tutor: MOVE_LIGHT_SCREEN
+    tutor: MOVE_CALM_MIND
+    tutor: MOVE_LIFE_DEW
+    tutor: MOVE_MISTY_TERRAIN
   }
   visuals {
     icon {
@@ -158841,7 +158841,6 @@ species {
     tutor: MOVE_BABY_DOLL_EYES
     tutor: MOVE_CHARM
     tutor: MOVE_COVET
-    tutor: MOVE_HYPER_VOICE
     tutor: MOVE_PLAY_ROUGH
     tutor: MOVE_REFRESH
     tutor: MOVE_SEED_BOMB
@@ -158849,7 +158848,11 @@ species {
     tutor: MOVE_TAUNT
     tutor: MOVE_U_TURN
     tutor: MOVE_WORK_UP
-    tutor: MOVE_METRONOME
+    tutor: MOVE_GIGA_IMPACT
+    tutor: MOVE_HYPER_BEAM
+    tutor: MOVE_HYPER_VOICE
+    tutor: MOVE_FACADE
+    tutor: MOVE_BRAVADO
   }
   visuals {
     icon {
@@ -159222,7 +159225,6 @@ species {
     level {
       level: 56
       move: MOVE_ASSIST
-      move: MOVE_BATON_PASS
     }
     tutor: MOVE_AURA_SPHERE
     tutor: MOVE_BULK_UP
@@ -162342,12 +162344,12 @@ species {
   spatk: 75
   spdef: 103
   spe: 108
-  ability: ABILITY_SOUL_LINKER
-  ability: ABILITY_CONJOURER_OF_DECEIT
   ability: ABILITY_TOUGH_CLAWS
-  innate: ABILITY_INTIMIDATE
+  ability: ABILITY_SHADOW_SHIELD
+  ability: ABILITY_INTIMIDATE
+  innate: ABILITY_VENGEFUL_SPIRIT
   innate: ABILITY_PRANKSTER
-  innate: ABILITY_SOUL_EATER
+  innate: ABILITY_CURSED_DOLL
   percent_female: 50
   mega {
     from: SPECIES_BANETTE
@@ -165542,7 +165544,6 @@ species {
     level {
       level: 24
       move: MOVE_HIGH_HORSEPOWER
-      move: MOVE_HYPER_DRILL
       move: MOVE_JUMP_KICK
       move: MOVE_PSYBLADE
     }
@@ -165554,6 +165555,7 @@ species {
       move: MOVE_MAGIC_ROOM
       move: MOVE_STAR_CRASH
       move: MOVE_WONDER_ROOM
+      move: MOVE_HORN_DRILL
     }
     level {
       level: 37
@@ -165562,7 +165564,7 @@ species {
       move: MOVE_PSYSHIELD_BASH
     }
     level {
-      level: 46
+      level: 51
       move: MOVE_HORN_DRILL
     }
     tutor: MOVE_AGILITY
@@ -170682,14 +170684,14 @@ species {
       move: MOVE_SHORE_UP
       move: MOVE_STICKY_WEB
       move: MOVE_GROWTH
-      move: MOVE_POCKET_SAND
+      move: MOVE_MUD_SLAP
     }
     level {
       level: 15
       move: MOVE_STUN_SPORE
       move: MOVE_MUD_BOMB
       move: MOVE_INFESTATION
-      move: MOVE_GEM_MISSILE
+      move: MOVE_ROLLOUT
     }
     level {
       level: 24
@@ -170794,9 +170796,9 @@ species {
     level {
       level: 1
       move: MOVE_STICKY_WEB
-      move: MOVE_BULLET_PUNCH
       move: MOVE_GROWTH
       move: MOVE_RECOVER
+      move: MOVE_BARRAGE
     }
     level {
       level: 15
@@ -170824,6 +170826,10 @@ species {
       level: 37
       move: MOVE_GYRO_BALL
       move: MOVE_NOXIOUS_TORQUE
+    }
+    level {
+      level: 51
+      move: MOVE_SNAP_TRAP
     }
     level {
       level: 56
@@ -170884,7 +170890,6 @@ species {
   id: SPECIES_CHERRIM_SUNSHINE
   form_of: SPECIES_CHERRIM
   type: TYPE_GRASS
-  type2: TYPE_FIRE
   hp: 70
   atk: 100
   def: 70
@@ -171072,7 +171077,7 @@ species {
   ability: ABILITY_MOTOR_DRIVE
   innate: ABILITY_LEVITATE
   innate: ABILITY_FURNACE
-  innate: ABILITY_PHANTOM
+  innate: ABILITY_SPECTRALIZE
   genderless: true
   form_shift_of: SPECIES_ROTOM
   visuals {
@@ -171131,7 +171136,7 @@ species {
   ability: ABILITY_MOTOR_DRIVE
   innate: ABILITY_LEVITATE
   innate: ABILITY_DAMP
-  innate: ABILITY_PHANTOM
+  innate: ABILITY_SPECTRALIZE
   genderless: true
   no_flip: true
   form_shift_of: SPECIES_ROTOM
@@ -171192,7 +171197,7 @@ species {
   ability: ABILITY_MOTOR_DRIVE
   innate: ABILITY_LEVITATE
   innate: ABILITY_REFRIGERATOR
-  innate: ABILITY_PHANTOM
+  innate: ABILITY_SPECTRALIZE
   genderless: true
   form_shift_of: SPECIES_ROTOM
   visuals {
@@ -171247,9 +171252,9 @@ species {
   ability: ABILITY_VOLT_ABSORB
   ability: ABILITY_AERODYNAMICS
   ability: ABILITY_MOTOR_DRIVE
-  innate: ABILITY_AIR_BLOWER
+  innate: ABILITY_WIND_RAGE
   innate: ABILITY_WIND_RIDER
-  innate: ABILITY_PHANTOM
+  innate: ABILITY_SPECTRALIZE
   genderless: true
   form_shift_of: SPECIES_ROTOM
   visuals {
@@ -171401,7 +171406,7 @@ species {
   ability: ABILITY_HYPER_AGGRESSIVE
   innate: ABILITY_LEVITATE
   innate: ABILITY_LAWNMOWER
-  innate: ABILITY_PHANTOM
+  innate: ABILITY_SPECTRALIZE
   genderless: true
   form_shift_of: SPECIES_ROTOM
   visuals {
@@ -178375,7 +178380,7 @@ species {
   id: SPECIES_ZARUDE_DADA
   randomizer_banned: LEGENDARY
   form_of: SPECIES_ZARUDE
-  type: TYPE_FAIRY
+  type: TYPE_DARK
   type2: TYPE_GRASS
   hp: 105
   atk: 100
@@ -182355,7 +182360,7 @@ species {
       move: MOVE_SYNCHRONOISE
     }
     level {
-      level: 37
+      level: 46
       move: MOVE_BATON_PASS
       move: MOVE_FREEZY_FROST
       move: MOVE_SPARKLY_SWIRL
@@ -184003,7 +184008,7 @@ species {
   spdef: 106
   spe: 88
   ability: ABILITY_FRISK
-  ability: ABILITY_ANTICIPATION
+  ability: ABILITY_SPIKE_ARMOR
   ability: ABILITY_VITAL_SPIRIT
   innate: ABILITY_HAND_BARNACLES
   innate: ABILITY_TOUGH_CLAWS
@@ -184408,19 +184413,19 @@ species {
   }
   visuals {
     icon {
-      path: "question_mark/icon"
+      path: "heatran/mega/icon"
     }
     front {
-      path: "question_mark/circled/front"
+      path: "heatran/mega/front"
     }
     back {
-      path: "question_mark/circled/back"
+      path: "heatran/mega/back"
       coords {
-        y_offset: 1
+        y_offset: 15
       }
     }
-    palette: "question_mark/circled/normal"
-    shiny: "question_mark/circled/shiny"
+    palette: "heatran/mega/normal"
+    shiny: "heatran/mega/shiny"
   }
 }
 species {
@@ -184446,19 +184451,18 @@ species {
   }
   visuals {
     icon {
-      path: "question_mark/icon"
+      path: "darkrai/mega/icon"
     }
     front {
-      path: "question_mark/circled/front"
+      path: "darkrai/mega/front"
     }
     back {
-      path: "question_mark/circled/back"
+      path: "darkrai/mega/back"
       coords {
-        y_offset: 1
       }
     }
-    palette: "question_mark/circled/normal"
-    shiny: "question_mark/circled/shiny"
+    palette: "darkrai/mega/normal"
+    shiny: "darkrai/mega/shiny"
   }
 }
 species {
@@ -184699,19 +184703,19 @@ species {
   }
   visuals {
     icon {
-      path: "question_mark/icon"
+      path: "zeraora/mega/icon"
     }
     front {
-      path: "question_mark/circled/front"
+      path: "zeraora/mega/front"
     }
     back {
-      path: "question_mark/circled/back"
+      path: "zeraora/mega/back"
       coords {
-        y_offset: 1
+        y_offset: 9
       }
     }
-    palette: "question_mark/circled/normal"
-    shiny: "question_mark/circled/shiny"
+    palette: "zeraora/mega/normal"
+    shiny: "zeraora/mega/shiny"
   }
 }
 species {
@@ -189202,7 +189206,7 @@ species {
   spe: 140
   ability: ABILITY_FLAME_SHIELD
   ability: ABILITY_VERSATILE
-  ability: ABILITY_STRIKER
+  ability: ABILITY_KEEN_EYE
   innate: ABILITY_HELLBLAZE
   innate: ABILITY_POWER_SHOES
   innate: ABILITY_FUR_COAT
@@ -190687,7 +190691,6 @@ species {
       anim: ANIM_V_JUMPS_H_JUMPS
       coords {
         size: 136
-        y_offset: 0
       }
     }
     back {
@@ -190695,7 +190698,6 @@ species {
       anim: BACK_ANIM_DIP_RIGHT_SIDE
       coords {
         size: 136
-        y_offset: 0
       }
     }
     palette: "goodra/mega/normal"
@@ -200903,7 +200905,6 @@ species {
     level {
       level: 56
       move: MOVE_PSYCHO_BOOST
-      move: MOVE_PLASMA_FISTS
       move: MOVE_ZAP_CANNON
       move: MOVE_RAIN_FLUSH
     }
@@ -201043,7 +201044,6 @@ species {
     level {
       level: 56
       move: MOVE_PSYCHO_BOOST
-      move: MOVE_PLASMA_FISTS
       move: MOVE_ZAP_CANNON
       move: MOVE_RAIN_FLUSH
     }
@@ -202617,20 +202617,19 @@ species {
     tutor: MOVE_COVET
     tutor: MOVE_DARK_PULSE
     tutor: MOVE_DAZZLING_GLEAM
-    tutor: MOVE_EXTRASENSORY
     tutor: MOVE_EERIE_SPELL
+    tutor: MOVE_EXTRASENSORY
     tutor: MOVE_FOUL_PLAY
     tutor: MOVE_GIGA_IMPACT
     tutor: MOVE_HEAL_BLOCK
     tutor: MOVE_HYPER_BEAM
     tutor: MOVE_HYPER_VOICE
     tutor: MOVE_KNOCK_OFF
-    tutor: MOVE_LIFE_DEW
     tutor: MOVE_MIND_BREAK
-    tutor: MOVE_MIST
-    tutor: MOVE_MISTY_TERRAIN
     tutor: MOVE_MIRACLE_EYE
     tutor: MOVE_MIRROR_COAT
+    tutor: MOVE_MIST
+    tutor: MOVE_MISTY_TERRAIN
     tutor: MOVE_MOONBLAST
     tutor: MOVE_PIXIE_BEAM
     tutor: MOVE_PLAY_ROUGH
@@ -202646,6 +202645,7 @@ species {
     tutor: MOVE_TRICK
     tutor: MOVE_TRICK_ROOM
     tutor: MOVE_WIDE_GUARD
+    tutor: MOVE_REFRESH
   }
   visuals {
     icon {
@@ -202754,26 +202754,24 @@ species {
       level: 61
       move: MOVE_KINESIS
     }
-    tutor: MOVE_ATTRACT
     tutor: MOVE_BRAVADO
     tutor: MOVE_CALM_MIND
     tutor: MOVE_COVET
     tutor: MOVE_DARK_PULSE
     tutor: MOVE_DAZZLING_GLEAM
-    tutor: MOVE_EXTRASENSORY
     tutor: MOVE_EERIE_SPELL
+    tutor: MOVE_EXTRASENSORY
     tutor: MOVE_FOUL_PLAY
     tutor: MOVE_GIGA_IMPACT
     tutor: MOVE_HEAL_BLOCK
     tutor: MOVE_HYPER_BEAM
     tutor: MOVE_HYPER_VOICE
     tutor: MOVE_KNOCK_OFF
-    tutor: MOVE_LIFE_DEW
     tutor: MOVE_MIND_BREAK
-    tutor: MOVE_MIST
-    tutor: MOVE_MISTY_TERRAIN
     tutor: MOVE_MIRACLE_EYE
     tutor: MOVE_MIRROR_COAT
+    tutor: MOVE_MIST
+    tutor: MOVE_MISTY_TERRAIN
     tutor: MOVE_MOONBLAST
     tutor: MOVE_PIXIE_BEAM
     tutor: MOVE_PLAY_ROUGH
@@ -202789,6 +202787,7 @@ species {
     tutor: MOVE_TRICK
     tutor: MOVE_TRICK_ROOM
     tutor: MOVE_WIDE_GUARD
+    tutor: MOVE_REFRESH
   }
   visuals {
     icon {
@@ -203051,10 +203050,10 @@ species {
       move: MOVE_BOOMBURST
       move: MOVE_HEALING_WISH
     }
-    tutor: MOVE_AIR_SLASH
     tutor: MOVE_AGILITY
-    tutor: MOVE_BABY_DOLL_EYES
+    tutor: MOVE_AIR_SLASH
     tutor: MOVE_AURA_SPHERE
+    tutor: MOVE_BABY_DOLL_EYES
     tutor: MOVE_CALM_MIND
     tutor: MOVE_CHARM
     tutor: MOVE_DAZZLING_GLEAM
@@ -203062,18 +203061,20 @@ species {
     tutor: MOVE_DRAINING_KISS
     tutor: MOVE_FLY
     tutor: MOVE_MISTY_TERRAIN
-    tutor: MOVE_PSYCHIC_NOISE
-    tutor: MOVE_PLAY_ROUGH
     tutor: MOVE_MOONBLAST
     tutor: MOVE_PIXIE_BEAM
+    tutor: MOVE_PLAY_ROUGH
+    tutor: MOVE_PSYCHIC_NOISE
     tutor: MOVE_ROOST
+    tutor: MOVE_SAFE_PASSAGE
     tutor: MOVE_SWEET_KISS
     tutor: MOVE_TAILWIND
     tutor: MOVE_TAKE_FLIGHT
     tutor: MOVE_WHIRLWIND
     tutor: MOVE_WING_ATTACK
     tutor: MOVE_ZEN_HEADBUTT
-    tutor: MOVE_SAFE_PASSAGE
+    tutor: MOVE_FACADE
+    tutor: MOVE_BRAVADO
   }
   visuals {
     icon {
@@ -203166,10 +203167,10 @@ species {
       move: MOVE_BOOMBURST
       move: MOVE_HEALING_WISH
     }
-    tutor: MOVE_AIR_SLASH
     tutor: MOVE_AGILITY
-    tutor: MOVE_BABY_DOLL_EYES
+    tutor: MOVE_AIR_SLASH
     tutor: MOVE_AURA_SPHERE
+    tutor: MOVE_BABY_DOLL_EYES
     tutor: MOVE_CALM_MIND
     tutor: MOVE_CHARM
     tutor: MOVE_DAZZLING_GLEAM
@@ -203177,18 +203178,20 @@ species {
     tutor: MOVE_DRAINING_KISS
     tutor: MOVE_FLY
     tutor: MOVE_MISTY_TERRAIN
-    tutor: MOVE_PSYCHIC_NOISE
-    tutor: MOVE_PLAY_ROUGH
     tutor: MOVE_MOONBLAST
     tutor: MOVE_PIXIE_BEAM
+    tutor: MOVE_PLAY_ROUGH
+    tutor: MOVE_PSYCHIC_NOISE
     tutor: MOVE_ROOST
+    tutor: MOVE_SAFE_PASSAGE
     tutor: MOVE_SWEET_KISS
     tutor: MOVE_TAILWIND
     tutor: MOVE_TAKE_FLIGHT
     tutor: MOVE_WHIRLWIND
     tutor: MOVE_WING_ATTACK
     tutor: MOVE_ZEN_HEADBUTT
-    tutor: MOVE_SAFE_PASSAGE
+    tutor: MOVE_FACADE
+    tutor: MOVE_BRAVADO
   }
   visuals {
     icon {
@@ -203292,33 +203295,35 @@ species {
       level: 61
       move: MOVE_JUDGMENT
     }
-    tutor: MOVE_AIR_SLASH
     tutor: MOVE_AGILITY
-    tutor: MOVE_BABY_DOLL_EYES
+    tutor: MOVE_AIR_SLASH
     tutor: MOVE_AURA_SPHERE
+    tutor: MOVE_BABY_DOLL_EYES
     tutor: MOVE_CALM_MIND
     tutor: MOVE_CHARM
     tutor: MOVE_DAZZLING_GLEAM
     tutor: MOVE_DEFOG
     tutor: MOVE_DRAINING_KISS
+    tutor: MOVE_ENERGY_BALL
     tutor: MOVE_EXTRASENSORY
     tutor: MOVE_FLY
+    tutor: MOVE_FOCUS_BLAST
+    tutor: MOVE_HURRICANE
     tutor: MOVE_MISTY_TERRAIN
-    tutor: MOVE_PSYCHIC_NOISE
-    tutor: MOVE_PLAY_ROUGH
     tutor: MOVE_MOONBLAST
     tutor: MOVE_PIXIE_BEAM
+    tutor: MOVE_PLAY_ROUGH
+    tutor: MOVE_PSYCHIC_NOISE
     tutor: MOVE_ROOST
-    tutor: MOVE_ENERGY_BALL
+    tutor: MOVE_SAFE_PASSAGE
     tutor: MOVE_SWEET_KISS
     tutor: MOVE_TAILWIND
     tutor: MOVE_TAKE_FLIGHT
     tutor: MOVE_WHIRLWIND
     tutor: MOVE_WING_ATTACK
-    tutor: MOVE_FOCUS_BLAST
-    tutor: MOVE_HURRICANE
     tutor: MOVE_ZEN_HEADBUTT
-    tutor: MOVE_SAFE_PASSAGE
+    tutor: MOVE_FACADE
+    tutor: MOVE_BRAVADO
   }
   visuals {
     icon {
@@ -204074,7 +204079,9 @@ species {
     tutor: MOVE_MIRROR_COAT
     tutor: MOVE_MOONBLAST
     tutor: MOVE_PIXIE_BEAM
+    tutor: MOVE_PLAY_ROUGH
     tutor: MOVE_PSYCHIC_NOISE
+    tutor: MOVE_PSYCHO_CUT
     tutor: MOVE_REFLECT
     tutor: MOVE_SAFEGUARD
     tutor: MOVE_SHADOW_BALL
@@ -204086,8 +204093,8 @@ species {
     tutor: MOVE_TORMENT
     tutor: MOVE_TRICK
     tutor: MOVE_WEATHER_BALL
-    tutor: MOVE_PSYCHO_CUT
-    tutor: MOVE_PLAY_ROUGH
+    tutor: MOVE_ZEN_HEADBUTT
+    tutor: MOVE_MIND_BREAK
   }
   visuals {
     icon {
@@ -220513,6 +220520,7 @@ species {
     tutor: MOVE_VENOM_DRENCH
     tutor: MOVE_WHIRLPOOL
     tutor: MOVE_WORK_UP
+    tutor: MOVE_MOONBLAST
   }
   visuals {
     icon {
@@ -220604,6 +220612,7 @@ species {
       level: 46
       move: MOVE_MEMENTO
     }
+    tutor: MOVE_ACID_ARMOR
     tutor: MOVE_BABY_DOLL_EYES
     tutor: MOVE_BRAVADO
     tutor: MOVE_BUBBLE
@@ -220630,7 +220639,7 @@ species {
     tutor: MOVE_VENOM_DRENCH
     tutor: MOVE_WHIRLPOOL
     tutor: MOVE_WORK_UP
-    tutor: MOVE_ACID_ARMOR
+    tutor: MOVE_MOONBLAST
   }
   visuals {
     icon {
@@ -220832,6 +220841,7 @@ species {
       move: MOVE_SLASH
       move: MOVE_BEAT_UP
       move: MOVE_SPARKLE_BLAST
+      move: MOVE_ALLURING_VOICE
     }
     level {
       level: 30
@@ -220853,47 +220863,48 @@ species {
       level: 56
       move: MOVE_AMNESIA
     }
-    tutor: MOVE_HEADBUTT
-    tutor: MOVE_HYPER_VOICE
-    tutor: MOVE_LIQUIDATION
+    tutor: MOVE_ACID_ARMOR
+    tutor: MOVE_ACROBATICS
+    tutor: MOVE_AQUA_RING
+    tutor: MOVE_BABY_DOLL_EYES
+    tutor: MOVE_BLIZZARD
+    tutor: MOVE_BRAVADO
     tutor: MOVE_BUBBLE
     tutor: MOVE_CONFUSE_RAY
-    tutor: MOVE_FLIP_TURN
-    tutor: MOVE_NASTY_PLOT
-    tutor: MOVE_RAIN_DANCE
+    tutor: MOVE_CURSE
+    tutor: MOVE_CUT
+    tutor: MOVE_DAZZLING_GLEAM
+    tutor: MOVE_DIVE
     tutor: MOVE_ENERGY_WAVE
-    tutor: MOVE_SURF
+    tutor: MOVE_FACADE
+    tutor: MOVE_FALSE_SWIPE
+    tutor: MOVE_FLIP_TURN
+    tutor: MOVE_GIGA_IMPACT
+    tutor: MOVE_HAZE
+    tutor: MOVE_HEADBUTT
+    tutor: MOVE_HEAL_BLOCK
+    tutor: MOVE_HYPER_BEAM
+    tutor: MOVE_HYPER_VOICE
     tutor: MOVE_ICE_BEAM
-    tutor: MOVE_BLIZZARD
     tutor: MOVE_ICE_PUNCH
     tutor: MOVE_ICY_WIND
-    tutor: MOVE_CUT
-    tutor: MOVE_SWORDS_DANCE
-    tutor: MOVE_DAZZLING_GLEAM
-    tutor: MOVE_GIGA_IMPACT
-    tutor: MOVE_HYPER_BEAM
-    tutor: MOVE_TORMENT
-    tutor: MOVE_BABY_DOLL_EYES
-    tutor: MOVE_CURSE
+    tutor: MOVE_LIFE_DEW
+    tutor: MOVE_LIQUIDATION
     tutor: MOVE_MIST
+    tutor: MOVE_MISTY_TERRAIN
+    tutor: MOVE_NASTY_PLOT
+    tutor: MOVE_RAIN_DANCE
+    tutor: MOVE_RETALIATE
+    tutor: MOVE_SOAK
     tutor: MOVE_SUPERSONIC
-    tutor: MOVE_ACID_ARMOR
+    tutor: MOVE_SURF
+    tutor: MOVE_SWORDS_DANCE
+    tutor: MOVE_TORMENT
     tutor: MOVE_TOXIC
     tutor: MOVE_VENOM_DRENCH
-    tutor: MOVE_FACADE
-    tutor: MOVE_BRAVADO
-    tutor: MOVE_WORK_UP
     tutor: MOVE_WHIRLPOOL
-    tutor: MOVE_SOAK
-    tutor: MOVE_DIVE
-    tutor: MOVE_AQUA_RING
-    tutor: MOVE_LIFE_DEW
-    tutor: MOVE_HAZE
-    tutor: MOVE_HEAL_BLOCK
-    tutor: MOVE_ACROBATICS
-    tutor: MOVE_FALSE_SWIPE
-    tutor: MOVE_RETALIATE
-    tutor: MOVE_MISTY_TERRAIN
+    tutor: MOVE_WORK_UP
+    tutor: MOVE_MOONBLAST
   }
   visuals {
     icon {
@@ -221487,7 +221498,6 @@ species {
       anim: ANIM_V_STRETCH
       coords {
         size: 136
-        y_offset: 0
       }
     }
     back {
@@ -221495,7 +221505,6 @@ species {
       anim: BACK_ANIM_DIP_RIGHT_SIDE
       coords {
         size: 133
-        y_offset: 0
       }
     }
     palette: "snorlax/redux/normal"
