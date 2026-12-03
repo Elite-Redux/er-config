@@ -170673,7 +170673,7 @@ species {
   ability: ABILITY_MOTOR_DRIVE
   innate: ABILITY_LEVITATE
   innate: ABILITY_FURNACE
-  innate: ABILITY_SPECTRALIZE
+  innate: ABILITY_THIRDDEGREEBURN
   genderless: true
   form_shift_of: SPECIES_ROTOM
   visuals {
@@ -170732,7 +170732,7 @@ species {
   ability: ABILITY_MOTOR_DRIVE
   innate: ABILITY_LEVITATE
   innate: ABILITY_DAMP
-  innate: ABILITY_SPECTRALIZE
+  innate: ABILITY_IMMUNITY
   genderless: true
   no_flip: true
   form_shift_of: SPECIES_ROTOM
@@ -170793,7 +170793,7 @@ species {
   ability: ABILITY_MOTOR_DRIVE
   innate: ABILITY_LEVITATE
   innate: ABILITY_REFRIGERATOR
-  innate: ABILITY_SPECTRALIZE
+  innate: ABILITY_FROSTY_PRESCENCE
   genderless: true
   form_shift_of: SPECIES_ROTOM
   visuals {
@@ -170845,12 +170845,12 @@ species {
   spatk: 115
   spdef: 107
   spe: 86
-  ability: ABILITY_VOLT_ABSORB
   ability: ABILITY_AERODYNAMICS
+  ability: ABILITY_WIND_RIDER
   ability: ABILITY_MOTOR_DRIVE
   innate: ABILITY_WIND_RAGE
-  innate: ABILITY_WIND_RIDER
-  innate: ABILITY_SPECTRALIZE
+  innate: ABILITY_CLOUD_NINE
+  innate: ABILITY_SHIELD_DUST
   genderless: true
   form_shift_of: SPECIES_ROTOM
   visuals {
@@ -170997,12 +170997,12 @@ species {
   spatk: 115
   spdef: 107
   spe: 86
-  ability: ABILITY_TERAVOLT
   ability: ABILITY_SAP_SIPPER
   ability: ABILITY_HYPER_AGGRESSIVE
+  ability: ABILITY_MOTOR_DRIVE
   innate: ABILITY_LEVITATE
   innate: ABILITY_LAWNMOWER
-  innate: ABILITY_SPECTRALIZE
+  innate: ABILITY_CLEAR_BODY
   genderless: true
   form_shift_of: SPECIES_ROTOM
   visuals {
