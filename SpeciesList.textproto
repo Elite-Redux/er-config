@@ -88516,7 +88516,7 @@ species {
   ability: ABILITY_SHADOW_SHIELD
   ability: ABILITY_SHADOW_TAG
   innate: ABILITY_CLEAR_BODY
-  innate: ABILITY_STEELWORKER
+  innate: ABILITY_GUARDIAN_COAT
   innate: ABILITY_CURSED_BODY
   percent_female: 50
   learnset {
@@ -128433,7 +128433,7 @@ species {
   ability: ABILITY_TECHNICIAN
   innate: ABILITY_GRAPPLER
   innate: ABILITY_REGENERATOR
-  innate: ABILITY_WATER_GALE_WINGS
+  innate: ABILITY_AMPHIBIOUS
   percent_female: 50
   learnset {
     level {
