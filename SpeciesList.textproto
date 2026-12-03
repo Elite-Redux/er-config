@@ -56080,12 +56080,12 @@ species {
   spatk: 65
   spdef: 83
   spe: 98
-  ability: ABILITY_SURPRISE
-  ability: ABILITY_TAG
-  ability: ABILITY_CHEAP_TACTICS
+  ability: ABILITY_ILL_WILL
+  ability: ABILITY_FEARLESS
+  ability: ABILITY_HYPER_AGGRESSIVE
   innate: ABILITY_SCARE
-  innate: ABILITY_HAUNTED_SPIRIT
-  innate: ABILITY_SOUL_EATER
+  innate: ABILITY_PRANKSTER
+  innate: ABILITY_CURSED_BODY
   percent_female: 50
   learnset {
     level {
@@ -98611,18 +98611,18 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_FIRE
-  hp: 85
-  atk: 97
-  def: 96
-  spatk: 96
-  spdef: 96
-  spe: 65
-  ability: ABILITY_DEADLY_PRECISION
-  ability: ABILITY_TOUGH_CLAWS
+  hp: 95
+  atk: 67
+  def: 88
+  spatk: 122
+  spdef: 88
+  spe: 85
+  ability: ABILITY_MAGMA_ARMOR
+  ability: ABILITY_PREDATOR
   ability: ABILITY_FURNACE
-  innate: ABILITY_STEELWORKER
   innate: ABILITY_GLUTTONY
-  innate: ABILITY_FATAL_PRECISION
+  innate: ABILITY_LEAD_COAT
+  innate: ABILITY_CLEAR_BODY
   percent_female: 50
   tier: 2
   learnset {
@@ -98765,7 +98765,7 @@ species {
   type2: TYPE_STEEL
   hp: 79
   atk: 109
-  def: 112
+  def: 122
   spatk: 48
   spdef: 78
   spe: 109
@@ -161932,12 +161932,12 @@ species {
   spatk: 75
   spdef: 103
   spe: 108
-  ability: ABILITY_SOUL_LINKER
-  ability: ABILITY_CONJOURER_OF_DECEIT
   ability: ABILITY_TOUGH_CLAWS
-  innate: ABILITY_INTIMIDATE
+  ability: ABILITY_SHADOW_SHIELD
+  ability: ABILITY_INTIMIDATE
+  innate: ABILITY_VENGEFUL_SPIRIT
   innate: ABILITY_PRANKSTER
-  innate: ABILITY_SOUL_EATER
+  innate: ABILITY_CURSED_DOLL
   percent_female: 50
   mega {
     from: SPECIES_BANETTE
@@ -188793,7 +188793,7 @@ species {
   spe: 140
   ability: ABILITY_FLAME_SHIELD
   ability: ABILITY_VERSATILE
-  ability: ABILITY_STRIKER
+  ability: ABILITY_KEEN_EYE
   innate: ABILITY_HELLBLAZE
   innate: ABILITY_POWER_SHOES
   innate: ABILITY_FUR_COAT
