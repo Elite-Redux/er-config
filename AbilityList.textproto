@@ -1979,8 +1979,8 @@ ability {
 ability {
   id: ABILITY_MAJESTIC_MOTH
   name: "Majestic Moth"
-  description: "On entry, raises highest calculated stat by one stage."
-  expanded_description: "Majestic Moth raises the user's highest calculated base stat by 1 stage when it enters battle."
+  description: "On entry, raises highest defensive by one stage."
+  expanded_description: "Majestic Moth raises the user\'s highest defensive base stat by 1 stage when it enters battle."
 }
 ability {
   id: ABILITY_SOUL_EATER
@@ -3649,8 +3649,8 @@ ability {
 ability {
   id: ABILITY_PARASITIC_SPORES
   name: "Parasitic Spores"
-  description: "Deals 1/8 HP damage to non-Ghost. Spreads on contact."
-  expanded_description: "Gain parasitic spores on entry. Each turn, affected Pokemon lose 1/8 max HP (Ghost types immune). When using contact moves, spread spores to the target. Spores persist until switch-out."
+  description: "Deals 1/8 HP damage to non-Grass. Spreads on contact."
+  expanded_description: "Gain parasitic spores on entry. Each turn, affected Pokemon lose 1/8 max HP (Grass types immune). When using contact moves, spread spores to the target. Spores persist until switch-out."
 }
 ability {
   id: ABILITY_POISON_PUPPETEER
@@ -6589,4 +6589,9 @@ ability {
   id: ABILITY_PROJECTAIL
   name: "Projectail"
   description: "Slash moves are Mega Launcher, 1.3x power, no contact."
+}
+ability {
+  id: ABILITY_CURSED_DOLL
+  name: "Cursed Doll"
+  description: "Bad Omen + Fearless"
 }
