@@ -1,0 +1,136 @@
+syntax = "proto3";
+
+package er;
+
+import "MoveEnum.proto";
+import "AbilityEnum.proto";
+import "ItemEnum.proto";
+import "MoveBehavior.proto";
+import "Types.proto";
+
+option java_package = "er.proto";
+option java_multiple_files = true;
+
+// The battle AI's rules and numbers: the council's AI document (v2), kept with the game so it changes
+// with each update. The ER Editor's Battle AI tab edits it, and runs the same rules in its own battles.
+//
+// How the AI ranks an option: its tier first (priority kill, fast kill, slow kill, no kill, never), then
+// its kill chance in steps, then its points. Each rule below names the moves, effects, abilities or items
+// it applies to and the numbers it uses; the code reads a number by its rule id and value key, e.g.
+// rule "SPIKES", value "four_or_more".
+
+message BattleAiConfig {
+  repeated BattleAiRule rule = 1;
+  // positions with the choice the AI should make, rerun after every change
+  repeated BattleAiTest test = 2;
+  // what changed in each update, and why
+  repeated BattleAiNote note = 3;
+  // moves, abilities and items someone has checked for the AI, so the update check only shows what's new
+  // or changed since
+  repeated BattleAiReview review = 4;
+}
+
+enum BattleAiSection {
+  // how options are ranked: tiers, the race, points, randomness, Mega Evolution
+  AI_SECTION_CORE = 0;
+  AI_SECTION_SWITCHING = 1;
+  AI_SECTION_DOUBLES = 2;
+  AI_SECTION_DAMAGING = 3;
+  // status effects from any move with a 30% or better chance
+  AI_SECTION_STATUS_EFFECT = 4;
+  // moves that deal no damage
+  AI_SECTION_STATUS_MOVE = 5;
+  // who benefits from each weather and terrain
+  AI_SECTION_WEATHER = 6;
+  // abilities that change which move the AI picks
+  AI_SECTION_ABILITY = 7;
+  // abilities that raise a Pokemon's switch-in weight
+  AI_SECTION_SWITCH_IN = 8;
+  // abilities the damage calc and the would-it-work check already handle: no rule of their own
+  AI_SECTION_CALC = 9;
+}
+
+// The coders' checklist: how far the game's C code is with a rule
+enum BattleAiProgress {
+  AI_NOT_STARTED = 0;
+  AI_IN_PROGRESS = 1;
+  AI_DONE = 2;
+}
+
+// A number a rule uses: points, a percentage, a count
+message BattleAiValue {
+  // the name the code reads, e.g. "four_or_more"
+  string key = 1;
+  int32 value = 2;
+  // what it is, for people, e.g. "4-5 affected backups"
+  string label = 3;
+}
+
+message BattleAiRule {
+  // AI_RULE_<id> in C, e.g. "SPIKES"
+  string id = 1;
+  string name = 2;
+  BattleAiSection section = 3;
+  // what the rule does, in words
+  string text = 4;
+  repeated BattleAiValue value = 5;
+  // what it applies to
+  repeated MoveEnum move = 6;
+  repeated MoveBehavior effect = 7;
+  repeated AbilityEnum ability = 8;
+  repeated ItemEnum item = 9;
+  repeated Type type = 10;
+  BattleAiProgress game = 11;
+  // the 2025 rule it replaces, for reference
+  string was = 12;
+  // open questions
+  string note = 13;
+  // switched off: the AI ignores it
+  bool off = 14;
+}
+
+// One Pokemon of a test position
+message BattleAiTestMon {
+  // a Showdown-style set: "Garchomp @ Life Orb\nAbility: Rough Skin\n- Earthquake\n- Dragon Claw"
+  string set = 1;
+  // percent of its HP already lost
+  int32 lost = 2;
+  // brn, par, slp, psn, tox, frb, bld
+  string status = 3;
+  // stat stages, e.g. "atk +2", "spe -1"
+  repeated string boost = 4;
+}
+
+message BattleAiTest {
+  string id = 1;
+  string name = 2;
+  bool doubles = 3;
+  // the AI's side and the player's; the first one (two in doubles) is out
+  repeated BattleAiTestMon ai = 4;
+  repeated BattleAiTestMon foe = 5;
+  // the field: "weather Rain", "terrain Grassy", "trick room", "ai tailwind", "foe stealth rock", "foe spikes 2"
+  repeated string field = 6;
+  // what the AI should pick; any one passes: "MOVE_STEALTH_ROCK", "SWITCH", "SWITCH SPECIES_SWAMPERT",
+  // in doubles "MOVE_EARTHQUAKE" or "MOVE_PROTECT + MOVE_ROCK_SLIDE"
+  repeated string expect = 7;
+  string note = 8;
+}
+
+message BattleAiNote {
+  // the game version, e.g. "2.7"
+  string version = 1;
+  // YYYY-MM-DD
+  string date = 2;
+  string text = 3;
+}
+
+message BattleAiReview {
+  // MOVE_X, ABILITY_X or ITEM_X
+  string id = 1;
+  // the rule that covers it; empty when it needs none (the race and the damage calc already handle it)
+  string rule = 2;
+  // the game version it was checked in
+  string version = 3;
+  // a fingerprint of what it was when checked, so a later change to it shows up again
+  string seen = 4;
+}

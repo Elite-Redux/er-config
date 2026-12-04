@@ -1,0 +1,2355 @@
+# proto-file: BattleAiConfig.proto
+# proto-message: er.BattleAiConfig
+
+# The battle AI's rules and numbers: the council's final AI document (2026-12-01). The ER Editor's Battle AI
+# tab edits this file; see BattleAiConfig.proto for what each field means.
+
+# ---- How options are ranked ----
+rule {
+  id: "TIERS"
+  name: "Tiers"
+  section: AI_SECTION_CORE
+  text: "An option's tier comes from whether it KOs, and when: priority kill, fast kill, slow kill, no kill, never. A higher tier always wins, whatever the points. Kills in the same tier are picked at random, except that a kill more than the accuracy gap less accurate than the most accurate one is left out (100% beats 85%; 100% and 90% are a random pick). A rule's own bonus for a kill still counts (raising a stat on the KO, Pursuit, priority when already first). Other options: points, then a random pick."
+  value {
+    key: "kill_bar"
+    value: 65
+    label: "Kill chance a move needs to count as a kill (%)"
+  }
+  value {
+    key: "accuracy_gap"
+    value: 10
+    label: "Kills in a tier: one less accurate than the most accurate by more than this is left out (%)"
+  }
+  was: "Highest damage +6, slow kill +9, fast kill +12, priority kill +15 (6+9), added together."
+}
+rule {
+  id: "PRIORITY_KILL"
+  name: "Priority kill"
+  section: AI_SECTION_CORE
+  text: "KOs with a priority move before the foe acts. When the AI already moves first, a priority move's kill is a fast kill, and it wins over the other fast kills (after the accuracy gap)."
+  was: "+15"
+}
+rule {
+  id: "FAST_KILL"
+  name: "Fast kill"
+  section: AI_SECTION_CORE
+  text: "KOs before the foe's best move lands. \"Before the foe\" counts their priority: if the foe's Aqua Jet KOs first, a faster Close Combat is not a fast kill."
+  was: "+12"
+}
+rule {
+  id: "SLOW_KILL"
+  name: "Slow kill"
+  section: AI_SECTION_CORE
+  text: "KOs after the foe's best move, and the AI survives it. Its chance includes surviving: 80% to survive x 100% to KO is an 80% slow kill."
+  was: "+9"
+}
+rule {
+  id: "SPEED_TIES"
+  name: "Speed ties"
+  section: AI_SECTION_CORE
+  text: "The AI counts itself faster in a Speed tie."
+  value {
+    key: "ai_first"
+    value: 1
+    label: "The AI wins Speed ties (1 yes, 0 no)"
+  }
+  was: "AI sees speed ties as them being faster than the player."
+}
+rule {
+  id: "RACE"
+  name: "The race"
+  section: AI_SECTION_CORE
+  text: "One shared calculation per turn: damage both ways with all 16 rolls, kill chance (accuracy x share of rolls that KO; Sturdy, Focus Sash, Disguise count), hits to KO at the average roll with chip damage, who moves first (priority, then real Speed), and the foe's best move (fewest hits to KO the AI). Multi-hit moves use their average hits; crits count only when guaranteed. The race assumes the player attacks with their best move. It never expects the player to switch; only Sucker Punch, Pursuit and Protect have their own rules for that."
+}
+rule {
+  id: "RACE_POINTS"
+  name: "Race values"
+  section: AI_SECTION_CORE
+  text: "Status, setup and healing moves compare two plans: attack every turn, or use the move now and then attack every turn, with the foe using its best move throughout. When the AI loses either way, a lasting status that weakens the foe (a burn on a physical attacker) scores the losing-either-way value, so it beats attacking."
+  value {
+    key: "turns"
+    value: 9
+    label: "Turns a lost race into a won one"
+  }
+  value {
+    key: "sooner"
+    value: 7
+    label: "Wins sooner, or with more HP left"
+  }
+  value {
+    key: "nothing"
+    value: 3
+    label: "Changes nothing"
+  }
+  value {
+    key: "worse"
+    value: 0
+    label: "Turns a won race into a lost one"
+  }
+  value {
+    key: "lasting"
+    value: 1
+    label: "A status that lasts after the foe switches"
+  }
+  value {
+    key: "chance"
+    value: -1
+    label: "A side effect with under 100% chance, vs the sure version"
+  }
+  value {
+    key: "lose_lasting"
+    value: 7
+    label: "Loses either way: a lasting status that weakens the foe (lasting bonus included)"
+  }
+}
+rule {
+  id: "STRONGEST"
+  name: "Strongest attack"
+  section: AI_SECTION_CORE
+  text: "The move that KOs in the fewest hits at the average roll; only moves that act before the AI faints count. Ties go to: higher accuracy, a useful side effect, fewer drawbacks (recoil, self drops, recharge, contact into Rough Skin, Rocky Helmet or Flame Body), more damage, then random. An attack scores the higher of this and its effect rule, never both."
+  value {
+    key: "points"
+    value: 6
+    label: "Points"
+  }
+  was: "Highest average damage roll +6."
+}
+rule {
+  id: "DYING_FIRST"
+  name: "Dying first"
+  section: AI_SECTION_CORE
+  text: "When a faster foe or a priority move KOs it before it moves, and it has a priority move that acts in time (a priority attack, or a Prankster status move; Protect and its kind alone don't count): it always switches to a Pokemon that has a fast (or priority) kill on the foe after taking the foe's hit coming in. Otherwise moves that don't act in time are Never. When its best move in time is an attack, switches are Never too (it uses its priority attack); when it's a status move (Sableye's Prankster Will-O-Wisp), switches are scored as usual, so a winning switch-in still beats it. A priority move that KOs is a priority kill and is used."
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "FEAR"
+  name: "Fear"
+  section: AI_SECTION_CORE
+  text: "ER's Fear: the feared Pokemon takes 25% more damage and can't switch out, this turn and the next. AI feared: it plays its best action as if it were about to be KO'd (Dying first). Player feared: the AI goes for its priority attack (a kill still beats it), and it uses a setup move only when none of the player's best switch-ins (this many) could come in and KO it."
+  value {
+    key: "switch_ins"
+    value: 2
+    label: "The player's best matchups it expects could come in"
+  }
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "SPREAD_ACCURACY"
+  name: "Spread moves and accuracy"
+  section: AI_SECTION_CORE
+  text: "Spread moves (Rock Slide, Surf, Blizzard) and never-miss moves ignore evasion and accuracy stages; only the move's own accuracy counts (Blizzard still rolls its 85%, Surf always hits). So the more the player raises evasion, or the AI's accuracy drops, the more spread moves win out."
+  note: "A rule for the game's code too: today the game applies evasion to spread moves (src/battle_script_commands.c, the accuracy check), and the editor's battles follow the game. James, 2026-12-01."
+}
+rule {
+  id: "SELF_DROPS"
+  name: "Superpower, Overheat and other self-dropping moves"
+  section: AI_SECTION_CORE
+  text: "No rule of their own: they behave as written (the strongest attack's drawback tie-break). They're given to Pokemon that benefit from them, like Contrary ones."
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "MONO_TYPE"
+  name: "Mono-type teams"
+  section: AI_SECTION_CORE
+  text: "Recognising a mono-type team changes nothing in the battle AI. If it's ever needed: 4 or more Pokemon of one type."
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "SKILLS"
+  name: "Trainer battle skills"
+  section: AI_SECTION_CORE
+  text: "Used like any other ability the Pokemon has. Every skill copies a move or ability effect, or a stat boost, so the AI's calcs already include it; nothing extra."
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "STATUS_DEFAULT"
+  name: "Status moves with no rule"
+  section: AI_SECTION_CORE
+  text: "One below the strongest attack, so a status move is only clicked when a rule gives a reason."
+  value {
+    key: "points"
+    value: 5
+    label: "Points"
+  }
+  was: "+6, tied with the highest damaging move."
+}
+rule {
+  id: "WOULD_IT_WORK"
+  name: "Would-it-work check"
+  section: AI_SECTION_CORE
+  text: "A move that fails, is blocked or changes nothing is Never: an immune target (type, ability, Safeguard, Misty Terrain, already statused), Magic Bounce or Mirror Armor, a stat already at +6 (-6 with Contrary), a hazard, screen, weather or room already up, Taunt, Encore, Disable, Torment, Imprison, Heal Block, Throat Chop or Assault Vest, Protect after two Protects, Fake Out after the first turn."
+  was: "Scattered -10, -12, -20 and -30 values."
+}
+rule {
+  id: "RANDOMNESS"
+  name: "Randomness"
+  section: AI_SECTION_CORE
+  text: "Only where a predictable AI can be exploited: ties, a switch that fails a gate, Sucker Punch and Protect repeats, Mimic, Copycat and Wish's Protect bonus."
+}
+rule {
+  id: "INFORMATION"
+  name: "What the AI knows"
+  section: AI_SECTION_CORE
+  text: "The player's whole team from the start: stats, moves, abilities and held items. Never the move the player picks this turn."
+  value {
+    key: "items"
+    value: 1
+    label: "Knows held items (1 yes, 0 no)"
+  }
+}
+rule {
+  id: "MEGA"
+  name: "Mega Evolution"
+  section: AI_SECTION_CORE
+  text: "Mega Evolves on the first turn it can, and never waits: not to keep a switch ability (Regenerator, Intimidate) or Wonder Guard, nor for a type or ability change. AI trainers have no one-Mega limit, so every Mega Stone holder Mega Evolves on its first turn in."
+  value {
+    key: "at_once"
+    value: 1
+    label: "Always at once (1 yes, 0 no)"
+  }
+}
+
+# ---- Switching ----
+rule {
+  id: "SWITCH"
+  name: "Switching"
+  section: AI_SECTION_SWITCHING
+  text: "Switching is an option in the No kill tier. Each bench Pokemon runs its own race against the foe after entry hazards and the foe's hit on entry. The AI never switches out of a race it wins."
+  value {
+    key: "all_never"
+    value: 6
+    label: "Every move is Never: best switch-in"
+  }
+  value {
+    key: "wins"
+    value: 9
+    label: "Current loses its race, switch-in wins its own"
+  }
+  value {
+    key: "drops"
+    value: 1
+    label: "Current has more drops than boosts in stats it uses"
+  }
+  value {
+    key: "disabled"
+    value: 1
+    label: "Current is confused, infatuated or lost its ability"
+  }
+  was: "Four gates, then a 100% or 33% chance."
+}
+rule {
+  id: "SWITCH_GATES"
+  name: "Switch gates"
+  section: AI_SECTION_SWITCHING
+  text: "Kept from 2025. A switch that is the best option but fails a gate is taken this often; otherwise the AI stays in. Gates: the current Pokemon has the HP below or more (unless Regenerator or a healing move); it survives its side's hazards when it comes back; if every Pokemon but one would be OHKO'd, that one is saved until after a KO."
+  value {
+    key: "min_hp"
+    value: 50
+    label: "HP the current Pokemon needs (%)"
+  }
+  value {
+    key: "fail_chance"
+    value: 33
+    label: "Chance to switch anyway when a gate fails (%)"
+  }
+  ability: ABILITY_REGENERATOR
+}
+rule {
+  id: "SWITCH_LOOPS"
+  name: "No switching loops"
+  section: AI_SECTION_SWITCHING
+  text: "Never into the Pokemon it switched out of last turn. After this many switches in a row it stays in for a turn. A Regenerator Pokemon stays in at least one turn rather than chain-switching."
+  value {
+    key: "in_a_row"
+    value: 2
+    label: "Switches in a row"
+  }
+}
+rule {
+  id: "MOVE_OVER_SWITCH"
+  name: "Moves beat switches on ties"
+  section: AI_SECTION_SWITCHING
+  text: "When a move and a switch tie, the AI uses the move."
+}
+rule {
+  id: "PIVOT"
+  name: "Pivot moves"
+  section: AI_SECTION_SWITCHING
+  text: "When a switch is the best option and the foe isn't immune, the AI pivots instead. Moving first, it scores the switch's points plus the bonus. Moving second, if it survives, the switch-in comes in free and its race is run without the hit on entry."
+  value {
+    key: "first"
+    value: 1
+    label: "Bonus over a hard switch when moving first"
+  }
+  move: MOVE_U_TURN
+  move: MOVE_VOLT_SWITCH
+  move: MOVE_FLIP_TURN
+  move: MOVE_TAKE_FLIGHT
+  move: MOVE_FLUTTERING_LEAF
+  move: MOVE_GHASTLY_ECHO
+  move: MOVE_PARTING_SHOT
+  move: MOVE_SAFE_PASSAGE
+  effect: EFFECT_HIT_ESCAPE
+  effect: EFFECT_PARTING_SHOT
+  was: "+10 if the AI can't deal over 33%; hard switch when not faster."
+}
+rule {
+  id: "CHILLY_SHED"
+  name: "Chilly Reception and Shed Tail"
+  section: AI_SECTION_SWITCHING
+  text: "Before using one, the AI checks whether it wants Hail or a Substitute first (Regenerator counted). Shed Tail scores as a switch that leaves a Substitute."
+  value {
+    key: "shed_tail"
+    value: 1
+    label: "Shed Tail bonus over a hard switch"
+  }
+  effect: EFFECT_CHILLY_RECEPTION
+  effect: EFFECT_SHED_TAIL
+  was: "Shed Tail +8 if the AI can't deal over 33%."
+}
+rule {
+  id: "BATON_PASS"
+  name: "Baton Pass"
+  section: AI_SECTION_SWITCHING
+  text: "Scored as a switch that carries the boosts. Usable to escape trapping."
+  value {
+    key: "boosted"
+    value: 10
+    label: "Behind a Substitute or with a raised stat"
+  }
+  effect: EFFECT_BATON_PASS
+}
+rule {
+  id: "SURVIVE_ENTRY"
+  name: "Surviving the switch-in"
+  section: AI_SECTION_SWITCHING
+  text: "Every switch, and every switch move (U-turn, Volt Switch, Flip Turn, Parting Shot, Baton Pass, Teleport, Chilly Reception, Shed Tail), needs a Pokemon that survives the turn it comes in: the hazards on its side, plus the foe's hit at its highest roll when the foe still has to move. A switch move with no such Pokemon is Never (unless it KOs, so the foe doesn't move); after one, only such a Pokemon comes in. After a KO it sends one that survives the hazards when it can."
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "WISH_PASS"
+  name: "Wish for a teammate"
+  section: AI_SECTION_SWITCHING
+  text: "When its Wish lands at the end of this turn, it always switches to a teammate that takes at most this share of its HP from the foe coming in (the foe's strongest move, highest roll), survives that with the hazards, and then has a fast (or priority) kill on the foe. That teammate gets the Wish. Only a kill of its own beats it."
+  value {
+    key: "max_damage"
+    value: 50
+    label: "Most the teammate may take coming in (% of its HP)"
+  }
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "SPINNER"
+  name: "Switching in a Rapid Spin or Defog user"
+  section: AI_SECTION_SWITCHING
+  text: "While hazards on its side hurt its benched Pokemon, a switch-in with Rapid Spin, Mortal Spin or Defog that doesn't lose its matchup (it wins the race in a long battle) scores more. After a KO it comes first in its step."
+  value {
+    key: "points"
+    value: 1
+    label: "Bonus to the switch"
+  }
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "TRAPPED_PIVOT"
+  name: "Trapped"
+  section: AI_SECTION_SWITCHING
+  text: "The AI doesn't play around trapping (Shadow Tag, Arena Trap, trapping moves): the usual rules decide, and if it can't leave, it can't leave. But pivot moves break trapping: when it would have switched but can't, it always uses a pivot move, even a resisted one (not if the foe is immune)."
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "AFTER_KO"
+  name: "After a KO"
+  section: AI_SECTION_SWITCHING
+  text: "The next Pokemon comes from the first step it fits, with v2's kill definitions (the switch-in takes no hit): 1 priority kill vs no kill; 2 priority kill vs slow kill; 3 fast kill vs no kill; 4 priority kill vs fast kill; 5 fast kill vs slow kill; 6 slow kill vs no kill; 7 no kill (priority) vs no kill; 8 no kill vs no kill; 9 no kill vs slow kill; 10 slow kill vs fast kill; 11 no kill vs fast kill; 12 no priority kill vs priority kill. Ties: bigger race margin, then switch-in weight, then party order."
+}
+rule {
+  id: "LAST_RESPECTS"
+  name: "Last Respects users wait"
+  section: AI_SECTION_SWITCHING
+  text: "After a KO, a Pokemon that knows Last Respects goes after every other choice, unless it has a kill on the foe (post-KO steps 1 to 6). That way more allies have fainted, and Last Respects hits harder, when it comes in."
+  move: MOVE_LAST_RESPECTS
+}
+
+# ---- Doubles ----
+rule {
+  id: "PAIRS"
+  name: "Pairs of actions"
+  section: AI_SECTION_DOUBLES
+  text: "In doubles the AI ranks pairs, one action per Pokemon: most foes KO'd this turn (counting kills made together), then the higher kill tiers, then total points. It expects each foe to use its best move on the AI Pokemon it hurts most."
+}
+rule {
+  id: "OVERKILL"
+  name: "Overkill and focus fire"
+  section: AI_SECTION_DOUBLES
+  text: "A second attack into a foe the first already KOs scores as if that foe were gone. When neither KOs alone but both together do, the pair gets the kill at the tier of the later hit."
+}
+rule {
+  id: "SPREAD"
+  name: "Spread moves"
+  section: AI_SECTION_DOUBLES
+  text: "Damage to the partner counts against the pair; KOing the partner is Never. Telepathy, an immunity or the partner's Protect cancels it."
+  value {
+    key: "spread"
+    value: 1
+    label: "A spread move"
+  }
+  value {
+    key: "wide_guard"
+    value: -1
+    label: "Into Wide Guard"
+  }
+  value {
+    key: "partner_half"
+    value: -10
+    label: "Partner drops below 50%"
+  }
+  ability: ABILITY_TELEPATHY
+}
+rule {
+  id: "PARTNER_BOOST"
+  name: "Partner boosts"
+  section: AI_SECTION_DOUBLES
+  text: "A spread move the partner absorbs counts the partner's boost."
+  ability: ABILITY_STORM_DRAIN
+  ability: ABILITY_MOTOR_DRIVE
+  ability: ABILITY_LIGHTNING_ROD
+  ability: ABILITY_WATER_ABSORB
+  ability: ABILITY_VOLT_ABSORB
+  ability: ABILITY_FLASH_FIRE
+  ability: ABILITY_SAP_SIPPER
+}
+rule {
+  id: "PROTECT_DOUBLES"
+  name: "Protect in doubles"
+  section: AI_SECTION_DOUBLES
+  text: "Worth it when both foes' best moves aim at that Pokemon and the partner gets a free turn."
+}
+rule {
+  id: "HELPING_HAND"
+  name: "Helping Hand"
+  section: AI_SECTION_DOUBLES
+  text: "Scores when it turns the partner's hit into a KO."
+  effect: EFFECT_HELPING_HAND
+}
+rule {
+  id: "FOLLOW_ME"
+  name: "Follow Me, Rage Powder"
+  section: AI_SECTION_DOUBLES
+  text: "Score when they save the partner from a KO and the user survives. Not two turns in a row."
+  effect: EFFECT_FOLLOW_ME
+}
+rule {
+  id: "WIDE_GUARD"
+  name: "Wide Guard"
+  section: AI_SECTION_DOUBLES
+  text: "When a foe has a spread move, plus more when both do; the same status modifiers as Protect."
+  value {
+    key: "one"
+    value: 6
+    label: "A foe has a spread move"
+  }
+  value {
+    key: "both"
+    value: 1
+    label: "Both do"
+  }
+  move: MOVE_WIDE_GUARD
+}
+rule {
+  id: "HEAL_PULSE"
+  name: "Heal Pulse"
+  section: AI_SECTION_DOUBLES
+  text: "Heals a hurt ally."
+  value {
+    key: "points"
+    value: 8
+    label: "Ally under the HP below"
+  }
+  value {
+    key: "hp"
+    value: 50
+    label: "Ally HP (%)"
+  }
+  effect: EFFECT_HEAL_PULSE
+}
+rule {
+  id: "FLING_PARTNER"
+  name: "Fling at the partner"
+  section: AI_SECTION_DOUBLES
+  text: "When it raises the partner's Speed, the partner has Weakness Policy, and it's super effective."
+  value {
+    key: "points"
+    value: 9
+    label: "Points"
+  }
+  effect: EFFECT_FLING
+  item: ITEM_WEAKNESS_POLICY
+  item: ITEM_SALAC_BERRY
+}
+rule {
+  id: "ROLE_PLAY"
+  name: "Role Play"
+  section: AI_SECTION_DOUBLES
+  text: "Copies a partner's ability the AI lacks; otherwise Never."
+  value {
+    key: "points"
+    value: 9
+    label: "Points"
+  }
+  effect: EFFECT_ROLE_PLAY
+  ability: ABILITY_HUGE_POWER
+  ability: ABILITY_PURE_POWER
+  ability: ABILITY_SAGE_POWER
+  ability: ABILITY_COLOR_CHANGE
+}
+
+# ---- Damaging moves ----
+rule {
+  id: "STAT_ON_KO"
+  name: "Stat raised on KO"
+  section: AI_SECTION_DAMAGING
+  text: "Inside a kill tier, a move that raises a stat on KO (ability, innate or move) gets the bonus."
+  value {
+    key: "points"
+    value: 1
+    label: "Points"
+  }
+  effect: EFFECT_FELL_STINGER
+  ability: ABILITY_MOXIE
+  ability: ABILITY_BEAST_BOOST
+  ability: ABILITY_CHILLING_NEIGH
+  ability: ABILITY_GRIM_NEIGH
+  ability: ABILITY_SOUL_HEART
+  ability: ABILITY_PRETENTIOUS
+  ability: ABILITY_FORSAKEN_HEART
+}
+rule {
+  id: "STAT_ON_USE"
+  name: "Damaging moves that raise a stat"
+  section: AI_SECTION_DAMAGING
+  text: "When it kills, the bonus inside its tier; otherwise the race values the boost; nothing at max stages."
+  value {
+    key: "kill"
+    value: 1
+    label: "Bonus when it kills"
+  }
+  was: "Fast kill +4, slow kill +2, two-turn kill with another move -1, else +1; +0 at max stages."
+}
+rule {
+  id: "LOW_POWER"
+  name: "Weak one-hit moves"
+  section: AI_SECTION_DAMAGING
+  text: "Moves under this power that hit once are scored only on their effect: Nuzzle is a paralysis move."
+  value {
+    key: "power"
+    value: 30
+    label: "Base power under"
+  }
+}
+rule {
+  id: "MULTI_HIT"
+  name: "Multi-hit moves"
+  section: AI_SECTION_DAMAGING
+  text: "Average hits: 87.5 BP for 2-5 hit moves, 112.5 with Loaded Dice, 125 with Skill Link. Against Sturdy, Focus Sash at full HP or Focus Band they get the bonus."
+  value {
+    key: "sash"
+    value: 1
+    label: "Bonus against Sturdy, Sash or Band"
+  }
+  effect: EFFECT_MULTI_HIT
+  effect: EFFECT_DOUBLE_HIT
+  ability: ABILITY_SKILL_LINK
+  ability: ABILITY_STURDY
+  item: ITEM_LOADED_DICE
+  item: ITEM_FOCUS_SASH
+  item: ITEM_FOCUS_BAND
+}
+rule {
+  id: "ACCURACY_CHAIN"
+  name: "Fury Cutter, Triple Kick, Echoed Voice, Triple Axel"
+  section: AI_SECTION_DAMAGING
+  text: "Counted at this power without an accuracy booster (Wide Lens, Keen Eye, No Guard, Sweeping Edge)."
+  value {
+    key: "power"
+    value: 104
+    label: "Base power"
+  }
+  move: MOVE_FURY_CUTTER
+  move: MOVE_TRIPLE_KICK
+  move: MOVE_ECHOED_VOICE
+  move: MOVE_TRIPLE_AXEL
+  ability: ABILITY_KEEN_EYE
+  ability: ABILITY_NO_GUARD
+  ability: ABILITY_SWEEPING_EDGE
+  item: ITEM_WIDE_LENS
+}
+rule {
+  id: "NOT_STRONGEST"
+  name: "Never the strongest attack"
+  section: AI_SECTION_DAMAGING
+  text: "Explosion and other self-fainting moves, form-changing moves (Relic Song), Let's Roll boosted moves, charge-turn moves that boost a stat, trapping damage, fixed damage and delayed hits. All but self-fainting and Let's Roll moves still enter a kill tier when they KO."
+  move: MOVE_RELIC_SONG
+  effect: EFFECT_EXPLOSION
+  effect: EFFECT_FINAL_GAMBIT
+  effect: EFFECT_MEMENTO
+  effect: EFFECT_TRAP
+  effect: EFFECT_FUTURE_SIGHT
+}
+rule {
+  id: "IMMUNE"
+  name: "Immune target"
+  section: AI_SECTION_DAMAGING
+  text: "A move the target is immune to is Never."
+  was: "-20"
+}
+rule {
+  id: "TRAPPING"
+  name: "Trapping damage"
+  section: AI_SECTION_DAMAGING
+  text: "Whirlpool, Fire Spin, Sand Tomb, Magma Storm, Infestation and the rest."
+  value {
+    key: "points"
+    value: 7
+    label: "Points"
+  }
+  value {
+    key: "already"
+    value: -1
+    label: "The foe is already trapped"
+  }
+  effect: EFFECT_TRAP
+}
+rule {
+  id: "SPEED_DROP"
+  name: "Speed drops"
+  section: AI_SECTION_DAMAGING
+  text: "The race: does the drop make the AI move first? Not into Contrary, Clear Body, Full Metal Body or Defiant. In doubles the pair counts both foes."
+  move: MOVE_ICY_WIND
+  move: MOVE_ELECTROWEB
+  move: MOVE_ROCK_TOMB
+  move: MOVE_MUD_SHOT
+  move: MOVE_LOW_SWEEP
+  ability: ABILITY_CONTRARY
+  ability: ABILITY_CLEAR_BODY
+  ability: ABILITY_FULL_METAL_BODY
+  ability: ABILITY_DEFIANT
+  was: "+6 if the AI is slower and the target can be lowered, else +5; +1 for Icy Wind and Electroweb in doubles."
+}
+rule {
+  id: "ATTACK_DROP"
+  name: "Attack and Sp. Atk drops"
+  section: AI_SECTION_DAMAGING
+  text: "The race: does the drop change their hits to KO the AI?"
+  move: MOVE_TROP_KICK
+  move: MOVE_SKITTER_SMACK
+  was: "+6 if the target uses that split and can be lowered, else +5; +1 when spread in doubles."
+}
+rule {
+  id: "TWO_STAGE_DROP"
+  name: "Two-stage drops"
+  section: AI_SECTION_DAMAGING
+  text: "The race: does the drop cut the AI's hits to KO?"
+  move: MOVE_ACID_SPRAY
+  was: "\"ss+6\" on top of standard scoring (a typo for +6)."
+}
+rule {
+  id: "LETS_ROLL"
+  name: "Let's Roll boosted moves"
+  section: AI_SECTION_DAMAGING
+  text: "With Let's Roll, or when it's the only STAB."
+  value {
+    key: "points"
+    value: 7
+    label: "Points"
+  }
+  ability: ABILITY_LETS_ROLL
+}
+rule {
+  id: "TWO_TURN"
+  name: "Two-turn moves"
+  section: AI_SECTION_DAMAGING
+  text: "Penalised when the player has a resist and the AI can't skip the charge (Power Herb, weather, Accelerate); otherwise a normal attack, a little lower under chip. The race counts the charge turn."
+  value {
+    key: "resisted"
+    value: -5
+    label: "Player has a resist, no skip"
+  }
+  value {
+    key: "chip"
+    value: -1
+    label: "The AI takes chip damage and the target doesn't"
+  }
+  effect: EFFECT_TWO_TURNS_ATTACK
+  effect: EFFECT_SEMI_INVULNERABLE
+  effect: EFFECT_SOLARBEAM
+  ability: ABILITY_ACCELERATE
+  item: ITEM_POWER_HERB
+}
+rule {
+  id: "RECHARGE"
+  name: "Recharge moves"
+  section: AI_SECTION_DAMAGING
+  text: "Penalised unless the target is the last Pokemon, or the AI has Rampage and it KOs, or the AI would faint before its next turn anyway. Not cooldown moves (Gigaton Hammer, Blast Burn)."
+  value {
+    key: "points"
+    value: -5
+    label: "Points"
+  }
+  effect: EFFECT_RECHARGE
+  ability: ABILITY_RAMPAGE
+}
+rule {
+  id: "LOCK_IN"
+  name: "Lock-in moves"
+  section: AI_SECTION_DAMAGING
+  text: "Outrage, Raging Fury, Rollout, Ice Ball and the like are scored like any other attack. With Discipline (the user can switch out mid-rampage and can't be confused), rampage moves get this bonus."
+  value {
+    key: "discipline"
+    value: 1
+    label: "A rampage move with Discipline"
+  }
+  effect: EFFECT_RAMPAGE
+  effect: EFFECT_ROLLOUT
+  ability: ABILITY_DISCIPLINE
+}
+rule {
+  id: "ITEM_REMOVAL"
+  name: "Knock Off, Thief, Covet"
+  section: AI_SECTION_DAMAGING
+  text: "When the target has an item and no Unburden or Sticky Hold."
+  value {
+    key: "points"
+    value: 1
+    label: "Points"
+  }
+  effect: EFFECT_KNOCK_OFF
+  effect: EFFECT_THIEF
+  ability: ABILITY_UNBURDEN
+  ability: ABILITY_STICKY_HOLD
+}
+rule {
+  id: "BUG_BITE"
+  name: "Bug Bite, Pluck"
+  section: AI_SECTION_DAMAGING
+  text: "For an item, and more for a Berry."
+  value {
+    key: "item"
+    value: 1
+    label: "The target holds an item"
+  }
+  value {
+    key: "berry"
+    value: 1
+    label: "More for a Berry"
+  }
+  effect: EFFECT_BUG_BITE
+}
+rule {
+  id: "PURSUIT"
+  name: "Pursuit"
+  section: AI_SECTION_DAMAGING
+  text: "Preferred between equal kills, since it hits harder if they switch."
+  effect: EFFECT_PURSUIT
+  was: "+4 when it KOs."
+}
+rule {
+  id: "FUTURE_SIGHT"
+  name: "Future Sight and clones"
+  section: AI_SECTION_DAMAGING
+  text: "Never while one is pending."
+  value {
+    key: "faints_first"
+    value: 8
+    label: "The AI faints before its next turn"
+  }
+  value {
+    key: "points"
+    value: 6
+    label: "Otherwise"
+  }
+  effect: EFFECT_FUTURE_SIGHT
+}
+rule {
+  id: "SUCKER_PUNCH"
+  name: "Sucker Punch and clones"
+  section: AI_SECTION_DAMAGING
+  text: "After using it last turn, a chance of a penalty."
+  value {
+    key: "chance"
+    value: 50
+    label: "Chance (%)"
+  }
+  value {
+    key: "points"
+    value: -5
+    label: "Penalty"
+  }
+  effect: EFFECT_SUCKER_PUNCH
+}
+rule {
+  id: "FAKE_OUT"
+  name: "Fake Out, Astonish"
+  section: AI_SECTION_DAMAGING
+  text: "On the first turn, when the foe can flinch and lacks Steadfast, the race counts the free turn (usually the full race value). Otherwise Never."
+  effect: EFFECT_FAKE_OUT
+  ability: ABILITY_STEADFAST
+  ability: ABILITY_INNER_FOCUS
+  was: "+11 on the first turn, else -20."
+}
+rule {
+  id: "THROAT_CHOP"
+  name: "Throat Chop"
+  section: AI_SECTION_DAMAGING
+  text: "When the foe has sound moves; when their best move is a sound move, the race counts it as blocked."
+  value {
+    key: "points"
+    value: 3
+    label: "Points"
+  }
+  effect: EFFECT_THROAT_CHOP
+}
+rule {
+  id: "COUNTER"
+  name: "Counter, Mirror Coat"
+  section: AI_SECTION_DAMAGING
+  text: "An attack worth this share of their hit, so it can be the strongest attack or a slow kill. Not two turns in a row."
+  value {
+    key: "share"
+    value: 200
+    label: "Share of their hit (%)"
+  }
+  effect: EFFECT_COUNTER
+  effect: EFFECT_MIRROR_COAT
+  was: "+9 if their best move deals over 50% and matches."
+}
+rule {
+  id: "METAL_BURST"
+  name: "Metal Burst, Comeuppance"
+  section: AI_SECTION_DAMAGING
+  text: "The same as Counter, at this share."
+  value {
+    key: "share"
+    value: 150
+    label: "Share of their hit (%)"
+  }
+  effect: EFFECT_METAL_BURST
+  was: "+9 if their best move deals over 66%."
+}
+
+# ---- Status effects ----
+rule {
+  id: "RELIABLE"
+  name: "Reliable side effects"
+  section: AI_SECTION_STATUS_EFFECT
+  text: "A side effect counts at this chance or more."
+  value {
+    key: "chance"
+    value: 30
+    label: "Chance (%)"
+  }
+}
+rule {
+  id: "POISON"
+  name: "Poison, toxic poison"
+  section: AI_SECTION_STATUS_EFFECT
+  text: "The race (chip each turn), plus the lasting bonus."
+  was: "+7 if the AI can't 4HKO."
+}
+rule {
+  id: "BURN"
+  name: "Burn, frostbite"
+  section: AI_SECTION_STATUS_EFFECT
+  text: "The race (their damage halves, plus chip), plus the lasting bonus. The sure move beats the chance one."
+  move: MOVE_WILL_O_WISP
+  move: MOVE_SCALD
+  was: "+8 if their best offensive stat is Attack (burn) or Sp. Atk (frostbite)."
+}
+rule {
+  id: "PARALYSIS"
+  name: "Paralysis"
+  section: AI_SECTION_STATUS_EFFECT
+  text: "The race (their Speed halves; full paralysis isn't counted), plus the lasting bonus."
+  was: "+8 above 50% HP if it makes the AI faster; +8 below 50%."
+}
+rule {
+  id: "SLEEP"
+  name: "Sleep"
+  section: AI_SECTION_STATUS_EFFECT
+  text: "The race (they lose their sleep turns; the race counts the fewest), plus the lasting bonus. It no longer beats a kill."
+  was: "+11"
+}
+rule {
+  id: "BLEED"
+  name: "Bleed"
+  section: AI_SECTION_STATUS_EFFECT
+  text: "When the foe can restore HP."
+  value {
+    key: "points"
+    value: 6
+    label: "Points"
+  }
+}
+rule {
+  id: "CONFUSION"
+  name: "Confusion"
+  section: AI_SECTION_STATUS_EFFECT
+  text: "Kept from 2025."
+  value {
+    key: "points"
+    value: 10
+    label: "Points"
+  }
+  value {
+    key: "def_boosts"
+    value: 7
+    label: "The foe has more Defense boosts than Attack boosts"
+  }
+}
+rule {
+  id: "CURSE"
+  name: "Curse (Ghost-type)"
+  section: AI_SECTION_STATUS_EFFECT
+  text: "The race, with a quarter of their HP off each turn and half the AI's HP paid. Never if paying would KO the AI, if they're already cursed, or against Magic Guard."
+  note: "Written for the final document (2026-12-01)."
+}
+rule {
+  id: "INFATUATION"
+  name: "Infatuation"
+  section: AI_SECTION_STATUS_EFFECT
+  text: "The race (ER's infatuation cuts their damage); penalised against a pivot user that isn't trapped."
+  value {
+    key: "pivot"
+    value: -3
+    label: "Foe has a pivot move"
+  }
+}
+rule {
+  id: "LEECH_SEED"
+  name: "Leech Seed"
+  section: AI_SECTION_STATUS_EFFECT
+  text: "The race (chip and healing each turn); penalised against a pivot user."
+  value {
+    key: "pivot"
+    value: -3
+    label: "Foe has a pivot move"
+  }
+  move: MOVE_LEECH_SEED
+}
+rule {
+  id: "YAWN"
+  name: "Drowsiness (Yawn)"
+  section: AI_SECTION_STATUS_EFFECT
+  text: "The race (sleep after a turn); penalised against a pivot user."
+  value {
+    key: "pivot"
+    value: -3
+    label: "Foe has a pivot move"
+  }
+  move: MOVE_YAWN
+}
+rule {
+  id: "DRENCHED"
+  name: "Drenched"
+  section: AI_SECTION_STATUS_EFFECT
+  text: "A drenched Pokemon moves last in its priority bracket, for 2-3 turns; Water types can't be drenched. The AI counts it in who moves first, and an attack that may drench a faster foe is valued by the race, like a Speed drop."
+  note: "James: the mechanics are final (2026-12-01)."
+}
+
+# ---- Status and field moves ----
+rule {
+  id: "STAT_BOOST"
+  name: "Stat-boosting moves"
+  section: AI_SECTION_STATUS_MOVE
+  text: "Never against Encore, or for a defensive boost their best move doesn't hit. Otherwise the race; evasion keeps its fixed points."
+  value {
+    key: "evasion"
+    value: 7
+    label: "An evasion boost"
+  }
+  move: MOVE_SWORDS_DANCE
+  move: MOVE_NASTY_PLOT
+  move: MOVE_DRAGON_DANCE
+  move: MOVE_QUIVER_DANCE
+  move: MOVE_CALM_MIND
+  move: MOVE_BULK_UP
+  move: MOVE_AGILITY
+  move: MOVE_VICTORY_DANCE
+  move: MOVE_MEDITATE
+  move: MOVE_STOCKPILE
+  was: "-10 vs Encore; -10 useless defensive boost; +6 if not KO'd before its next turn; +7 if a defensive boost turns their 2HKO into a 3HKO, or evasion."
+}
+rule {
+  id: "PSYCH_UP"
+  name: "Psych Up"
+  section: AI_SECTION_STATUS_MOVE
+  text: "Counts as a stat boost when the target has more boosts in the stats that matter."
+  effect: EFFECT_PSYCH_UP
+}
+rule {
+  id: "HAZARDS"
+  name: "Hazards"
+  section: AI_SECTION_STATUS_MOVE
+  text: "Never at max layers or against Magic Bounce; the hazard rules set the points."
+  ability: ABILITY_MAGIC_BOUNCE
+  was: "-12 at max or vs Magic Bounce; +8 first turn out; else +6."
+}
+rule {
+  id: "SPIKES"
+  name: "Spikes, Toxic Spikes"
+  section: AI_SECTION_STATUS_MOVE
+  text: "By how many of the foe's backups they affect, less for layers already set. Never while a first-turn ability is active (Readied Action, Violent Rush)."
+  value {
+    key: "four_or_more"
+    value: 8
+    label: "4-5 affected backups"
+  }
+  value {
+    key: "two_or_three"
+    value: 6
+    label: "2-3 affected backups"
+  }
+  value {
+    key: "per_layer"
+    value: -1
+    label: "Per layer already set"
+  }
+  effect: EFFECT_SPIKES
+  effect: EFFECT_TOXIC_SPIKES
+  ability: ABILITY_READIED_ACTION
+  ability: ABILITY_VIOLENT_RUSH
+}
+rule {
+  id: "STEALTH_ROCK"
+  name: "Stealth Rock and the like"
+  section: AI_SECTION_STATUS_MOVE
+  text: "Stealth Rock, Creeping Thorns, Caltrops, Hot Coals, Hoarfrost, Livewire."
+  value {
+    key: "four_or_more"
+    value: 8
+    label: "4-5 affected backups"
+  }
+  value {
+    key: "one_to_three"
+    value: 6
+    label: "1-3 affected backups"
+  }
+  move: MOVE_STEALTH_ROCK
+  move: MOVE_CREEPING_THORNS
+  move: MOVE_CALTROPS
+  effect: EFFECT_STEALTH_ROCK
+  ability: ABILITY_HOT_COALS
+  note: "Hoarfrost and Livewire (frostbite and paralysis Hot Coals) aren't in the game yet."
+}
+rule {
+  id: "STICKY_WEB"
+  name: "Sticky Web"
+  section: AI_SECTION_STATUS_MOVE
+  text: "By how many backups it affects."
+  value {
+    key: "four_or_more"
+    value: 10
+    label: "4-5 affected backups"
+  }
+  value {
+    key: "one_to_three"
+    value: 8
+    label: "1-3 affected backups"
+  }
+  effect: EFFECT_STICKY_WEB
+}
+rule {
+  id: "RAPID_SPIN"
+  name: "Rapid Spin"
+  section: AI_SECTION_STATUS_MOVE
+  text: "Clears hazards only when the AI is far from a kill (its strongest attack needs the hits below or more). Then scored by how many of the AI's benched Pokemon the hazards on its side would hurt on entry (HP, Speed or a status). Otherwise a normal attack."
+  value {
+    key: "far_hits"
+    value: 3
+    label: "Far from a kill: the strongest attack needs this many hits"
+  }
+  value {
+    key: "four_or_more"
+    value: 8
+    label: "4-5 benched Pokemon hurt by the hazards"
+  }
+  value {
+    key: "one_to_three"
+    value: 6
+    label: "1-3 benched Pokemon hurt by the hazards"
+  }
+  move: MOVE_RAPID_SPIN
+  move: MOVE_MORTAL_SPIN
+  effect: EFFECT_RAPID_SPIN
+  effect: EFFECT_MORTAL_SPIN
+  note: "Council answers, 2026-12-01."
+}
+rule {
+  id: "DEFOG"
+  name: "Defog"
+  section: AI_SECTION_STATUS_MOVE
+  text: "Works like Rapid Spin, with its numbers: it clears hazards only when the AI is far from a kill, scored by how many of its benched Pokemon they'd hurt; otherwise the default. Never while the AI's own hazards are on the player's side, since Defog clears both sides."
+  effect: EFFECT_DEFOG
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "PROTECT"
+  name: "Protect and clones"
+  section: AI_SECTION_STATUS_MOVE
+  text: "Never if the AI then dies to chip, or after two Protects in a row; a big penalty after one."
+  value {
+    key: "base"
+    value: 6
+    label: "Base"
+  }
+  value {
+    key: "foe_chip"
+    value: 1
+    label: "Foe poisoned, burned, frostbitten or bleeding"
+  }
+  value {
+    key: "foe_weather"
+    value: 1
+    label: "Foe takes sand or hail damage"
+  }
+  value {
+    key: "foe_doom"
+    value: 2
+    label: "Foe Cursed, Perish Song, Yawn, Leech Seed or toxic"
+  }
+  value {
+    key: "ai_status"
+    value: -1
+    label: "The AI has any of these"
+  }
+  value {
+    key: "first_turn"
+    value: -1
+    label: "First turn out, in singles"
+  }
+  value {
+    key: "again"
+    value: -20
+    label: "Used Protect last turn"
+  }
+  effect: EFFECT_PROTECT
+  note: "2025 had +1 for a statused AI here and -1 for Wide Guard; now -1 for both."
+}
+rule {
+  id: "QUICK_GUARD"
+  name: "Quick Guard"
+  section: AI_SECTION_STATUS_MOVE
+  text: "Against priority."
+  value {
+    key: "has"
+    value: 6
+    label: "Foe has a priority move"
+  }
+  value {
+    key: "best"
+    value: 10
+    label: "Its best move is a priority move"
+  }
+  effect: EFFECT_QUICK_GUARD
+}
+rule {
+  id: "SUBSTITUTE"
+  name: "Substitute"
+  section: AI_SECTION_STATUS_MOVE
+  text: "When the foe can't deal more than the share below."
+  value {
+    key: "points"
+    value: 10
+    label: "Points"
+  }
+  value {
+    key: "max_damage"
+    value: 25
+    label: "Foe's best hit at most (%)"
+  }
+  effect: EFFECT_SUBSTITUTE
+}
+rule {
+  id: "TAILWIND"
+  name: "Tailwind"
+  section: AI_SECTION_STATUS_MOVE
+  text: "The race: does it make the AI move first? A bonus in doubles for the partner."
+  value {
+    key: "doubles"
+    value: 1
+    label: "Bonus in doubles"
+  }
+  effect: EFFECT_TAILWIND
+  was: "+9 if the AI or its partner is slower than a foe; else +5."
+}
+rule {
+  id: "TRICK_ROOM"
+  name: "Trick Room"
+  section: AI_SECTION_STATUS_MOVE
+  text: "The race; Never if it would make the AI slower."
+  effect: EFFECT_TRICK_ROOM
+  was: "+9 if the AI or its partner is slower than any foe; else -10."
+  note: "Using Trick Room to undo the player's Trick Room won't be written: too easy to exploit (James, 2026-12-01)."
+}
+rule {
+  id: "MAGIC_ROOM"
+  name: "Magic Room"
+  section: AI_SECTION_STATUS_MOVE
+  text: "When not up; more when up and a healthy ally holds an unused Mega Stone."
+  value {
+    key: "points"
+    value: 9
+    label: "Not up"
+  }
+  value {
+    key: "mega"
+    value: 10
+    label: "Up, and an ally waits to Mega Evolve"
+  }
+  effect: EFFECT_MAGIC_ROOM
+}
+rule {
+  id: "WONDER_ROOM"
+  name: "Wonder Room"
+  section: AI_SECTION_STATUS_MOVE
+  text: "When the foe's best stat or Speed is boosted; or when the AI's strongest attack uses its weaker offensive stat."
+  value {
+    key: "faster"
+    value: 10
+    label: "Foe boosted, AI faster"
+  }
+  value {
+    key: "slower"
+    value: 8
+    label: "Foe boosted, AI slower"
+  }
+  value {
+    key: "weak_stat"
+    value: 9
+    label: "AI attacks with its weaker stat"
+  }
+  effect: EFFECT_WONDER_ROOM
+}
+rule {
+  id: "HEALING"
+  name: "Healing moves"
+  section: AI_SECTION_STATUS_MOVE
+  text: "The race: heal when it buys a hit. Includes Strength Sap, Drain Brain and Rest."
+  move: MOVE_STRENGTH_SAP
+  move: MOVE_DRAIN_BRAIN
+  effect: EFFECT_RESTORE_HP
+  effect: EFFECT_REST
+  effect: EFFECT_JUNGLE_HEALING
+  was: "+11 under 50% HP; +0 under 50% when the foe deals 50-100% and takes no chip."
+}
+rule {
+  id: "WISH"
+  name: "Wish"
+  section: AI_SECTION_STATUS_MOVE
+  text: "The race for the user. While Wish is up, Protect and invulnerable two-turn moves get a bonus (a chance of it if the foe can boost)."
+  value {
+    key: "protect"
+    value: 3
+    label: "Bonus to Protect while Wish is up"
+  }
+  value {
+    key: "chance"
+    value: 50
+    label: "Chance of the bonus if the foe can boost (%)"
+  }
+  effect: EFFECT_WISH
+  note: "Wish for a teammate: see the Wish for a teammate rule (Switching)."
+}
+rule {
+  id: "DISABLE"
+  name: "Disable"
+  section: AI_SECTION_STATUS_MOVE
+  text: "Only once a matchup, so it can't loop. When the player's last move is their only move that KOs the AI; or when they're locked into it (a Choice item, Encore, a rampage) and it won't KO the AI first, because the AI is faster or survives it. Otherwise the default."
+  value {
+    key: "only_kill"
+    value: 10
+    label: "Their last move is their only move that KOs"
+  }
+  value {
+    key: "locked"
+    value: 10
+    label: "They're locked into it, and it won't KO first"
+  }
+  effect: EFFECT_DISABLE
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "CRIT_BOOST"
+  name: "Focus Energy and other crit boosts"
+  section: AI_SECTION_STATUS_MOVE
+  text: "When the AI's Pokemon has a high-crit move, or an ability that raises its crit rate: this much over the default. Only once a matchup."
+  value {
+    key: "points"
+    value: 1
+    label: "Bonus over the default"
+  }
+  effect: EFFECT_FOCUS_ENERGY
+  effect: EFFECT_DRAGON_CHEER
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "HEAL_DENIAL"
+  name: "Psychic Noise, Heal Block"
+  section: AI_SECTION_STATUS_MOVE
+  text: "Moves that stop healing score a bonus when the player's Pokemon has a healing move. The AI's own healing moves score less while the player's Pokemon has one of these moves, so they're used later, as the race makes healing worth more; once it's been hit by one, it doesn't heal."
+  value {
+    key: "points"
+    value: 2
+    label: "Bonus when they have a healing move (James: between +1 and +3)"
+  }
+  value {
+    key: "threat"
+    value: -3
+    label: "The AI's healing moves, while they have one"
+  }
+  move: MOVE_PSYCHIC_NOISE
+  effect: EFFECT_HEAL_BLOCK
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "NOT_USED"
+  name: "Torment, Grudge, Spite, Ally Switch"
+  section: AI_SECTION_STATUS_MOVE
+  text: "Too hard for the AI to use well: the battle AI never uses them, and AI trainers' Pokemon aren't given them."
+  move: MOVE_TORMENT
+  move: MOVE_GRUDGE
+  move: MOVE_SPITE
+  move: MOVE_ALLY_SWITCH
+  effect: EFFECT_TORMENT
+  effect: EFFECT_GRUDGE
+  effect: EFFECT_SPITE
+  effect: EFFECT_ALLY_SWITCH
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "QUASH"
+  name: "Quash"
+  section: AI_SECTION_DOUBLES
+  text: "Doubles only. When its partner is slower than a foe but would have a fast kill on it if it moved first, the Quash user Quashes that foe."
+  effect: EFFECT_QUASH
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "IMPRISON"
+  name: "Imprison"
+  section: AI_SECTION_STATUS_MOVE
+  text: "When the foe shares a move with the AI; otherwise Never."
+  value {
+    key: "points"
+    value: 6
+    label: "Points"
+  }
+  effect: EFFECT_IMPRISON
+}
+rule {
+  id: "POWDER"
+  name: "Powder"
+  section: AI_SECTION_STATUS_MOVE
+  text: "When the AI is weak to Fire and the foe's only super-effective move is a Fire move."
+  value {
+    key: "points"
+    value: 8
+    label: "Points"
+  }
+  effect: EFFECT_POWDER
+}
+rule {
+  id: "ENTRAINMENT"
+  name: "Entrainment"
+  section: AI_SECTION_STATUS_MOVE
+  text: "When the foe's ability differs from the AI's."
+  value {
+    key: "points"
+    value: 7
+    label: "Points"
+  }
+  effect: EFFECT_ENTRAINMENT
+}
+rule {
+  id: "TYPE_ADD"
+  name: "Type-adding moves"
+  section: AI_SECTION_STATUS_MOVE
+  text: "The race: does it cut the AI's hits to KO?"
+  move: MOVE_FORESTS_CURSE
+  move: MOVE_TRICK_OR_TREAT
+  move: MOVE_MAGIC_POWDER
+  move: MOVE_TAR_SHOT
+  was: "+6 if it adds a type and a 50+ BP move would hit harder."
+}
+rule {
+  id: "SOAK"
+  name: "Soak"
+  section: AI_SECTION_STATUS_MOVE
+  text: "The race sees both effects (a new weakness, lost STAB); Never if they're already Water."
+  effect: EFFECT_SOAK
+  was: "-20 if already Water; +6 weak; +6 lost STAB; +7 both."
+}
+rule {
+  id: "DESTINY_BOND"
+  name: "Destiny Bond"
+  section: AI_SECTION_STATUS_MOVE
+  text: "A fast kill when the AI moves first and their best move KOs it. Never two turns in a row."
+  effect: EFFECT_DESTINY_BOND
+  was: "+12 if faster and their best move KOs; -20 if used last turn."
+}
+rule {
+  id: "HEAL_BELL"
+  name: "Heal Bell, Aromatherapy"
+  section: AI_SECTION_STATUS_MOVE
+  text: "When the AI is missing HP and a teammate is statused. Never if an ally benefits from its status."
+  value {
+    key: "points"
+    value: 11
+    label: "Points"
+  }
+  value {
+    key: "missing"
+    value: 30
+    label: "HP the AI is missing (%)"
+  }
+  move: MOVE_FACADE
+  effect: EFFECT_HEAL_BELL
+  ability: ABILITY_GUTS
+  ability: ABILITY_QUICK_FEET
+  ability: ABILITY_FLARE_BOOST
+  ability: ABILITY_DETERMINATION
+  ability: ABILITY_TOXIC_BOOST
+  ability: ABILITY_MARVEL_SCALE
+}
+rule {
+  id: "SAFEGUARD"
+  name: "Safeguard"
+  section: AI_SECTION_STATUS_MOVE
+  text: "When the foe has a 30%+ sleep, paralysis, burn or frostbite move and the AI is faster; with Toxic Spikes, Caltrops or Hot Rocks on its side, more if staying in."
+  value {
+    key: "points"
+    value: 11
+    label: "Points"
+  }
+  value {
+    key: "hazard_switching"
+    value: 6
+    label: "Status hazards up, the AI is switching"
+  }
+  effect: EFFECT_SAFEGUARD
+}
+rule {
+  id: "HAZE"
+  name: "Haze"
+  section: AI_SECTION_STATUS_MOVE
+  text: "When the foe's best stat or Speed is boosted; once per switch-in."
+  value {
+    key: "faster"
+    value: 10
+    label: "AI faster"
+  }
+  value {
+    key: "slower"
+    value: 8
+    label: "AI slower"
+  }
+  effect: EFFECT_HAZE
+}
+rule {
+  id: "LUCKY_CHANT"
+  name: "Lucky Chant"
+  section: AI_SECTION_STATUS_MOVE
+  text: "Against guaranteed-crit moves."
+  value {
+    key: "faster"
+    value: 10
+    label: "AI faster"
+  }
+  value {
+    key: "slower"
+    value: 8
+    label: "AI slower"
+  }
+  effect: EFFECT_LUCKY_CHANT
+}
+rule {
+  id: "MIMIC"
+  name: "Mimic"
+  section: AI_SECTION_STATUS_MOVE
+  text: "A chance of the points when slower."
+  value {
+    key: "chance"
+    value: 50
+    label: "Chance (%)"
+  }
+  value {
+    key: "points"
+    value: 6
+    label: "Points"
+  }
+  effect: EFFECT_MIMIC
+}
+rule {
+  id: "COPYCAT"
+  name: "Copycat"
+  section: AI_SECTION_STATUS_MOVE
+  text: "Scored as the last move used if the AI is fastest; else a chance of the points."
+  value {
+    key: "chance"
+    value: 50
+    label: "Chance (%)"
+  }
+  value {
+    key: "points"
+    value: 6
+    label: "Points"
+  }
+  effect: EFFECT_COPYCAT
+}
+rule {
+  id: "TRICK"
+  name: "Trick"
+  section: AI_SECTION_STATUS_MOVE
+  text: "Holding a bad item (Lagging Tail, Iron Ball, Ring Target, Swirly Glasses, Choice items, Assault or Tactical Vest, Black Sludge, Berserk Gene, status Orbs, Power items, Macho Brace) or nothing. Nothing in the 2025 exceptions (a Choice Scarf against a Choiced foe, an Orb the foe benefits from...). A penalty after a Trick since they switched in, or holding their item."
+  value {
+    key: "points"
+    value: 9
+    label: "Points"
+  }
+  value {
+    key: "again"
+    value: -6
+    label: "Already Tricked, or same item"
+  }
+  effect: EFFECT_TRICK
+  item: ITEM_LAGGING_TAIL
+  item: ITEM_IRON_BALL
+  item: ITEM_RING_TARGET
+  item: ITEM_CHOICE_BAND
+  item: ITEM_CHOICE_SPECS
+  item: ITEM_CHOICE_SCARF
+  item: ITEM_ASSAULT_VEST
+  item: ITEM_BLACK_SLUDGE
+  item: ITEM_TOXIC_ORB
+  item: ITEM_FLAME_ORB
+  item: ITEM_MACHO_BRACE
+  item: ITEM_POWER_ANKLET
+  item: ITEM_POWER_BAND
+  item: ITEM_POWER_BELT
+  item: ITEM_POWER_BRACER
+  item: ITEM_POWER_LENS
+  item: ITEM_POWER_WEIGHT
+}
+rule {
+  id: "RECYCLE"
+  name: "Recycle"
+  section: AI_SECTION_STATUS_MOVE
+  text: "When its item is gone and the AI isn't 2HKO'd (else Never). After a Berry: more with Gluttony or Ripen, nothing with Harvest (it brings the Berry back anyway)."
+  value {
+    key: "points"
+    value: 7
+    label: "Points"
+  }
+  value {
+    key: "gluttony"
+    value: 8
+    label: "With Gluttony or Ripen after a Berry"
+  }
+  value {
+    key: "harvest"
+    value: 0
+    label: "With Harvest after a Berry"
+  }
+  effect: EFFECT_RECYCLE
+  ability: ABILITY_GLUTTONY
+  ability: ABILITY_RIPEN
+  ability: ABILITY_HARVEST
+}
+rule {
+  id: "PERISH_SONG"
+  name: "Perish Song"
+  section: AI_SECTION_STATUS_MOVE
+  text: "When it isn't up."
+  value {
+    key: "points"
+    value: 11
+    label: "Points"
+  }
+  effect: EFFECT_PERISH_SONG
+}
+rule {
+  id: "SLEEP_TALK"
+  name: "Sleep Talk"
+  section: AI_SECTION_STATUS_MOVE
+  text: "Asleep with turns left; with Comatose, scored as the strongest attack."
+  value {
+    key: "points"
+    value: 10
+    label: "Points"
+  }
+  effect: EFFECT_SLEEP_TALK
+  ability: ABILITY_COMATOSE
+  ability: ABILITY_EARLY_BIRD
+}
+
+# ---- Weather and terrain ----
+rule {
+  id: "WEATHER_MOVES"
+  name: "Weather and terrain moves"
+  section: AI_SECTION_WEATHER
+  text: "When enough benched teammates benefit, or when a different one is up and no remaining teammate benefits from it. Never if it's already up. Only unfainted teammates count; the last Pokemon never overwrites. Weather-setting abilities use the same test for switch-ins."
+  value {
+    key: "benched"
+    value: 2
+    label: "Benched teammates that benefit"
+  }
+  value {
+    key: "points"
+    value: 7
+    label: "Points"
+  }
+  value {
+    key: "other_up"
+    value: 7
+    label: "A different one is up and nobody benefits"
+  }
+}
+rule {
+  id: "ANY_WEATHER"
+  name: "Any weather"
+  section: AI_SECTION_WEATHER
+  text: "Knows Weather Ball."
+  move: MOVE_WEATHER_BALL
+}
+rule {
+  id: "ANY_TERRAIN"
+  name: "Any terrain"
+  section: AI_SECTION_WEATHER
+  text: "Knows Nature Power, Terrain Pulse or Camouflage, or has Mimicry."
+  move: MOVE_NATURE_POWER
+  move: MOVE_TERRAIN_PULSE
+  move: MOVE_CAMOUFLAGE
+  ability: ABILITY_MIMICRY
+}
+rule {
+  id: "SUN"
+  name: "Sunny Day"
+  section: AI_SECTION_WEATHER
+  text: "Benefits: the types, moves and abilities listed."
+  move: MOVE_SOLAR_BLADE
+  move: MOVE_SOLAR_BEAM
+  move: MOVE_SYNTHESIS
+  move: MOVE_GRASS_PLEDGE
+  move: MOVE_WATER_PLEDGE
+  move: MOVE_HYDRO_STEAM
+  move: MOVE_MORNING_SUN
+  move: MOVE_SUNNY_DAY
+  ability: ABILITY_CHLOROPHYLL
+  ability: ABILITY_SOLAR_POWER
+  ability: ABILITY_LEAF_GUARD
+  ability: ABILITY_FLOWER_GIFT
+  ability: ABILITY_HARVEST
+  ability: ABILITY_SUN_WORSHIP
+  ability: ABILITY_PROTOSYNTHESIS
+  ability: ABILITY_ORICHALCUM_PULSE
+  ability: ABILITY_SUN_BASKING
+  ability: ABILITY_RITE_OF_SPRING
+  ability: ABILITY_SUNS_BOUNTY
+  ability: ABILITY_BIG_LEAVES
+  ability: ABILITY_WEATHER_DOUBLE_BOOST
+  ability: ABILITY_DROUGHT
+  type: TYPE_FIRE
+}
+rule {
+  id: "RAIN"
+  name: "Rain Dance"
+  section: AI_SECTION_WEATHER
+  text: "Benefits: the types, moves and abilities listed."
+  move: MOVE_THUNDER
+  move: MOVE_HURRICANE
+  move: MOVE_SUPERHOT_FLAME
+  move: MOVE_ELECTRO_SHOT
+  move: MOVE_FIRE_PLEDGE
+  move: MOVE_GRASS_PLEDGE
+  move: MOVE_RAIN_DANCE
+  ability: ABILITY_SWIFT_SWIM
+  ability: ABILITY_RAIN_DISH
+  ability: ABILITY_DRY_SKIN
+  ability: ABILITY_HYDRATION
+  ability: ABILITY_SEA_GUARDIAN
+  ability: ABILITY_WEATHER_DOUBLE_BOOST
+  ability: ABILITY_DRIZZLE
+  type: TYPE_WATER
+}
+rule {
+  id: "SAND"
+  name: "Sandstorm"
+  section: AI_SECTION_WEATHER
+  text: "Benefits: the types, moves and abilities listed, or immune to passive damage."
+  move: MOVE_SHORE_UP
+  move: MOVE_METEOR_BEAM
+  move: MOVE_SANDSTORM
+  ability: ABILITY_SAND_VEIL
+  ability: ABILITY_SAND_RUSH
+  ability: ABILITY_SAND_FORCE
+  ability: ABILITY_DESERT_CLOAK
+  ability: ABILITY_DUNE_TERROR
+  ability: ABILITY_SAND_GUARD
+  ability: ABILITY_DESERT_SPIRIT
+  ability: ABILITY_SAND_BENDER
+  ability: ABILITY_SAND_STREAM
+  ability: ABILITY_MAGIC_GUARD
+  ability: ABILITY_OVERCOAT
+  type: TYPE_ROCK
+  type: TYPE_GROUND
+  type: TYPE_STEEL
+}
+rule {
+  id: "HAIL"
+  name: "Hail"
+  section: AI_SECTION_WEATHER
+  text: "Benefits: the types, moves and abilities listed, or immune to passive damage."
+  move: MOVE_BLIZZARD
+  move: MOVE_SHEER_COLD
+  move: MOVE_AURORA_VEIL
+  move: MOVE_HAIL
+  ability: ABILITY_SNOW_CLOAK
+  ability: ABILITY_ICE_BODY
+  ability: ABILITY_SLUSH_RUSH
+  ability: ABILITY_ICE_FACE
+  ability: ABILITY_WHITEOUT
+  ability: ABILITY_CHRISTMAS_SPIRIT
+  ability: ABILITY_ICE_COLD_HUNTER
+  ability: ABILITY_SNOW_WARNING
+  ability: ABILITY_MAGIC_GUARD
+  ability: ABILITY_OVERCOAT
+  type: TYPE_ICE
+}
+rule {
+  id: "FOG"
+  name: "Fog"
+  section: AI_SECTION_WEATHER
+  text: "Benefits: the types, moves and abilities listed. Doesn't count if it has stat-boosting moves or knows Revival Blessing (a reading of the 2025 list)."
+  move: MOVE_EERIE_SPELL
+  move: MOVE_OMINOUS_WIND
+  ability: ABILITY_FLARE_BOOST
+  ability: ABILITY_DISGUISE
+  ability: ABILITY_ECTOPLASM
+  ability: ABILITY_SURPRISE
+  ability: ABILITY_GREATER_SPIRIT
+  ability: ABILITY_ETHEREAL_RUSH
+  ability: ABILITY_RECURRING_NIGHTMARE
+  ability: ABILITY_PEACEFUL_REST
+  ability: ABILITY_SMOKEY_MANEUVERS
+  type: TYPE_GHOST
+  type: TYPE_PSYCHIC
+}
+rule {
+  id: "ELECTRIC_TERRAIN"
+  name: "Electric Terrain"
+  section: AI_SECTION_WEATHER
+  text: "Benefits: the type, moves and abilities listed. Doesn't count if it knows a move whose main effect is sleep."
+  move: MOVE_RISING_VOLTAGE
+  move: MOVE_PSYBLADE
+  ability: ABILITY_SURGE_SURFER
+  ability: ABILITY_QUARK_DRIVE
+  ability: ABILITY_HADRON_ENGINE
+  ability: ABILITY_GENERATOR
+  ability: ABILITY_ELECTRIC_SURGE
+  type: TYPE_ELECTRIC
+}
+rule {
+  id: "PSYCHIC_TERRAIN"
+  name: "Psychic Terrain"
+  section: AI_SECTION_WEATHER
+  text: "Benefits: the type and moves listed. Doesn't count if it has any priority move."
+  move: MOVE_EXPANDING_FORCE
+  move: MOVE_BARRIER
+  ability: ABILITY_PSYCHIC_SURGE
+  type: TYPE_PSYCHIC
+}
+rule {
+  id: "GRASSY_TERRAIN"
+  name: "Grassy Terrain"
+  section: AI_SECTION_WEATHER
+  text: "Benefits: the type, moves and abilities listed."
+  move: MOVE_GRASSY_GLIDE
+  move: MOVE_ROTOTILLER
+  move: MOVE_FLORAL_HEALING
+  ability: ABILITY_FLOURISH
+  ability: ABILITY_GRASS_PELT
+  ability: ABILITY_GRASSY_SURGE
+  type: TYPE_GRASS
+}
+rule {
+  id: "MISTY_TERRAIN"
+  name: "Misty Terrain"
+  section: AI_SECTION_WEATHER
+  text: "Benefits: the type, moves and abilities listed. Doesn't count if it knows a move whose main effect is a status."
+  move: MOVE_MISTY_EXPLOSION
+  ability: ABILITY_CELESTIAL_BLESSING
+  ability: ABILITY_MISTY_SURGE
+  type: TYPE_FAIRY
+}
+
+# ---- Abilities that change move choice ----
+rule {
+  id: "TRUANT"
+  name: "Truant"
+  section: AI_SECTION_ABILITY
+  text: "Attacking moves are Never on its off turns."
+  ability: ABILITY_TRUANT
+}
+rule {
+  id: "STALL"
+  name: "Stall"
+  section: AI_SECTION_ABILITY
+  text: "No priority moves unless it's a sure kill, or the AI is about to faint and isn't switching."
+  ability: ABILITY_STALL
+}
+rule {
+  id: "SOUL_LINKER"
+  name: "Soul Linker"
+  section: AI_SECTION_ABILITY
+  text: "No attacks over this power and no strongest-attack bonus; healing weighted up."
+  value {
+    key: "power"
+    value: 50
+    label: "Base power limit"
+  }
+  ability: ABILITY_SOUL_LINKER
+}
+rule {
+  id: "SPEED_BOOST"
+  name: "Speed Boost"
+  section: AI_SECTION_ABILITY
+  text: "Every move counts as a Speed boost; Protect, Detect and Substitute preferred."
+  ability: ABILITY_SPEED_BOOST
+}
+rule {
+  id: "STATUS_ORB"
+  name: "Guts, Marvel Scale and similar"
+  section: AI_SECTION_ABILITY
+  text: "Protect on turn 1 when holding a status Orb and the player deals over the share below."
+  value {
+    key: "points"
+    value: 8
+    label: "Protect points"
+  }
+  value {
+    key: "damage"
+    value: 40
+    label: "Player's hit at least (%)"
+  }
+  ability: ABILITY_GUTS
+  ability: ABILITY_MARVEL_SCALE
+  ability: ABILITY_QUICK_FEET
+  ability: ABILITY_FLARE_BOOST
+  ability: ABILITY_TOXIC_BOOST
+  item: ITEM_FLAME_ORB
+  item: ITEM_TOXIC_ORB
+}
+rule {
+  id: "RECOIL_ABILITIES"
+  name: "Gale Wings, Early Grave, Blitz Boxer and similar"
+  section: AI_SECTION_ABILITY
+  text: "No recoil moves unless it's the only move of that type; avoid Iron Barbs and other contact punishers."
+  ability: ABILITY_GALE_WINGS
+  ability: ABILITY_EARLY_GRAVE
+  ability: ABILITY_BLITZ_BOXER
+}
+rule {
+  id: "CONTACT_PUNISHERS"
+  name: "Against contact punishers"
+  section: AI_SECTION_ABILITY
+  text: "Prefer an equally good move that doesn't trigger it: the strongest-attack drawback tie-break."
+  ability: ABILITY_FLAME_BODY
+  ability: ABILITY_STATIC
+  ability: ABILITY_WEAK_ARMOR
+  ability: ABILITY_VOODOO_POWER
+  ability: ABILITY_KNOW_YOUR_PLACE
+  ability: ABILITY_IRON_BARBS
+  ability: ABILITY_ROUGH_SKIN
+  item: ITEM_ROCKY_HELMET
+}
+rule {
+  id: "FLAMMABLE_COAT"
+  name: "Flammable Coat"
+  section: AI_SECTION_ABILITY
+  text: "Strong preference for Fire moves."
+  ability: ABILITY_FLAMMABLE_COAT
+}
+rule {
+  id: "ZERO_TO_HERO"
+  name: "Zero to Hero"
+  section: AI_SECTION_ABILITY
+  text: "Pivot moves get these points until it activates, unless the foe is immune; hard switch with no pivot move or usable Eject Button."
+  value {
+    key: "pivot"
+    value: 11
+    label: "Pivot move points"
+  }
+  ability: ABILITY_ZERO_TO_HERO
+  item: ITEM_EJECT_BUTTON
+}
+rule {
+  id: "WIMP_OUT"
+  name: "Wimp Out, Emergency Exit"
+  section: AI_SECTION_ABILITY
+  text: "No setup above this HP, except as a side effect."
+  value {
+    key: "hp"
+    value: 50
+    label: "HP (%)"
+  }
+  ability: ABILITY_WIMP_OUT
+  ability: ABILITY_EMERGENCY_EXIT
+}
+rule {
+  id: "FIRST_TURN"
+  name: "Avenger, Readied Action and similar"
+  section: AI_SECTION_ABILITY
+  text: "No status moves on turn 1."
+  ability: ABILITY_AVENGER
+  ability: ABILITY_READIED_ACTION
+  ability: ABILITY_VIOLENT_RUSH
+  ability: ABILITY_RAPID_RESPONSE
+  ability: ABILITY_DEMOLITIONIST
+}
+rule {
+  id: "FORECAST"
+  name: "Forecast, Two-Step"
+  section: AI_SECTION_ABILITY
+  text: "Weather and dance moves also count as Weather Ball or Revelation Dance of that type."
+  ability: ABILITY_FORECAST
+  ability: ABILITY_TWO_STEP
+}
+rule {
+  id: "DEFENSE_AS_OFFENSE"
+  name: "Power Core, Juggernaut, Ancient Idol"
+  section: AI_SECTION_ABILITY
+  text: "Defense boosts count like offensive boosts."
+  ability: ABILITY_POWER_CORE
+  ability: ABILITY_JUGGERNAUT
+  ability: ABILITY_ANCIENT_IDOL
+}
+rule {
+  id: "SPEED_AS_OFFENSE"
+  name: "Slipstream, Momentum, Impulse"
+  section: AI_SECTION_ABILITY
+  text: "Speed boosts count like offensive boosts."
+  ability: ABILITY_SLIPSTREAM
+  ability: ABILITY_MOMENTUM
+  ability: ABILITY_IMPULSE
+}
+rule {
+  id: "WIND_RIDER"
+  name: "Wind Rider"
+  section: AI_SECTION_ABILITY
+  text: "Tailwind counts as a +1 offense move."
+  ability: ABILITY_WIND_RIDER
+}
+rule {
+  id: "EXPLOIT_WEAKNESS"
+  name: "Exploit Weakness, Merciless"
+  section: AI_SECTION_ABILITY
+  text: "No extra weight on status moves: once the target has a status, the damage calc counts the boost."
+  ability: ABILITY_EXPLOIT_WEAKNESS
+  ability: ABILITY_MERCILESS
+}
+rule {
+  id: "LETHARGY"
+  name: "Lethargy"
+  section: AI_SECTION_ABILITY
+  text: "A separate chance to switch out after this many turns."
+  value {
+    key: "turns"
+    value: 3
+    label: "Turns"
+  }
+  ability: ABILITY_LETHARGY
+}
+rule {
+  id: "STAY_IN"
+  name: "Guilt Trip, Ill Will, Haunted Spirit, Innards Out"
+  section: AI_SECTION_ABILITY
+  text: "Doesn't switch out when at risk of fainting."
+  ability: ABILITY_GUILT_TRIP
+  ability: ABILITY_ILL_WILL
+  ability: ABILITY_HAUNTED_SPIRIT
+  ability: ABILITY_INNARDS_OUT
+}
+
+# ---- Abilities that raise switch-in weight ----
+rule {
+  id: "SWITCH_IN_WEIGHT"
+  name: "Switch-in weight"
+  section: AI_SECTION_SWITCH_IN
+  text: "Breaks ties after a KO, and adds a bonus to a hard switch."
+  value {
+    key: "hard_switch"
+    value: 1
+    label: "Bonus to a hard switch"
+  }
+}
+rule {
+  id: "W_CONFUSION"
+  name: "Oblivious, Own Tempo"
+  section: AI_SECTION_SWITCH_IN
+  text: "The foe has infatuation or confusion moves."
+  ability: ABILITY_OBLIVIOUS
+  ability: ABILITY_OWN_TEMPO
+}
+rule {
+  id: "W_SLEEP"
+  name: "Insomnia"
+  section: AI_SECTION_SWITCH_IN
+  text: "The foe has sleep moves."
+  ability: ABILITY_INSOMNIA
+}
+rule {
+  id: "W_WEATHER_LOCK"
+  name: "Cloud Nine, Air Lock"
+  section: AI_SECTION_SWITCH_IN
+  text: "The foe is using weather and the AI isn't."
+  ability: ABILITY_CLOUD_NINE
+  ability: ABILITY_AIR_LOCK
+}
+rule {
+  id: "W_LAWNMOWER"
+  name: "Lawnmower"
+  section: AI_SECTION_SWITCH_IN
+  text: "The same, for terrain."
+  ability: ABILITY_LAWNMOWER
+}
+rule {
+  id: "W_CLUELESS"
+  name: "Clueless"
+  section: AI_SECTION_SWITCH_IN
+  text: "The same, for weather, rooms and terrain."
+  ability: ABILITY_CLUELESS
+}
+rule {
+  id: "W_RECOVERY"
+  name: "Natural Cure, Regenerator"
+  section: AI_SECTION_SWITCH_IN
+  text: "It is statused or below 50%, but not into a bad matchup."
+  ability: ABILITY_NATURAL_CURE
+  ability: ABILITY_REGENERATOR
+}
+rule {
+  id: "W_TRAPPERS"
+  name: "Magnet Pull, Shadow Tag and other trappers"
+  section: AI_SECTION_SWITCH_IN
+  text: "The matchup is otherwise good (Magnet Pull against Steel), and not against Ghosts."
+  ability: ABILITY_MAGNET_PULL
+  ability: ABILITY_SHADOW_TAG
+  ability: ABILITY_SALT_CIRCLE
+  ability: ABILITY_WILDFIRE
+  ability: ABILITY_SAND_PIT
+}
+rule {
+  id: "W_STAT_DROPS"
+  name: "Defiant, Competitive, Run Away"
+  section: AI_SECTION_SWITCH_IN
+  text: "The foe uses stat drops."
+  ability: ABILITY_DEFIANT
+  ability: ABILITY_COMPETITIVE
+  ability: ABILITY_RUN_AWAY
+}
+rule {
+  id: "W_LIQUID_OOZE"
+  name: "Liquid Ooze"
+  section: AI_SECTION_SWITCH_IN
+  text: "The foe uses draining moves or Leech Seed."
+  ability: ABILITY_LIQUID_OOZE
+}
+rule {
+  id: "W_PLUS_MINUS"
+  name: "Plus, Minus"
+  section: AI_SECTION_SWITCH_IN
+  text: "An ally has one; three steps higher if it gives an ally a kill."
+  value {
+    key: "steps"
+    value: 3
+    label: "Steps higher for an ally kill"
+  }
+  ability: ABILITY_PLUS
+  ability: ABILITY_MINUS
+}
+rule {
+  id: "W_DOWNLOAD"
+  name: "Download"
+  section: AI_SECTION_SWITCH_IN
+  text: "Its better offense hits the foe's weaker defense."
+  ability: ABILITY_DOWNLOAD
+}
+rule {
+  id: "W_WEATHER"
+  name: "Weather abilities"
+  section: AI_SECTION_SWITCH_IN
+  text: "Their weather is up."
+  ability: ABILITY_SWIFT_SWIM
+  ability: ABILITY_CHLOROPHYLL
+  ability: ABILITY_SAND_RUSH
+  ability: ABILITY_SLUSH_RUSH
+}
+rule {
+  id: "W_FRISK"
+  name: "Frisk"
+  section: AI_SECTION_SWITCH_IN
+  text: "The foe has a Choice item, Throat Spray, Focus Sash or Swirly Glasses."
+  ability: ABILITY_FRISK
+}
+rule {
+  id: "W_DREAMS"
+  name: "Bad Dreams, Dreamcatcher"
+  section: AI_SECTION_SWITCH_IN
+  text: "The foe is asleep."
+  ability: ABILITY_BAD_DREAMS
+  ability: ABILITY_DREAMCATCHER
+}
+rule {
+  id: "W_UNNERVE"
+  name: "Unnerve"
+  section: AI_SECTION_SWITCH_IN
+  text: "The foe has Throat Spray or Focus Sash."
+  ability: ABILITY_UNNERVE
+}
+rule {
+  id: "W_DEFEATIST"
+  name: "Defeatist"
+  section: AI_SECTION_SWITCH_IN
+  text: "Set to post-KO step 6, unless the foe has boosting moves or on-KO abilities (Moxie)."
+  value {
+    key: "step"
+    value: 6
+    label: "Post-KO step"
+  }
+  ability: ABILITY_DEFEATIST
+}
+rule {
+  id: "W_MULTISCALE"
+  name: "Multiscale, Shadow Shield, Tera Shell"
+  section: AI_SECTION_SWITCH_IN
+  text: "Lower in sand, hail or non-Web hazards; healing back to 100% weighted up a little."
+  ability: ABILITY_MULTISCALE
+  ability: ABILITY_SHADOW_SHIELD
+  ability: ABILITY_TERA_SHELL
+}
+rule {
+  id: "W_SNOWBALL"
+  name: "Moxie, Pretentious, Soul-Heart, Forsaken Heart"
+  section: AI_SECTION_SWITCH_IN
+  text: "It sits in post-KO steps 1 to 6."
+  ability: ABILITY_MOXIE
+  ability: ABILITY_PRETENTIOUS
+  ability: ABILITY_SOUL_HEART
+  ability: ABILITY_FORSAKEN_HEART
+}
+rule {
+  id: "W_SUPPORT"
+  name: "Victory Star, Friend Guard and other ally boosts"
+  section: AI_SECTION_SWITCH_IN
+  text: "Always, a little (doubles)."
+  ability: ABILITY_VICTORY_STAR
+  ability: ABILITY_FRIEND_GUARD
+  ability: ABILITY_BATTERY
+  ability: ABILITY_POWER_SPOT
+  ability: ABILITY_JUNGLES_GUARD
+  ability: ABILITY_DRACO_MORALE
+}
+rule {
+  id: "W_DANCER"
+  name: "Dancer"
+  section: AI_SECTION_SWITCH_IN
+  text: "An ally has dance moves, or the foe has Quiver Dance, Victory Dance, Dragon Dance or similar in the stat it uses."
+  ability: ABILITY_DANCER
+}
+rule {
+  id: "W_LUNAR"
+  name: "Lunar Affinity"
+  section: AI_SECTION_SWITCH_IN
+  text: "An ally or foe has lunar moves."
+  ability: ABILITY_LUNAR_AFFINITY
+}
+rule {
+  id: "W_RECEIVER"
+  name: "Receiver"
+  section: AI_SECTION_SWITCH_IN
+  text: "An ally has Huge Power, Pure Power, Fur Coat, Fluffy, Fluffiest, Ice Scales, Color Change, Mystic Power or Feline Prowess."
+  ability: ABILITY_RECEIVER
+}
+rule {
+  id: "W_AIR_BLOWER"
+  name: "Air Blower, Spider Lair"
+  section: AI_SECTION_SWITCH_IN
+  text: "Unless Trick Room is up."
+  ability: ABILITY_AIR_BLOWER
+  ability: ABILITY_SPIDER_LAIR
+}
+rule {
+  id: "W_HAZARD_SETTERS"
+  name: "Scrapyard, Loose Quills, Loose Rocks, Toxic Debris"
+  section: AI_SECTION_SWITCH_IN
+  text: "Hazards aren't at max and the foe lacks Magic Bounce."
+  ability: ABILITY_SCRAPYARD
+  ability: ABILITY_LOOSE_QUILLS
+  ability: ABILITY_LOOSE_ROCKS
+  ability: ABILITY_TOXIC_DEBRIS
+}
+rule {
+  id: "W_WEATHER_HURT"
+  name: "Wonder Guard, Gale Wings and similar"
+  section: AI_SECTION_SWITCH_IN
+  text: "Lower in hail or sand when not immune."
+  ability: ABILITY_WONDER_GUARD
+  ability: ABILITY_GALE_WINGS
+}
+rule {
+  id: "W_FIELD_SETTERS"
+  name: "Atlas, Gravity Well, Inversion"
+  section: AI_SECTION_SWITCH_IN
+  text: "Always: it wants its effect up early."
+  ability: ABILITY_ATLAS
+  ability: ABILITY_GRAVITY_WELL
+  ability: ABILITY_INVERSE_ROOM
+}
+rule {
+  id: "W_TRICKSTER"
+  name: "Trickster"
+  section: AI_SECTION_SWITCH_IN
+  text: "Switch priority set as below when the foe is Choiced and can be Disabled."
+  value {
+    key: "priority"
+    value: 5
+    label: "Switch priority"
+  }
+  ability: ABILITY_TRICKSTER
+}
+rule {
+  id: "W_SUPPRESS"
+  name: "Suppress"
+  section: AI_SECTION_SWITCH_IN
+  text: "Switch priority set as below when the foe is Choiced and can be Tormented."
+  value {
+    key: "priority"
+    value: 7
+    label: "Switch priority"
+  }
+  ability: ABILITY_SUPPRESS
+}
+rule {
+  id: "W_OVERLORD"
+  name: "Supreme Overlord"
+  section: AI_SECTION_SWITCH_IN
+  text: "Can't be in post-KO steps 6 to 8 with fewer allies fainted than below; drops to 9 instead."
+  value {
+    key: "fainted"
+    value: 4
+    label: "Allies fainted"
+  }
+  ability: ABILITY_SUPREME_OVERLORD
+}
+rule {
+  id: "W_MINION"
+  name: "Minion Control"
+  section: AI_SECTION_SWITCH_IN
+  text: "Always."
+  ability: ABILITY_MINION_CONTROL
+}
+rule {
+  id: "W_PHANTOM_THIEF"
+  name: "Phantom Thief"
+  section: AI_SECTION_SWITCH_IN
+  text: "The foe has stat boosts, maybe enough to trigger a switch alone."
+  ability: ABILITY_PHANTOM_THIEF
+}
+rule {
+  id: "W_TWISTED_DIMENSION"
+  name: "Twisted Dimension"
+  section: AI_SECTION_SWITCH_IN
+  text: "Higher switch-in weight when the AI's team is slower: its Pokemon on the field moves after the foe's (moves last)."
+  ability: ABILITY_TWISTED_DIMENSION
+  note: "James, 2026-12-01."
+}
+rule {
+  id: "W_ABILITY_SPREAD"
+  name: "Wandering Spirit, Mummy, Lingering Aroma, Parasitic Spores, Blood Stain"
+  section: AI_SECTION_SWITCH_IN
+  text: "No list of good abilities to keep: when the AI has one of these and can give it away, it always does, and otherwise plays as normal. Pickpocket, Magician, Sticky Hold, Hospitality and Soothing Aroma get no rule."
+  ability: ABILITY_WANDERING_SPIRIT
+  ability: ABILITY_MUMMY
+  ability: ABILITY_LINGERING_AROMA
+  ability: ABILITY_PARASITIC_SPORES
+  ability: ABILITY_BLOOD_STAIN
+  note: "James, 2026-12-01."
+}
+
+# ---- Handled by the damage calc ----
+rule {
+  id: "CALC"
+  name: "Handled by the damage calc"
+  section: AI_SECTION_CALC
+  text: "Immunities, damage and stat changes the calc and the would-it-work check already see. Mold Breaker and Neutralizing Gas switch abilities off, so the calc skips them. Stench and other added effects add their effect's points."
+  ability: ABILITY_INSOMNIA
+  ability: ABILITY_ROCK_HEAD
+  ability: ABILITY_WEATHER_CONTROL
+  ability: ABILITY_OVERCOAT
+  ability: ABILITY_FORT_KNOX
+  ability: ABILITY_WONDER_SKIN
+  ability: ABILITY_OBLIVIOUS
+  ability: ABILITY_OWN_TEMPO
+  ability: ABILITY_SCRAPPY
+  ability: ABILITY_MAGIC_BOUNCE
+  ability: ABILITY_MIRROR_ARMOR
+  ability: ABILITY_CONTRARY
+  ability: ABILITY_UNAWARE
+  ability: ABILITY_PROTEAN
+  ability: ABILITY_LIBERO
+  ability: ABILITY_PATTERN_CHANGE
+  ability: ABILITY_IMPOSTER
+  ability: ABILITY_DISGUISE
+  ability: ABILITY_ICE_FACE
+  ability: ABILITY_COMATOSE
+  ability: ABILITY_TELEPATHY
+  ability: ABILITY_ANTICIPATION
+  ability: ABILITY_GALLANTRY
+  ability: ABILITY_GULP_MISSILE
+  ability: ABILITY_COSMIC_DAZE
+  ability: ABILITY_MOLD_BREAKER
+  ability: ABILITY_NEUTRALIZING_GAS
+  ability: ABILITY_STENCH
+}
+
+# ---- Update notes ----
+note {
+  version: "v2.65.4.2"
+  date: "2026-12-02"
+  text: "The rules start from the council's AI document v2 (Council Review, November 2026). Nothing is in the game's C code yet."
+}
+note {
+  version: "v2.65.4.2"
+  date: "2026-12-01"
+  text: "James answered the open questions: a kill needs a 65% chance; the race, switch and doubles values and the Fog lists stay; when the AI loses either way, a lasting status that weakens the foe beats attacking; the AI never expects the player to switch beyond Sucker Punch, Pursuit and Protect; it always Mega Evolves at once. New rules: Rapid Spin, lock-in moves (Discipline), Last Respects users wait."
+}
+note {
+  version: "v2.65.4.2"
+  date: "2026-12-01"
+  text: "James: kills in the same tier are a random pick, unless one is more than 10% less accurate than the most accurate (TIERS accuracy_gap replaces chance_step). New rule, Dying first: about to faint before it moves, it uses its priority attack, or switches to a Pokemon with a fast kill."
+}
+note {
+  version: "v2.65.4.2"
+  date: "2026-12-01"
+  text: "James: Twisted Dimension's 'slower' means its Pokemon moves after the foe's; Mummy and the other spreading abilities get no list (always given away, otherwise normal play); no Trick Room to undo the player's (too easy to exploit). New rules: Wish for a teammate, Surviving the switch-in."
+}
+note {
+  version: "v2.65.4.2"
+  date: "2026-12-01"
+  text: "James answered the last topics: self-dropping moves stay as written; Hospitality and Soothing Aroma get no rule; mono-type teams change nothing (4+ if ever needed); skills count as abilities. New rules: Disable, crit boosts, Psychic Noise and Heal Block, spread moves ignore evasion, trapped Pokemon pivot out, Quash (doubles), and Torment, Grudge, Spite and Ally Switch aren't used. Fear: a feared AI plays as if about to be KO'd; with the player feared it goes for priority and sets up only when their best switch-ins can't KO it."
+}
+note {
+  version: "v2.65.4.2"
+  date: "2026-12-01"
+  text: "The final document: Drenched (moves last in its bracket), Ghost-type Curse and Recycle written, Defog works like Rapid Spin unless the AI's own hazards are up, and a Rapid Spin or Defog user that doesn't lose its matchup is weighted up as a switch-in while hazards hurt the team."
+}

@@ -7621,90 +7621,95 @@ streak {
 facility {
   kind: TOWER
   silver {
-    species: SPECIES_ALAKAZAM
+    species: SPECIES_SNORLAX_REDUX
     item: ITEM_BRIGHT_POWDER
-    nature: NATURE_MODEST
-    iv: 24
-    hp_ev: 106
-    def_ev: 152
-    spe_ev: 152
-    spatk_ev: 100
-    move: MOVE_THUNDER_PUNCH
-    move: MOVE_FIRE_PUNCH
-    move: MOVE_ICE_PUNCH
-    move: MOVE_DISABLE
+    ability: ABILITY_WATER_ABSORB
+    nature: NATURE_BOLD
+    iv: 31
+    hp_ev: 252
+    def_ev: 128
+    spdef_ev: 128
+    move: MOVE_REFLECT
+    move: MOVE_LIFE_DEW
+    move: MOVE_RAIN_FLUSH
+    move: MOVE_SLUDGE_BOMB
   }
   silver {
-    species: SPECIES_ENTEI
-    item: ITEM_LUM_BERRY
-    nature: NATURE_LONELY
-    iv: 24
-    hp_ev: 100
+    species: SPECIES_DELPHOX
+    item: ITEM_TWISTED_SPOON
+    ability: ABILITY_EMANATE
+    nature: NATURE_MODEST
+    iv: 31
+    hp_ev: 20
     atk_ev: 152
     def_ev: 152
     spatk_ev: 100
     spdef_ev: 6
     move: MOVE_FIRE_BLAST
     move: MOVE_CALM_MIND
-    move: MOVE_RETURN
-    move: MOVE_ROAR
+    move: MOVE_ENERGY_WAVE
+    move: MOVE_CONFUSE_RAY
   }
   silver {
-    species: SPECIES_SNORLAX
-    item: ITEM_QUICK_CLAW
-    nature: NATURE_ADAMANT
-    iv: 24
-    hp_ev: 152
+    species: SPECIES_MEOWSTIC
+    item: ITEM_MEOWSTICITE
+    ability: ABILITY_PSYCHIC_SURGE
+    nature: NATURE_TIMID
+    iv: 31
     atk_ev: 152
     spatk_ev: 106
     spdef_ev: 100
-    move: MOVE_BODY_SLAM
-    move: MOVE_BELLY_DRUM
-    move: MOVE_YAWN
-    move: MOVE_SHADOW_BALL
+    move: MOVE_EXPANDING_FORCE
+    move: MOVE_NASTY_PLOT
+    move: MOVE_THUNDERBOLT
+    move: MOVE_DARK_PULSE
   }
   gold {
-    species: SPECIES_RAIKOU
-    item: ITEM_LUM_BERRY
+    species: SPECIES_SUICUNE
+    item: ITEM_LIGHT_CLAY
+    ability: ABILITY_NORTH_WIND
     nature: NATURE_MODEST
     iv: 31
     hp_ev: 158
     def_ev: 252
     spe_ev: 100
-    move: MOVE_THUNDERBOLT
-    move: MOVE_CALM_MIND
-    move: MOVE_REFLECT
-    move: MOVE_REST
+    move: MOVE_LIGHT_SCREEN
+    move: MOVE_SCALD
+    move: MOVE_ICE_BEAM
+    move: MOVE_FLIP_TURN
   }
   gold {
     species: SPECIES_LATIOS
-    item: ITEM_BRIGHT_POWDER
+    item: ITEM_LATIOSITE
+    ability: ABILITY_AVENGER
     nature: NATURE_MODEST
     iv: 31
     hp_ev: 252
     def_ev: 252
     spe_ev: 6
-    move: MOVE_PSYCHIC
-    move: MOVE_CALM_MIND
-    move: MOVE_RECOVER
-    move: MOVE_DRAGON_CLAW
+    move: MOVE_LUSTER_GLOW
+    move: MOVE_MYSTIC_DANCE
+    move: MOVE_DRACO_METEOR
+    move: MOVE_DRAGON_PULSE
   }
   gold {
-    species: SPECIES_SNORLAX
-    item: ITEM_CHESTO_BERRY
+    species: SPECIES_SLYDUCK
+    item: ITEM_LIFE_ORB
+    ability: ABILITY_FEARMONGER
     nature: NATURE_ADAMANT
     iv: 31
-    hp_ev: 252
     atk_ev: 252
-    spatk_ev: 6
-    move: MOVE_CURSE
-    move: MOVE_RETURN
-    move: MOVE_REST
-    move: MOVE_SHADOW_BALL
+    spdef_ev: 4
+    spe_ev: 252
+    move: MOVE_KNOCK_OFF
+    move: MOVE_TAUNT
+    move: MOVE_BRICK_BREAK
+    move: MOVE_CHEAP_SHOT
   }
 }
 facility {
   kind: DOME
+  closed: true
   silver {
     species: SPECIES_SWAMPERT
     item: ITEM_FOCUS_BAND
@@ -7789,6 +7794,7 @@ facility {
 }
 facility {
   kind: PALACE
+  closed: true
   silver {
     species: SPECIES_CROBAT
     item: ITEM_BRIGHT_POWDER
@@ -7872,6 +7878,7 @@ facility {
 }
 facility {
   kind: ARENA
+  closed: true
   silver {
     species: SPECIES_HERACROSS
     item: ITEM_SALAC_BERRY
@@ -8036,6 +8043,7 @@ facility {
 }
 facility {
   kind: PIKE
+  closed: true
   silver {
     species: SPECIES_SEVIPER
     item: ITEM_QUICK_CLAW
@@ -8118,6 +8126,7 @@ facility {
 }
 facility {
   kind: PYRAMID
+  closed: true
   silver {
     species: SPECIES_REGIROCK
     item: ITEM_QUICK_CLAW
