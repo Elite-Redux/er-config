@@ -37124,21 +37124,20 @@ trainer {
       move: MOVE_ASTONISH
     }
     mon {
-      species: SPECIES_NINETALES
-      item: ITEM_CHARCOAL
+      species: SPECIES_MISMAGIUS
+      item: ITEM_FOCUS_SASH
       nature: NATURE_TIMID
-      ability: ABILITY_FLAMING_SOUL
-      hp_ev: 4
+      ability: ABILITY_PRANKSTER
       spatk_ev: 252
       spe_ev: 252
-      move: MOVE_MOONBLAST
-      move: MOVE_MYSTICAL_FIRE
-      move: MOVE_AURA_SPHERE
-      move: MOVE_MEMENTO
+      move: MOVE_DESTINY_BOND
+      move: MOVE_ENERGY_WAVE
+      move: MOVE_HEX
+      move: MOVE_THUNDER_WAVE
     }
     mon {
       species: SPECIES_ORICORIO_SENSU
-      item: ITEM_FOCUS_SASH
+      item: ITEM_SITRUS_BERRY
       nature: NATURE_TIMID
       ability: ABILITY_TWO_STEP
       hp_ev: 4
