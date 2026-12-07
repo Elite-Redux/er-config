@@ -37124,21 +37124,20 @@ trainer {
       move: MOVE_ASTONISH
     }
     mon {
-      species: SPECIES_NINETALES
-      item: ITEM_CHARCOAL
+      species: SPECIES_MISMAGIUS
+      item: ITEM_FOCUS_SASH
       nature: NATURE_TIMID
-      ability: ABILITY_FLAMING_SOUL
-      hp_ev: 4
+      ability: ABILITY_PRANKSTER
       spatk_ev: 252
       spe_ev: 252
-      move: MOVE_MOONBLAST
-      move: MOVE_MYSTICAL_FIRE
-      move: MOVE_AURA_SPHERE
-      move: MOVE_MEMENTO
+      move: MOVE_DESTINY_BOND
+      move: MOVE_ENERGY_WAVE
+      move: MOVE_HEX
+      move: MOVE_THUNDER_WAVE
     }
     mon {
       species: SPECIES_ORICORIO_SENSU
-      item: ITEM_FOCUS_SASH
+      item: ITEM_SITRUS_BERRY
       nature: NATURE_TIMID
       ability: ABILITY_TWO_STEP
       hp_ev: 4
@@ -40846,22 +40845,22 @@ trainer {
       move: MOVE_BLIZZARD
     }
     mon {
-      species: SPECIES_SAWSBUCK
-      item: ITEM_LOADED_DICE
+      species: SPECIES_OBSTAGOON
+      item: ITEM_TOXIC_ORB
       nature: NATURE_ADAMANT
-      ability: ABILITY_ADAPTABILITY
+      ability: ABILITY_CHEAP_TACTICS
+      hp_ev: 252
       atk_ev: 252
-      spe_ev: 252
-      move: MOVE_FURY_ATTACK
-      move: MOVE_BULLET_SEED
-      move: MOVE_BERSERKER_HORN
-      move: MOVE_TRAILBLAZE
+      move: MOVE_LASH_OUT
+      move: MOVE_STRENGTH
+      move: MOVE_OBSTRUCT
+      move: MOVE_HEADBUTT
     }
     mon {
       species: SPECIES_TALONFLAME
       item: ITEM_PROTECTIVE_PADS
       nature: NATURE_ADAMANT
-      ability: ABILITY_BIG_PECKS
+      ability: ABILITY_PREDATOR
       hp_ev: 252
       atk_ev: 252
       spe_ev: 4
@@ -40897,17 +40896,16 @@ trainer {
       move: MOVE_PERISH_SONG
     }
     mon {
-      species: SPECIES_BANETTE
-      item: ITEM_BANETTITE
-      nature: NATURE_JOLLY
-      ability: ABILITY_CHEAP_TACTICS
-      hp_ev: 4
-      atk_ev: 252
-      spe_ev: 252
-      move: MOVE_ASTONISH
-      move: MOVE_RETURN
-      move: MOVE_PLAY_ROUGH
-      move: MOVE_SPECTRAL_THIEF
+      species: SPECIES_SNORLAX
+      item: ITEM_SNORLAXITE
+      nature: NATURE_RELAXED
+      ability: ABILITY_COMATOSE
+      def_ev: 252
+      spdef_ev: 252
+      move: MOVE_BODY_SLAM
+      move: MOVE_CONCOCTION
+      move: MOVE_YAWN
+      move: MOVE_HEAT_CRASH
     }
   }
   elite {

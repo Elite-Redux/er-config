@@ -1427,8 +1427,8 @@ species {
     }
     tutor: MOVE_BUG_BITE
     tutor: MOVE_ELECTROWEB
-    tutor: MOVE_STRING_SHOT
     tutor: MOVE_METEOROPATH_BALL
+    tutor: MOVE_STRING_SHOT
   }
   visuals {
     icon {
@@ -1550,9 +1550,9 @@ species {
     tutor: MOVE_COUNTER
     tutor: MOVE_ELECTROWEB
     tutor: MOVE_IRON_DEFENSE
+    tutor: MOVE_METEOROPATH_BALL
     tutor: MOVE_MIRROR_COAT
     tutor: MOVE_STRING_SHOT
-    tutor: MOVE_METEOROPATH_BALL
   }
   visuals {
     icon {
@@ -1640,6 +1640,7 @@ species {
       move: MOVE_CAMOUFLAGE
       move: MOVE_CAPTIVATE
       move: MOVE_SILVER_WIND
+      move: MOVE_ROUND
     }
     level {
       level: 24
@@ -1652,6 +1653,7 @@ species {
       level: 30
       move: MOVE_DREAM_EATER
       move: MOVE_TELEPORT
+      move: MOVE_WRING_OUT
     }
     level {
       level: 37
@@ -1676,6 +1678,7 @@ species {
     tutor: MOVE_HURRICANE
     tutor: MOVE_HYPER_BEAM
     tutor: MOVE_IRON_DEFENSE
+    tutor: MOVE_METEOROPATH_BALL
     tutor: MOVE_MIRROR_COAT
     tutor: MOVE_PSYBEAM
     tutor: MOVE_PSYCHIC
@@ -1694,7 +1697,7 @@ species {
     tutor: MOVE_WEATHER_BALL
     tutor: MOVE_WHIRLWIND
     tutor: MOVE_WING_ATTACK
-    tutor: MOVE_METEOROPATH_BALL
+    tutor: MOVE_HYPER_VOICE
   }
   visuals {
     icon {
@@ -13458,10 +13461,6 @@ species {
       level: 37
       move: MOVE_FISSURE
       move: MOVE_FLAIL
-    }
-    level {
-      level: 46
-      move: MOVE_BATON_PASS
     }
     tutor: MOVE_AGILITY
     tutor: MOVE_COVET
@@ -27599,7 +27598,6 @@ species {
       move: MOVE_LUCKY_CHANT
       move: MOVE_MOONLIGHT
       move: MOVE_SING
-      move: MOVE_BATON_PASS
     }
     level {
       level: 37
@@ -27772,7 +27770,6 @@ species {
     }
     level {
       level: 56
-      move: MOVE_BATON_PASS
       move: MOVE_HEALING_WISH
       move: MOVE_MEMENTO
       move: MOVE_PERISH_SONG
@@ -41961,7 +41958,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_BEAUTIFLY
-    level: 10
+    level: 18
   }
   learnset {
     level {
@@ -42226,7 +42223,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_DUSTOX
-    level: 10
+    level: 18
   }
   learnset {
     level {
@@ -63985,6 +63982,8 @@ species {
     tutor: MOVE_THUNDER_WAVE
     tutor: MOVE_VOLT_SWITCH
     tutor: MOVE_WILD_CHARGE
+    tutor: MOVE_FACADE
+    tutor: MOVE_BRAVADO
   }
   visuals {
     icon {
@@ -64129,6 +64128,8 @@ species {
     tutor: MOVE_THUNDER_WAVE
     tutor: MOVE_VOLT_SWITCH
     tutor: MOVE_WILD_CHARGE
+    tutor: MOVE_FACADE
+    tutor: MOVE_BRAVADO
   }
   visuals {
     icon {
@@ -64255,6 +64256,7 @@ species {
     tutor: MOVE_ELECTRIC_TERRAIN
     tutor: MOVE_FLASH
     tutor: MOVE_FORESIGHT
+    tutor: MOVE_KNOCK_OFF
     tutor: MOVE_LASER_FOCUS
     tutor: MOVE_LIGHT_SCREEN
     tutor: MOVE_MAGNET_RISE
@@ -64268,7 +64270,8 @@ species {
     tutor: MOVE_THUNDER_WAVE
     tutor: MOVE_VOLT_SWITCH
     tutor: MOVE_WILD_CHARGE
-    tutor: MOVE_KNOCK_OFF
+    tutor: MOVE_FACADE
+    tutor: MOVE_BRAVADO
   }
   visuals {
     icon {
@@ -88547,7 +88550,7 @@ species {
   ability: ABILITY_SHADOW_SHIELD
   ability: ABILITY_SHADOW_TAG
   innate: ABILITY_CLEAR_BODY
-  innate: ABILITY_STEELWORKER
+  innate: ABILITY_GUARDIAN_COAT
   innate: ABILITY_CURSED_BODY
   percent_female: 50
   learnset {
@@ -103976,7 +103979,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_VIVILLON
-    level: 12
+    level: 18
   }
   learnset {
     level {
@@ -107032,6 +107035,7 @@ species {
     tutor: MOVE_MIND_BREAK
     tutor: MOVE_MIRACLE_EYE
     tutor: MOVE_NASTY_PLOT
+    tutor: MOVE_NATURE_POWER
     tutor: MOVE_NIGHT_SLASH
     tutor: MOVE_PLUCK
     tutor: MOVE_PSYCHIC
@@ -107043,12 +107047,14 @@ species {
     tutor: MOVE_RETALIATE
     tutor: MOVE_STEALTH_ROCK
     tutor: MOVE_TAUNT
+    tutor: MOVE_TERRAIN_PULSE
     tutor: MOVE_TOPSY_TURVY
     tutor: MOVE_TRICK
     tutor: MOVE_TRICK_ROOM
     tutor: MOVE_X_SCISSOR
-    tutor: MOVE_TERRAIN_PULSE
-    tutor: MOVE_NATURE_POWER
+    tutor: MOVE_AURA_SPHERE
+    tutor: MOVE_FOCUS_BLAST
+    tutor: MOVE_POWER_GEM
   }
   visuals {
     icon {
@@ -107154,6 +107160,7 @@ species {
       move: MOVE_INSTRUCT
       move: MOVE_QUASH
       move: MOVE_STRENGTH
+      move: MOVE_SIGNAL_BEAM
     }
     level {
       level: 30
@@ -107195,6 +107202,7 @@ species {
     tutor: MOVE_MIND_BREAK
     tutor: MOVE_MIRACLE_EYE
     tutor: MOVE_NASTY_PLOT
+    tutor: MOVE_NATURE_POWER
     tutor: MOVE_NIGHT_SLASH
     tutor: MOVE_PLUCK
     tutor: MOVE_PSYCHIC
@@ -107206,12 +107214,14 @@ species {
     tutor: MOVE_RETALIATE
     tutor: MOVE_STEALTH_ROCK
     tutor: MOVE_TAUNT
+    tutor: MOVE_TERRAIN_PULSE
     tutor: MOVE_TOPSY_TURVY
     tutor: MOVE_TRICK
     tutor: MOVE_TRICK_ROOM
     tutor: MOVE_X_SCISSOR
-    tutor: MOVE_TERRAIN_PULSE
-    tutor: MOVE_NATURE_POWER
+    tutor: MOVE_AURA_SPHERE
+    tutor: MOVE_FOCUS_BLAST
+    tutor: MOVE_POWER_GEM
   }
   visuals {
     icon {
@@ -124258,7 +124268,7 @@ species {
   ability: ABILITY_DUAL_WIELD
   innate: ABILITY_TORRENT
   innate: ABILITY_SNIPER
-  innate: ABILITY_SNIPER
+  innate: ABILITY_SUPER_LUCK
   percent_female: 12.5
   learnset {
     level {
@@ -128471,7 +128481,7 @@ species {
   ability: ABILITY_TECHNICIAN
   innate: ABILITY_GRAPPLER
   innate: ABILITY_REGENERATOR
-  innate: ABILITY_WATER_GALE_WINGS
+  innate: ABILITY_AMPHIBIOUS
   percent_female: 50
   learnset {
     level {
@@ -143761,8 +143771,7 @@ species {
       move: MOVE_UPROAR
     }
     level {
-      level: 46
-      move: MOVE_BATON_PASS
+      level: 51
       move: MOVE_JAW_LOCK
     }
     tutor: MOVE_BITE
@@ -150447,8 +150456,7 @@ species {
       move: MOVE_EXPANDING_FORCE
     }
     level {
-      level: 46
-      move: MOVE_BATON_PASS
+      level: 51
       move: MOVE_LUNAR_DANCE
       move: MOVE_PSYCHO_BOOST
       move: MOVE_PSYCHO_WAVE
@@ -171077,7 +171085,7 @@ species {
   ability: ABILITY_MOTOR_DRIVE
   innate: ABILITY_LEVITATE
   innate: ABILITY_FURNACE
-  innate: ABILITY_SPECTRALIZE
+  innate: ABILITY_THIRDDEGREEBURN
   genderless: true
   form_shift_of: SPECIES_ROTOM
   visuals {
@@ -171136,7 +171144,7 @@ species {
   ability: ABILITY_MOTOR_DRIVE
   innate: ABILITY_LEVITATE
   innate: ABILITY_DAMP
-  innate: ABILITY_SPECTRALIZE
+  innate: ABILITY_IMMUNITY
   genderless: true
   no_flip: true
   form_shift_of: SPECIES_ROTOM
@@ -171197,7 +171205,7 @@ species {
   ability: ABILITY_MOTOR_DRIVE
   innate: ABILITY_LEVITATE
   innate: ABILITY_REFRIGERATOR
-  innate: ABILITY_SPECTRALIZE
+  innate: ABILITY_FROSTY_PRESCENCE
   genderless: true
   form_shift_of: SPECIES_ROTOM
   visuals {
@@ -171249,12 +171257,12 @@ species {
   spatk: 115
   spdef: 107
   spe: 86
-  ability: ABILITY_VOLT_ABSORB
   ability: ABILITY_AERODYNAMICS
+  ability: ABILITY_WIND_RIDER
   ability: ABILITY_MOTOR_DRIVE
   innate: ABILITY_WIND_RAGE
-  innate: ABILITY_WIND_RIDER
-  innate: ABILITY_SPECTRALIZE
+  innate: ABILITY_CLOUD_NINE
+  innate: ABILITY_SHIELD_DUST
   genderless: true
   form_shift_of: SPECIES_ROTOM
   visuals {
@@ -171401,12 +171409,12 @@ species {
   spatk: 115
   spdef: 107
   spe: 86
-  ability: ABILITY_TERAVOLT
   ability: ABILITY_SAP_SIPPER
   ability: ABILITY_HYPER_AGGRESSIVE
+  ability: ABILITY_MOTOR_DRIVE
   innate: ABILITY_LEVITATE
   innate: ABILITY_LAWNMOWER
-  innate: ABILITY_SPECTRALIZE
+  innate: ABILITY_CLEAR_BODY
   genderless: true
   form_shift_of: SPECIES_ROTOM
   visuals {
@@ -205396,7 +205404,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_BEEDRILL_REDUX
-    level: 10
+    level: 18
   }
   learnset {
     level {
