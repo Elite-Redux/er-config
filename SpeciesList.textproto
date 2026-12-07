@@ -1533,7 +1533,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_BUTTERFREE
-    level: 10
+    level: 18
   }
   learnset {
     level {
@@ -1924,7 +1924,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_BEEDRILL
-    level: 10
+    level: 18
   }
   learnset {
     level {
@@ -41934,7 +41934,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_BEAUTIFLY
-    level: 10
+    level: 18
   }
   learnset {
     level {
@@ -42198,7 +42198,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_DUSTOX
-    level: 10
+    level: 18
   }
   learnset {
     level {
@@ -103940,7 +103940,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_VIVILLON
-    level: 12
+    level: 18
   }
   learnset {
     level {
@@ -204991,7 +204991,7 @@ species {
   percent_female: 50
   evo {
     to: SPECIES_BEEDRILL_REDUX
-    level: 10
+    level: 18
   }
   learnset {
     level {
