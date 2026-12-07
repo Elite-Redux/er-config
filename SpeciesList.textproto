@@ -519,7 +519,7 @@ species {
   spe: 70
   ability: ABILITY_FLAME_BODY
   ability: ABILITY_PYROMANCY
-  ability: ABILITY_HALF_DRAKE
+  ability: ABILITY_DRACONIZE
   innate: ABILITY_BLAZE
   innate: ABILITY_FLASH_FIRE
   innate: ABILITY_SOLAR_POWER
@@ -660,7 +660,7 @@ species {
   spe: 85
   ability: ABILITY_FLAME_BODY
   ability: ABILITY_PYROMANCY
-  ability: ABILITY_HALF_DRAKE
+  ability: ABILITY_DRACONIZE
   innate: ABILITY_BLAZE
   innate: ABILITY_FLASH_FIRE
   innate: ABILITY_SOLAR_POWER
@@ -61462,9 +61462,9 @@ species {
   spatk: 45
   spdef: 55
   spe: 31
-  ability: ABILITY_GROUNDED
   ability: ABILITY_WATER_COMPACTION
   ability: ABILITY_STAMINA
+  ability: ABILITY_TECTONIZE
   innate: ABILITY_OVERGROW
   innate: ABILITY_SHELL_ARMOR
   innate: ABILITY_EARTHBOUND
@@ -61604,7 +61604,7 @@ species {
   spatk: 55
   spdef: 65
   spe: 41
-  ability: ABILITY_GROUNDED
+  ability: ABILITY_TECTONIZE
   ability: ABILITY_WATER_COMPACTION
   ability: ABILITY_STAMINA
   innate: ABILITY_OVERGROW
@@ -71100,14 +71100,14 @@ species {
   type2: TYPE_BUG
   hp: 60
   atk: 70
-  def: 100
+  def: 95
   spatk: 45
   spdef: 60
   spe: 70
-  ability: ABILITY_GROUNDED
+  ability: ABILITY_LOOTER
   ability: ABILITY_FATAL_PRECISION
   ability: ABILITY_GRIP_PINCER
-  innate: ABILITY_LOOTER
+  innate: ABILITY_DEVIATE
   innate: ABILITY_SHELL_ARMOR
   innate: ABILITY_POISON_TOUCH
   percent_female: 50
@@ -83958,7 +83958,7 @@ species {
   spdef: 50
   spe: 40
   ability: ABILITY_SHEER_FORCE
-  ability: ABILITY_METALLIC
+  ability: ABILITY_VITAL_SPIRIT
   ability: ABILITY_STAMINA
   innate: ABILITY_LONG_REACH
   innate: ABILITY_STEELWORKER
@@ -94301,7 +94301,7 @@ species {
   spe: 60
   ability: ABILITY_VOLT_ABSORB
   ability: ABILITY_DAMP
-  ability: ABILITY_AQUATIC
+  ability: ABILITY_AMPHIBIOUS
   innate: ABILITY_LEVITATE
   innate: ABILITY_GENERATOR
   innate: ABILITY_WATER_VEIL
@@ -94482,7 +94482,7 @@ species {
   spe: 40
   ability: ABILITY_ELECTROCYTES
   ability: ABILITY_DAMP
-  ability: ABILITY_AQUATIC
+  ability: ABILITY_AMPHIBIOUS
   innate: ABILITY_LEVITATE
   innate: ABILITY_SHOCKING_JAWS
   innate: ABILITY_COIL_UP
@@ -96431,7 +96431,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_BUG
-  type2: TYPE_STEEL
   hp: 50
   atk: 50
   def: 85
@@ -96732,7 +96731,7 @@ species {
   spdef: 99
   spe: 32
   ability: ABILITY_ARENA_TRAP
-  ability: ABILITY_AQUATIC
+  ability: ABILITY_AMPHIBIOUS
   ability: ABILITY_ELECTRIC_SURGE
   innate: ABILITY_UNAWARE
   innate: ABILITY_STATIC
@@ -103037,7 +103036,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_NORMAL
-  type2: TYPE_GROUND
   hp: 38
   atk: 36
   def: 38
@@ -114043,7 +114041,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_BUG
-  type2: TYPE_GROUND
   hp: 47
   atk: 55
   def: 45
@@ -142127,7 +142124,7 @@ species {
   spe: 65
   ability: ABILITY_SAND_GUARD
   ability: ABILITY_IRON_FIST
-  ability: ABILITY_GROUNDED
+  ability: ABILITY_TECTONIZE
   innate: ABILITY_EARTH_EATER
   innate: ABILITY_AFTERSHOCK
   innate: ABILITY_UNAWARE
@@ -145924,7 +145921,7 @@ species {
   spe: 10
   ability: ABILITY_SURPRISE
   ability: ABILITY_COWARD
-  ability: ABILITY_METALLIC
+  ability: ABILITY_STEELWORKER
   innate: ABILITY_GOOD_AS_GOLD
   innate: ABILITY_SUPER_LUCK
   innate: ABILITY_PRANKSTER
@@ -181566,7 +181563,7 @@ species {
   spe: 80
   ability: ABILITY_SURPRISE
   ability: ABILITY_COWARD
-  ability: ABILITY_METALLIC
+  ability: ABILITY_STEELWORKER
   innate: ABILITY_GOOD_AS_GOLD
   innate: ABILITY_SUPER_LUCK
   innate: ABILITY_PRANKSTER
