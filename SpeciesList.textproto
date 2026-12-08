@@ -167097,7 +167097,6 @@ species {
   randomizer_banned: BANNED_OTHER
   form_of: SPECIES_PIKACHU
   type: TYPE_ELECTRIC
-  type2: TYPE_NORMAL
   hp: 50
   atk: 80
   def: 50
@@ -167105,9 +167104,9 @@ species {
   spdef: 60
   spe: 120
   ability: ABILITY_ELECTROCYTES
-  ability: ABILITY_NORMALIZE
+  ability: ABILITY_PICKUP
   ability: ABILITY_FRISK
-  innate: ABILITY_PICKUP
+  innate: ABILITY_NORMALIZE
   innate: ABILITY_ANTICIPATION
   innate: ABILITY_UNAWARE
   percent_female: 100
@@ -167212,7 +167211,6 @@ species {
   randomizer_banned: BANNED_OTHER
   form_of: SPECIES_PIKACHU
   type: TYPE_ELECTRIC
-  type2: TYPE_STEEL
   hp: 50
   atk: 80
   def: 50
@@ -167220,9 +167218,9 @@ species {
   spdef: 60
   spe: 120
   ability: ABILITY_ELECTROCYTES
-  ability: ABILITY_POWER_METAL
+  ability: ABILITY_STEELY_SPIRIT
   ability: ABILITY_ARMOR_TAIL
-  innate: ABILITY_STEELY_SPIRIT
+  innate: ABILITY_POWER_METAL
   innate: ABILITY_BULLETPROOF
   innate: ABILITY_RHYTHMIC
   percent_female: 100
@@ -167329,7 +167327,6 @@ species {
   randomizer_banned: BANNED_OTHER
   form_of: SPECIES_PIKACHU
   type: TYPE_ELECTRIC
-  type2: TYPE_ICE
   hp: 50
   atk: 80
   def: 50
@@ -167337,9 +167334,9 @@ species {
   spdef: 60
   spe: 120
   ability: ABILITY_ELECTROCYTES
-  ability: ABILITY_REFRIGERATE
+  ability: ABILITY_DEEP_FREEZE
   ability: ABILITY_ICE_DEW
-  innate: ABILITY_DEEP_FREEZE
+  innate: ABILITY_REFRIGERATE
   innate: ABILITY_WATER_ABSORB
   innate: ABILITY_ICE_SCALES
   percent_female: 100
@@ -167448,7 +167445,6 @@ species {
   randomizer_banned: BANNED_OTHER
   form_of: SPECIES_PIKACHU
   type: TYPE_ELECTRIC
-  type2: TYPE_FAIRY
   hp: 50
   atk: 80
   def: 50
@@ -167456,9 +167452,9 @@ species {
   spdef: 60
   spe: 120
   ability: ABILITY_ELECTROCYTES
-  ability: ABILITY_PIXILATE
+  ability: ABILITY_ENCHANTED
   ability: ABILITY_COSTAR
-  innate: ABILITY_PIXIE_POWER
+  innate: ABILITY_PIXILATE
   innate: ABILITY_SUBDUE
   innate: ABILITY_SERENE_GRACE
   percent_female: 100
@@ -167568,7 +167564,6 @@ species {
   randomizer_banned: BANNED_OTHER
   form_of: SPECIES_PIKACHU
   type: TYPE_ELECTRIC
-  type2: TYPE_PSYCHIC
   hp: 50
   atk: 80
   def: 50
@@ -167576,9 +167571,9 @@ species {
   spdef: 60
   spe: 120
   ability: ABILITY_ELECTROCYTES
-  ability: ABILITY_EMANATE
+  ability: ABILITY_PSYCHIC_MIND
   ability: ABILITY_FOREWARN
-  innate: ABILITY_PSYCHIC_MIND
+  innate: ABILITY_EMANATE
   innate: ABILITY_INNER_FOCUS
   innate: ABILITY_TINTED_LENS
   percent_female: 100
@@ -167688,7 +167683,6 @@ species {
   randomizer_banned: BANNED_OTHER
   form_of: SPECIES_PIKACHU
   type: TYPE_ELECTRIC
-  type2: TYPE_FIGHTING
   hp: 50
   atk: 80
   def: 50
@@ -167696,9 +167690,9 @@ species {
   spdef: 60
   spe: 120
   ability: ABILITY_ELECTROCYTES
-  ability: ABILITY_FIGHT_SPIRIT
+  ability: ABILITY_FIGHTER
   ability: ABILITY_NO_GUARD
-  innate: ABILITY_FIGHTER
+  innate: ABILITY_FIGHT_SPIRIT
   innate: ABILITY_AERODYNAMICS
   innate: ABILITY_SCRAPPY
   percent_female: 100
