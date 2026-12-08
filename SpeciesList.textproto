@@ -164861,7 +164861,6 @@ species {
   id: SPECIES_PONYTA_GALARIAN
   form_of: SPECIES_PONYTA
   type: TYPE_PSYCHIC
-  type2: TYPE_FAIRY
   hp: 50
   atk: 85
   def: 55
