@@ -1213,3 +1213,15 @@ item {
   image: "metaphor_cloak"
   palette: "metaphor_cloak"
 }
+item {
+  id: ITEM_TRINITY_EMBLEM
+  name: "Trinity Emblem"
+  description: "Boosts Fire, Electric and Water by 20%"
+  talk_to_nurse_joy: true
+  grouping: POCKET_BATTLE
+  hold_effect: HOLD_EFFECT_TYPE_POWER
+  hold_effect_strength: 30
+  hold_effect_type: TYPE_FIRE
+  image: "trinity_emblem"
+  palette: "trinity_emblem"
+}
