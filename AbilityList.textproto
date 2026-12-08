@@ -5704,7 +5704,8 @@ ability {
 ability {
   id: ABILITY_WRESTLE_SHOWMAN
   name: "Wrestle Showman"
-  description: "Flying Press gains +10BP and inflicts Taunt."
+  description: "Flying Press + Sky Attack, +10BP and inflict Taunt."
+  expanded_description: "Flying Press + Sky Attack, +10BP and inflicts Taunt."
 }
 ability {
   id: ABILITY_FIRE_RULER

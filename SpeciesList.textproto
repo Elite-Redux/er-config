@@ -84502,10 +84502,10 @@ species {
   }
   type: TYPE_WATER
   type2: TYPE_GROUND
-  hp: 105
-  atk: 105
+  hp: 115
+  atk: 115
   def: 75
-  spatk: 105
+  spatk: 85
   spdef: 75
   spe: 74
   ability: ABILITY_SWIFT_SWIM
@@ -110746,11 +110746,11 @@ species {
   tier: 1
   evo {
     to: SPECIES_AVALUGG
-    level: 23
+    level: 37
   }
   evo {
     to: SPECIES_AVALUGG_HISUIAN
-    level: 23
+    level: 37
   }
   learnset {
     level {

@@ -194,14 +194,15 @@ moves {
   description: "Huge, impressive pincers grip and squeeze the foe. Very high crit ratio."
   short_description: "Grips the foe with large and powerful pincers."
   split: PHYSICAL
-  type: TYPE_BUG
   target: SELECTED
   power: 120
-  accuracy: 85
+  accuracy: 80
   pp: 5
   contact: true
   crit: HIGH
   mirror_move_affected: true
+  strong_jaw: true
+  keen_edge: true
 }
 moves {
   id: MOVE_GUILLOTINE
@@ -998,7 +999,7 @@ moves {
   mega_launcher: true
   tutor: TUTOR_ATTACK
   effect: EFFECT_DRENCH_HIT
-  effect_chance: 30
+  effect_chance: 10
 }
 moves {
   id: MOVE_SURF
@@ -4724,7 +4725,6 @@ moves {
   accuracy: 100
   pp: 5
   mirror_move_affected: true
-  mega_launcher: true
 }
 moves {
   id: MOVE_SKILL_SWAP
@@ -5363,13 +5363,11 @@ moves {
   accuracy: 100
   pp: 5
   mirror_move_affected: true
-  mega_launcher: true
   argument {
     effect {
       effect: MOVE_EFFECT_DRENCH
     }
   }
-  effect_chance: 10
 }
 moves {
   id: MOVE_SIGNAL_BEAM
@@ -7123,8 +7121,8 @@ moves {
   crit: HIGH
   mirror_move_affected: true
   keen_edge: true
-  horn: true
   tutor: TUTOR_ATTACK
+  horn: true
 }
 moves {
   id: MOVE_ZEN_HEADBUTT
@@ -7307,15 +7305,18 @@ moves {
   name: "Power Whip"
   short_name: "Power Whip"
   description: "The user violently whirls its vines or tentacles to lash at the foe."
-  short_description: "Violently lashes the foe with vines or tentacles."
+  short_description: "Violently lashes the foe with vines or tentacles. Hammer based."
+  effect: EFFECT_BLEED
   split: PHYSICAL
   type: TYPE_GRASS
   target: SELECTED
   power: 120
-  accuracy: 90
+  accuracy: 80
   pp: 10
+  effect_chance: 30
   contact: true
   mirror_move_affected: true
+  hammer: true
 }
 moves {
   id: MOVE_ROCK_WRECKER
@@ -7423,7 +7424,7 @@ moves {
   type: TYPE_ROCK
   target: SELECTED
   power: 100
-  accuracy: 90
+  accuracy: 85
   pp: 10
   effect_chance: 20
   crit: HIGH
@@ -12564,11 +12565,10 @@ moves {
   id: MOVE_EXCALIBUR
   name: "Excalibur"
   short_name: "Excalibur"
-  description: "Double damage on Dragons. High critical ratio. Keen Edge boost."
-  short_description: "Double damage on Dragon-types. High critical ratio."
+  description: "High critical ratio. Keen Edge boost."
+  short_description: "High critical ratio."
   custom_behavior {
   attack {
-      super_effective_vs: TYPE_DRAGON
       effect {
         move_effect {
           effect: MOVE_EFFECT_BLEED
@@ -12579,10 +12579,10 @@ moves {
   split: PHYSICAL
   type: TYPE_STEEL
   target: SELECTED
-  power: 120
+  power: 100
   accuracy: 80
   pp: 5
-  effect_chance: 20
+  effect_chance: 10
   contact: true
   crit: HIGH
   keen_edge: true
@@ -13337,7 +13337,7 @@ moves {
   id: MOVE_DIAMOND_BLADE
   name: "Diamond Blade"
   short_name: "DiamondBlade"
-  description: "Slashes with an unbreakable blade. 10% chance of Stealth Rocks. Keen Edge boost."
+  description: "Slashes with an unbreakable blade. Keen Edge boost."
   short_description: "Not done yet."
   effect: EFFECT_BLEED_HIT
   split: PHYSICAL
@@ -13350,7 +13350,7 @@ moves {
   contact: true
   mirror_move_affected: true
   keen_edge: true
-  uses_animation: MOVE_CUT
+  uses_animation: MOVE_STONE_AXE
 }
 moves {
   id: MOVE_VENOM_BOLT
@@ -16516,7 +16516,7 @@ moves {
   description: "The user retrieves its lost item and switches to an ally."
   short_description: "The user runs off the field in search of its lost item."
   effect: EFFECT_FETCH
-  split: PHYSICAL
+  split: STATUS
   type: TYPE_NORMAL
   target: SELECTED
   pp: 5
