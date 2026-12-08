@@ -13410,7 +13410,7 @@ species {
   ability: ABILITY_MOODY
   ability: ABILITY_BIG_PECKS
   innate: ABILITY_MULTI_HEADED
-  innate: ABILITY_GROUNDED
+  innate: ABILITY_VITAL_SPIRIT
   innate: ABILITY_MOXIE
   percent_female: 50
   tier: 4
@@ -79369,7 +79369,6 @@ species {
     pokemon_offset: 17
   }
   type: TYPE_WATER
-  type2: TYPE_FIGHTING
   hp: 75
   atk: 82
   def: 60
