@@ -17286,15 +17286,15 @@ species {
     }
     level {
       level: 24
-      move: MOVE_AMNESIA
       move: MOVE_CAPTIVATE
       move: MOVE_SUBMISSION
+      move: MOVE_MUD_BOMB
     }
     level {
       level: 37
       move: MOVE_BELCH
-      move: MOVE_STOCKPILE
       move: MOVE_TICKLE
+      move: MOVE_STOMPING_TANTRUM
     }
     level {
       level: 46
@@ -17330,6 +17330,8 @@ species {
     tutor: MOVE_TOXIC
     tutor: MOVE_WIDE_GUARD
     tutor: MOVE_WORK_UP
+    tutor: MOVE_EARTHQUAKE
+    tutor: MOVE_FIRE_PUNCH
   }
   visuals {
     icon {
@@ -58051,7 +58053,7 @@ species {
       move: MOVE_WATER_GUN
     }
     level {
-      level: 37
+      level: 51
       move: MOVE_SHELL_SMASH
     }
     tutor: MOVE_BLIZZARD
@@ -58184,7 +58186,6 @@ species {
       level: 37
       move: MOVE_BRINE
       move: MOVE_QUASH
-      move: MOVE_SHELL_SMASH
     }
     level {
       level: 46
@@ -58195,6 +58196,7 @@ species {
     level {
       level: 51
       move: MOVE_DEATHROLL
+      move: MOVE_SHELL_SMASH
     }
     tutor: MOVE_AGILITY
     tutor: MOVE_AQUA_TAIL
@@ -58331,7 +58333,6 @@ species {
       level: 37
       move: MOVE_BARRIER
       move: MOVE_BRINE
-      move: MOVE_SHELL_SMASH
     }
     level {
       level: 46
@@ -58342,6 +58343,7 @@ species {
     level {
       level: 51
       move: MOVE_DRAIN_BRAIN
+      move: MOVE_SHELL_SMASH
     }
     tutor: MOVE_ABSORB
     tutor: MOVE_AGILITY
@@ -63536,7 +63538,6 @@ species {
       move: MOVE_GROWL
       move: MOVE_ROUND
       move: MOVE_SKITTER_SMACK
-      move: MOVE_UPROAR
     }
     level {
       level: 17
@@ -63553,9 +63554,12 @@ species {
     level {
       level: 37
       move: MOVE_BOOMBURST
-      move: MOVE_ECHOED_VOICE
       move: MOVE_NATURAL_GIFT
-      move: MOVE_SYNCHRONOISE
+      move: MOVE_UPROAR
+    }
+    level {
+      level: 46
+      move: MOVE_ECHOED_VOICE
     }
     level {
       level: 51
@@ -63713,7 +63717,6 @@ species {
       move: MOVE_ROUND
       move: MOVE_SHARPEN
       move: MOVE_SKITTER_SMACK
-      move: MOVE_UPROAR
       move: MOVE_SONIC_BOOM
     }
     level {
@@ -63734,15 +63737,15 @@ species {
     level {
       level: 37
       move: MOVE_BOOMBURST
-      move: MOVE_ECHOED_VOICE
       move: MOVE_FELL_STINGER
       move: MOVE_FURY_CUTTER
       move: MOVE_NATURAL_GIFT
-      move: MOVE_SYNCHRONOISE
+      move: MOVE_UPROAR
     }
     level {
       level: 46
       move: MOVE_BUBBLE_BEAM
+      move: MOVE_ECHOED_VOICE
     }
     level {
       level: 51
@@ -72968,17 +72971,16 @@ species {
     }
     level {
       level: 24
-      move: MOVE_AMNESIA
       move: MOVE_CAPTIVATE
       move: MOVE_SUBMISSION
-      move: MOVE_COIL
+      move: MOVE_MUD_BOMB
     }
     level {
       level: 37
       move: MOVE_BELCH
       move: MOVE_BELLY_DRUM
-      move: MOVE_STOCKPILE
       move: MOVE_TICKLE
+      move: MOVE_STOMPING_TANTRUM
     }
     level {
       level: 46
@@ -73022,6 +73024,8 @@ species {
     tutor: MOVE_TOXIC
     tutor: MOVE_WIDE_GUARD
     tutor: MOVE_WORK_UP
+    tutor: MOVE_EARTHQUAKE
+    tutor: MOVE_FIRE_PUNCH
   }
   visuals {
     icon {
@@ -192262,7 +192266,6 @@ species {
       move: MOVE_SHARPEN
       move: MOVE_SNARL
       move: MOVE_DEFENSE_CURL
-      move: MOVE_INCITE
       move: MOVE_ROLLOUT
       move: MOVE_SPIN_OUT
     }
@@ -192290,6 +192293,7 @@ species {
     level {
       level: 46
       move: MOVE_FLAME_TONGUE
+      move: MOVE_INCITE
     }
     level {
       level: 51
@@ -192364,7 +192368,6 @@ species {
       move: MOVE_SHARPEN
       move: MOVE_SNARL
       move: MOVE_DEFENSE_CURL
-      move: MOVE_INCITE
       move: MOVE_ROLLOUT
       move: MOVE_SPIN_OUT
       move: MOVE_GUILLOTINE
@@ -192399,6 +192402,7 @@ species {
       level: 46
       move: MOVE_FLAME_TONGUE
       move: MOVE_BLAZING_TORQUE
+      move: MOVE_INCITE
     }
     level {
       level: 51
