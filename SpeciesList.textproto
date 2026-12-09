@@ -184234,6 +184234,7 @@ species {
   innate: ABILITY_HIGH_TIDE
   innate: ABILITY_3_GT_1
   percent_female: 50
+  heads: 3
   mega {
     from: SPECIES_TATSUGIRI
     item: ITEM_TATSUGIRINITE
