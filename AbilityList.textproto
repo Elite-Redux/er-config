@@ -5739,8 +5739,8 @@ ability {
 ability {
   id: ABILITY_VOLTRON
   name: "Voltron"
-  description: "Metallic + Battle Armor."
-  expanded_description: "Upon entering battle, adds Steel to the user's current typing. Incoming damage is reduced by 20% (x0.8), multiplicative with other damage reduction. Additionally, critical hits are blocked, functioning as regular hits and not activating on-crit effects like To The Bone's bleed."
+  description: "Multi-Headed + Battle Armor."
+  expanded_description: "Attack 2-3 times per move based on number of heads. Two-headed Pokemon strike twice (1st hit does 100%, 2nd does 25%), three-headed hit thrice (1st hit does 100%, 2nd does 20%, 3rd does 15%). Each hit rolls secondary effects independently (except flinch). Bypasses Fort Knox/Wonder Skin.  Incoming damage is reduced by 20% (x0.8), multiplicative with other damage reduction. Additionally, critical hits are blocked, functioning as regular hits and not activating on-crit effects like To The Bone\'s bleed."
 }
 ability {
   id: ABILITY_FIRES_WRATH

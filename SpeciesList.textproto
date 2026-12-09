@@ -130471,7 +130471,7 @@ species {
   spatk: 70
   spdef: 60
   spe: 75
-  ability: ABILITY_METALLIC
+  ability: ABILITY_BULLETPROOF
   ability: ABILITY_HUSTLE
   ability: ABILITY_FRIEND_GUARD
   innate: ABILITY_MIGHTY_HORN
@@ -182678,6 +182678,7 @@ species {
   innate: ABILITY_WARRIORS_SPEAR
   innate: ABILITY_VITAL_SPIRIT
   genderless: true
+  heads: 3
   mega {
     from: SPECIES_FALINKS
     item: ITEM_FALINKSITE
