@@ -309,7 +309,7 @@ ability {
 ability {
   id: ABILITY_KEEN_EYE
   name: "Keen Eye"
-  description: "Immune to acc drops.1.2x acc.Ignores Defensive boost."
+  description: "Immune to acc drops.1.2x acc. Ignores Defense boosts."
   expanded_description: "Prevents accuracy stat stage drops. All moves gain a 1.2x accuracy boost. Ignores Defense changes."
 }
 ability {
@@ -787,7 +787,7 @@ ability {
 ability {
   id: ABILITY_HEALER
   name: "Healer"
-  description: "50% chance to heal user or ally\'s status at the end of each turn."
+  description: "50% chance to heal user or ally's status at the end of each turn."
   expanded_description: "Gives a 30% chance to cure status conditions at the end of each turn for both the user and their ally if they are out in a double battle. Makes 2 separate checks for each Pokemon."
 }
 ability {
@@ -5740,7 +5740,7 @@ ability {
   id: ABILITY_VOLTRON
   name: "Voltron"
   description: "Multi-Headed + Battle Armor."
-  expanded_description: "Attack 2-3 times per move based on number of heads. Two-headed Pokemon strike twice (1st hit does 100%, 2nd does 25%), three-headed hit thrice (1st hit does 100%, 2nd does 20%, 3rd does 15%). Each hit rolls secondary effects independently (except flinch). Bypasses Fort Knox/Wonder Skin.  Incoming damage is reduced by 20% (x0.8), multiplicative with other damage reduction. Additionally, critical hits are blocked, functioning as regular hits and not activating on-crit effects like To The Bone\'s bleed."
+  expanded_description: "If two-headed: hit twice (2nd hit 25% damage). If three-headed: hit thrice (2nd hit 20% damage, 3rd hit 15% damage). Hits roll secondary effects independently (except flinch) and ignore Fort Knox/Wonder Skin. Reduce damage taken by 20% (multiplicative with other damage reduction), and turn incoming critical hits into normal hits."
 }
 ability {
   id: ABILITY_FIRES_WRATH
