@@ -309,8 +309,8 @@ ability {
 ability {
   id: ABILITY_KEEN_EYE
   name: "Keen Eye"
-  description: "Immune to accuracy drops. Grants a 1.2x accuracy boost."
-  expanded_description: "Prevents accuracy stat stage drops. All moves gain a 1.2x accuracy boost."
+  description: "Immune to acc drops.1.2x acc.Ignores Defensive boost."
+  expanded_description: "Prevents accuracy stat stage drops. All moves gain a 1.2x accuracy boost. Ignores Defense changes."
 }
 ability {
   id: ABILITY_HYPER_CUTTER
