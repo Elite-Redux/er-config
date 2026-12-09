@@ -63,7 +63,7 @@ item {
 item {
   id: ITEM_LIGHT_BALL
   name: "Light Ball"
-  description: "A hold item that raises the power of Pikachu and Raichu."
+  description: "A hold item that raises the power of Pikachu."
   grouping: POCKET_ITEMS
   hold_effect: HOLD_EFFECT_CUSTOM
   image: "light_ball"
