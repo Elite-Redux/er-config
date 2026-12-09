@@ -41670,7 +41670,7 @@ species {
   ability: ABILITY_MOMENTUM
   ability: ABILITY_GLUTTONY
   innate: ABILITY_FIELD_EXPLORER
-  innate: ABILITY_VIOLENT_RUSH
+  innate: ABILITY_PICKUP
   innate: ABILITY_QUICK_FEET
   percent_female: 50
   learnset {
@@ -58028,7 +58028,7 @@ species {
   spdef: 55
   spe: 32
   ability: ABILITY_GRIP_PINCER
-  ability: ABILITY_SIMPLE
+  ability: ABILITY_HYDRATION
   ability: ABILITY_WATER_VEIL
   innate: ABILITY_SHELL_ARMOR
   innate: ABILITY_STICKY_HOLD
@@ -66494,7 +66494,7 @@ species {
   ability: ABILITY_ANTICIPATION
   innate: ABILITY_FLOWER_GIFT
   innate: ABILITY_RIPEN
-  innate: ABILITY_SOLAR_FLARE
+  innate: ABILITY_OVERCOAT
   percent_female: 50
   learnset {
     level {
@@ -66962,9 +66962,9 @@ species {
   spdef: 66
   spe: 125
   ability: ABILITY_MONKEY_BUSINESS
-  ability: ABILITY_PICKUP
+  ability: ABILITY_LONG_REACH
   ability: ABILITY_UNBURDEN
-  innate: ABILITY_LONG_REACH
+  innate: ABILITY_PICKUP
   innate: ABILITY_TECHNICIAN
   innate: ABILITY_SKILL_LINK
   percent_female: 50
@@ -124136,7 +124136,7 @@ species {
   ability: ABILITY_DUAL_WIELD
   innate: ABILITY_TORRENT
   innate: ABILITY_SNIPER
-  innate: ABILITY_SUPER_LUCK
+  innate: ABILITY_KEEN_EYE
   percent_female: 12.5
   learnset {
     level {
@@ -173826,7 +173826,7 @@ species {
   spdef: 90
   spe: 102
   ability: ABILITY_HOSPITALITY
-  ability: ABILITY_CARETAKER
+  ability: ABILITY_HEALER
   ability: ABILITY_AROMA_VEIL
   innate: ABILITY_FUR_COAT
   innate: ABILITY_OVERCOAT
@@ -192342,14 +192342,14 @@ species {
   form_of: SPECIES_CETITAN
   type: TYPE_STEEL
   type2: TYPE_DARK
-  hp: 80
-  atk: 89
+  hp: 96
+  atk: 108
   def: 120
-  spatk: 62
-  spdef: 80
-  spe: 90
+  spatk: 41
+  spdef: 82
+  spe: 74
   ability: ABILITY_KEEN_EDGE
-  ability: ABILITY_LUMBERJACK
+  ability: ABILITY_STALL
   ability: ABILITY_HEMORRHAGE
   innate: ABILITY_MONSTER_HUNTER
   innate: ABILITY_DEEP_CUTS
@@ -196702,7 +196702,7 @@ species {
   ability: ABILITY_MERCILESS
   ability: ABILITY_SOLID_ROCK
   innate: ABILITY_LEAD_CLAWS
-  innate: ABILITY_ROCKY_EXTERIOR
+  innate: ABILITY_LIMBER
   innate: ABILITY_OVERCOAT
   percent_female: 50
   mega {
@@ -200722,7 +200722,7 @@ species {
   ability: ABILITY_CURIOUS_MEDICINE
   innate: ABILITY_IGNITION
   innate: ABILITY_FORTITUDE
-  innate: ABILITY_AERILATE
+  innate: ABILITY_LEVITATE
   percent_female: 50
   tier: 3
   evo {
@@ -200886,7 +200886,7 @@ species {
   ability: ABILITY_CURIOUS_MEDICINE
   innate: ABILITY_IGNITION
   innate: ABILITY_FOG_MACHINE
-  innate: ABILITY_AERILATE
+  innate: ABILITY_LEVITATE
   percent_female: 50
   tier: 3
   learnset {

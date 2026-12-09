@@ -14331,7 +14331,7 @@ moves {
   type: TYPE_GHOST
   target: SELECTED
   power: 130
-  accuracy: 100
+  accuracy: 90
   pp: 5
   effect_chance: 100
   mirror_move_affected: true
@@ -14878,21 +14878,13 @@ moves {
   short_name: "Make It Rain"
   description: "The user attacks by throwing coins. This lowers its SpAtk Money is earned."
   short_description: "The user attacks by throwing out a mass of coins Lower\'s user SPA"
-  effect: EFFECT_ARGUMENT_HIT
+  effect: EFFECT_OVERHEAT
   split: SPECIAL
   type: TYPE_STEEL
   target: BOTH
   power: 120
   accuracy: 95
   pp: 5
-  effect_chance: 100
-  argument {
-    effect {
-      effect: MOVE_EFFECT_SP_ATK_MINUS_1
-      affects_user: true
-      certain: true
-    }
-  }
   mirror_move_affected: true
   no_sheer_force: true
   uses_animation: MOVE_PAY_DAY
