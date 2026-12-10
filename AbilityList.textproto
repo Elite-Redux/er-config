@@ -94,7 +94,7 @@ ability {
   id: ABILITY_INSOMNIA
   name: "Insomnia"
   description: "Cannot fall asleep. Rest fails if used."
-  expanded_description: "Prevents falling asleep by any means, including sleep moves, abilities like Yawn, and other effects that cause sleep status. Rest will fail completely when used. If gained while asleep (via Worry Seed/Skill Swap), immediately wakes up. Can be bypassed by Mold Breaker and similar abilities. TEST"
+  expanded_description: "Prevents falling asleep by any means, including sleep moves, abilities like Yawn, and other effects that cause sleep status. Rest will fail completely when used. If gained while asleep (via Worry Seed/Skill Swap), immediately wakes up. Can be bypassed by Mold Breaker and similar abilities."
 }
 ability {
   id: ABILITY_COLOR_CHANGE
@@ -309,7 +309,7 @@ ability {
 ability {
   id: ABILITY_KEEN_EYE
   name: "Keen Eye"
-  description: "Immune to acc drops.1.2x acc. Ignores Defense boosts."
+  description: "Immune to acc drops. 1.2x acc. Ignores Defense boosts."
   expanded_description: "Prevents accuracy stat stage drops. All moves gain a 1.2x accuracy boost. Ignores Defense changes."
 }
 ability {
@@ -1068,7 +1068,7 @@ ability {
 ability {
   id: ABILITY_MEGA_LAUNCHER
   name: "Mega Launcher"
-  description: "Boosts Beam/Pump/Cannon/Shot/ Gun/Pulse, etc. moves by 1.3x."
+  description: "Boosts Beam/Pump/Cannon/Shot/Gun/Pulse, etc. moves by 1.3x."
   expanded_description: "Boosts pulse, beam, ball, and aura moves by 30%."
 }
 ability {
@@ -2087,7 +2087,7 @@ ability {
   id: ABILITY_NORTH_WIND
   name: "North Wind"
   description: "3 turns Aurora Veil on entry. Immune to Hail damage."
-  expanded_description: "Sets up Aurora Veil upon entering battle, cutting physical and special damage recieved by half for your entire team. Aurora Veil lasts 3 turns, or 5 turns with Light Clay. The user is also immune to Hail damage. Cannot trigger again if Aurora Veil is already active."
+  expanded_description: "Sets up Aurora Veil upon entering battle, cutting physical and special damage received by half for your entire team. Aurora Veil lasts 3 turns, or 5 turns with Light Clay. The user is also immune to Hail damage. Cannot trigger again if Aurora Veil is already active."
 }
 ability {
   id: ABILITY_OVERCHARGE
@@ -2477,7 +2477,7 @@ ability {
   id: ABILITY_DRACONIZE
   name: "Draconize"
   description: "Normal moves become Dragon. Dragon moves are empowered."
-  expanded_description: "Changes the user's Normal-type moves to Dragon-type. If the user is Dragon-type its Dragon-type moves deal neutal damage vs Fairy, otherwise it gains Dragon STAB."
+  expanded_description: "Changes the user's Normal-type moves to Dragon-type. If the user is Dragon-type, its Dragon-type moves deal neutral damage vs Fairy, otherwise it gains Dragon STAB."
 }
 ability {
   id: ABILITY_PRETTY_PRINCESS
@@ -2680,7 +2680,7 @@ ability {
 ability {
   id: ABILITY_FURNACE
   name: "Furnace"
-  description: "User gains +2 Speed when when hit by rocks."
+  description: "User gains +2 Speed when hit by rocks."
   expanded_description: "Furnace boosts Speed by +2 stages when hit by Rock-type moves or when switching in with Stealth Rock present."
 }
 ability {
@@ -4410,7 +4410,7 @@ ability {
   id: ABILITY_DEEP_CUTS
   name: "Deep Cuts"
   description: "Slashing moves have a 50% chance to inflict bleeding."
-  expanded_description: "Slashing have a 50% chance to inflict bleeding on hit. Bleeding causes 1/16 max HP damage per turn, prevents healing, and negates the effects of stat stages. Rock and Ghost types are immune to bleeding.immune to bleeding. Multihits roll the activation chance on each hit."
+  expanded_description: "Slashing have a 50% chance to inflict bleeding on hit. Bleeding causes 1/16 max HP damage per turn, prevents healing, and negates the effects of stat stages. Rock and Ghost types are immune to bleeding. Multihits roll the activation chance on each hit."
 }
 ability {
   id: ABILITY_LIFE_STEAL
@@ -4649,7 +4649,7 @@ ability {
   id: ABILITY_UNOWN_POWER
   name: "Unown Power"
   description: "Mystic Power + Hidden and Secret Power hit Super-effectively."
-  expanded_description: "Grants the 1.5x STAB damage bonus to all moves regardless of type matching. Does not boost moves that already receive a STAB bonus. Hidden/Secret Power is always super effective (x2).  Detailed Mechanical Explanation"
+  expanded_description: "Grants the 1.5x STAB damage bonus to all moves regardless of type matching. Does not boost moves that already receive a STAB bonus. Hidden/Secret Power is always super effective (x2). Detailed Mechanical Explanation."
 }
 ability {
   id: ABILITY_SUPER_SCOPE
@@ -4733,7 +4733,7 @@ ability {
   id: ABILITY_FRENZIED_PHANTOM
   name: "Frenzied Phantom"
   description: "Hyper Aggressive + Shadow Tag."
-  expanded_description: "Makes all attacks hit twice in succession. First hit deals 100%, second hit deals 25%. Each hit rolls secondary effects independently (except flinch). Prevents all non-Shadow Tag or Ghost-type foes from switching out. Pivot moves such as Volt Switch still allows them to switch"
+  expanded_description: "Makes all attacks hit twice in succession. First hit deals 100%, second hit deals 25%. Each hit rolls secondary effects independently (except flinch). Prevents all non-Shadow Tag or Ghost-type foes from switching out. Pivot moves such as Volt Switch still allow switches."
 }
 ability {
   id: ABILITY_DNA_SCRAMBLE
@@ -5229,7 +5229,7 @@ ability {
   id: ABILITY_AURORAS_GALE
   name: "Aurora's Gale"
   description: "Majestic Bird + North Wind."
-  expanded_description: "Boosts the user's Special Attack stat by 50%. Multiplicative with other damage boosts. Sets up Aurora Veil on entry, cutting physical and special damage recieved by half for your allies. Lasts 5 turns, or 8 turns with Light Clay. Immune to Hail damage."
+  expanded_description: "Boosts the user's Special Attack stat by 50%. Multiplicative with other damage boosts. Sets up Aurora Veil on entry, cutting physical and special damage received by half for your allies. Lasts 5 turns, or 8 turns with Light Clay. Immune to Hail damage."
 }
 ability {
   id: ABILITY_WINTER_THRONE
@@ -5773,7 +5773,7 @@ ability {
 ability {
   id: ABILITY_BACKSTREET_BOY
   name: "Backstreet Boy"
-  description: "Striker + Kicking moves are Dance moves and vise-versa."
+  description: "Striker + Kicking moves are Dance moves and vice versa."
 }
 ability {
   id: ABILITY_BACKFLIP
@@ -5870,7 +5870,7 @@ ability {
 ability {
   id: ABILITY_THUNDER_CLOUDS
   name: "Thunder Clouds"
-  description: "Triggers 35BP Tunderbolt after using a special move."
+  description: "Triggers 35BP Thunderbolt after using a special move."
 }
 ability {
   id: ABILITY_UNRELENTING
@@ -6132,7 +6132,7 @@ ability {
 ability {
   id: ABILITY_HEMORRHAGE
   name: "Hemorrhage"
-  description: "Supresses target's abilities when user inflicts bleeding."
+  description: "Suppresses target's abilities when user inflicts bleeding."
   expanded_description: "Negates the opponent's ability and innates when the user successfully inflicts bleed on them. Suppression wears off after they switch out."
 }
 ability {
@@ -6234,7 +6234,7 @@ ability {
   id: ABILITY_PACKEDICE
   name: "Packed Ice"
   description: "Boosts Defense sharply instead of being hit by Ice-type moves."
-  expanded_description: "Paked Ice grants immunity to Ice-type moves and boosts Defense by 2 stages when hit by Ice attacks."
+  expanded_description: "Packed Ice grants immunity to Ice-type moves and boosts Defense by 2 stages when hit by Ice attacks."
 }
 
 ability {
