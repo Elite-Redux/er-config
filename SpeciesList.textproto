@@ -106598,34 +106598,44 @@ species {
       move: MOVE_DISARMING_VOICE
       move: MOVE_LOVELY_BITE
       move: MOVE_PLAY_NICE
+      move: MOVE_POUNCE
     }
     level {
       level: 17
       move: MOVE_DOUBLE_SLAP
       move: MOVE_FIRE_FANG
       move: MOVE_SLAM
+      move: MOVE_LUNGE
     }
     level {
       level: 24
       move: MOVE_BELLY_DRUM
-      move: MOVE_BONK
       move: MOVE_ENDEAVOR
       move: MOVE_FAIRY_SPHERES
+      move: MOVE_ROUND
     }
     level {
       level: 37
       move: MOVE_WISH
+      move: MOVE_STRANGE_STEAM
     }
     level {
       level: 46
       move: MOVE_DOUBLE_EDGE
       move: MOVE_STICKY_WEB
+      move: MOVE_PARTY_FAVORS
+      move: MOVE_NATURAL_GIFT
     }
     level {
       level: 51
       move: MOVE_STAR_CRASH
     }
+    level {
+      level: 56
+      move: MOVE_BONK
+    }
     tutor: MOVE_BABY_DOLL_EYES
+    tutor: MOVE_BRAVADO
     tutor: MOVE_CHARM
     tutor: MOVE_COVET
     tutor: MOVE_DAZZLING_GLEAM
@@ -106639,7 +106649,11 @@ species {
     tutor: MOVE_NASTY_PLOT
     tutor: MOVE_PLAY_ROUGH
     tutor: MOVE_SWORDS_DANCE
-    tutor: MOVE_BRAVADO
+    tutor: MOVE_LEECH_LIFE
+    tutor: MOVE_NATURE_POWER
+    tutor: MOVE_FIRE_SPIN
+    tutor: MOVE_PIXIE_BEAM
+    tutor: MOVE_SEISMIC_TOSS
   }
   visuals {
     icon {
@@ -106743,33 +106757,41 @@ species {
       move: MOVE_DISARMING_VOICE
       move: MOVE_LOVELY_BITE
       move: MOVE_PLAY_NICE
+      move: MOVE_POUNCE
     }
     level {
       level: 17
       move: MOVE_DOUBLE_SLAP
       move: MOVE_FIRE_FANG
       move: MOVE_SLAM
-      move: MOVE_PARTY_FAVORS
+      move: MOVE_LUNGE
     }
     level {
       level: 24
       move: MOVE_BELLY_DRUM
-      move: MOVE_BONK
       move: MOVE_ENDEAVOR
       move: MOVE_FAIRY_SPHERES
+      move: MOVE_ROUND
     }
     level {
       level: 37
       move: MOVE_WISH
+      move: MOVE_STRANGE_STEAM
     }
     level {
       level: 46
       move: MOVE_DOUBLE_EDGE
       move: MOVE_STICKY_WEB
+      move: MOVE_PARTY_FAVORS
+      move: MOVE_NATURAL_GIFT
     }
     level {
       level: 51
       move: MOVE_STAR_CRASH
+    }
+    level {
+      level: 56
+      move: MOVE_BONK
     }
     tutor: MOVE_AURA_SPHERE
     tutor: MOVE_BABY_DOLL_EYES
@@ -106789,7 +106811,11 @@ species {
     tutor: MOVE_NASTY_PLOT
     tutor: MOVE_PLAY_ROUGH
     tutor: MOVE_SWORDS_DANCE
-    tutor: MOVE_METRONOME
+    tutor: MOVE_LEECH_LIFE
+    tutor: MOVE_NATURE_POWER
+    tutor: MOVE_FIRE_SPIN
+    tutor: MOVE_PIXIE_BEAM
+    tutor: MOVE_SEISMIC_TOSS
   }
   visuals {
     icon {
@@ -134580,6 +134606,7 @@ species {
       move: MOVE_AERIAL_ACE
       move: MOVE_FAKE_OUT
       move: MOVE_QUICK_GUARD
+      move: MOVE_BANEFUL_KICK
     }
     level {
       level: 37
@@ -151067,13 +151094,15 @@ species {
       move: MOVE_BELLY_DRUM
       move: MOVE_ENDEAVOR
       move: MOVE_FAIRY_SPHERES
-      move: MOVE_FLAME_TONGUE
+      move: MOVE_ROUND
+      move: MOVE_FLAME_BURST
     }
     level {
       level: 37
       move: MOVE_WISH
       move: MOVE_SIGNAL_BEAM
       move: MOVE_ROCK_SMASH
+      move: MOVE_STRANGE_STEAM
     }
     level {
       level: 46
@@ -151083,24 +151112,29 @@ species {
       move: MOVE_NATURAL_GIFT
       move: MOVE_TEMPER_FLARE
       move: MOVE_POP_MAYHEM
+      move: MOVE_SYRUP_BOMB
     }
     level {
       level: 51
       move: MOVE_STAR_CRASH
       move: MOVE_BERRY_SMASH
       move: MOVE_STUFF_CHEEKS
+      move: MOVE_ECHOED_VOICE
     }
     level {
       level: 56
       move: MOVE_BONK
       move: MOVE_OVERHEAT
     }
+    tutor: MOVE_AURA_SPHERE
     tutor: MOVE_BABY_DOLL_EYES
+    tutor: MOVE_BRAVADO
     tutor: MOVE_CHARM
     tutor: MOVE_COVET
     tutor: MOVE_DAZZLING_GLEAM
     tutor: MOVE_DRAINING_KISS
     tutor: MOVE_ENERGY_BALL
+    tutor: MOVE_ENERGY_WAVE
     tutor: MOVE_FACADE
     tutor: MOVE_FIRE_PUNCH
     tutor: MOVE_FLAME_CHARGE
@@ -151120,9 +151154,7 @@ species {
     tutor: MOVE_SEISMIC_TOSS
     tutor: MOVE_SWORDS_DANCE
     tutor: MOVE_TERRAIN_PULSE
-    tutor: MOVE_ENERGY_WAVE
-    tutor: MOVE_AURA_SPHERE
-    tutor: MOVE_BRAVADO
+    tutor: MOVE_FIRE_SPIN
   }
   visuals {
     icon {
@@ -178953,6 +178985,7 @@ species {
       move: MOVE_AERIAL_ACE
       move: MOVE_FAKE_OUT
       move: MOVE_QUICK_GUARD
+      move: MOVE_BANEFUL_KICK
     }
     level {
       level: 37
