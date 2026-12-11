@@ -15755,6 +15755,7 @@ species {
       move: MOVE_CHIP_AWAY
       move: MOVE_DRAGON_DANCE
       move: MOVE_WAVE_CRASH
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 51
@@ -15912,6 +15913,7 @@ species {
       move: MOVE_DRAGON_DANCE
       move: MOVE_ICE_HAMMER
       move: MOVE_WAVE_CRASH
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 51
@@ -20895,6 +20897,7 @@ species {
       level: 56
       move: MOVE_DRACO_METEOR
       move: MOVE_TRUMP_CARD
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 61
@@ -32278,6 +32281,10 @@ species {
       move: MOVE_SKULL_BASH
       move: MOVE_UPROAR
     }
+    level {
+      level: 51
+      move: MOVE_VISE_GRIP
+    }
     tutor: MOVE_BITE
     tutor: MOVE_CALM_MIND
     tutor: MOVE_CHARGE_BEAM
@@ -33197,6 +33204,7 @@ species {
     level {
       level: 51
       move: MOVE_FLAIL
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 56
@@ -33350,6 +33358,7 @@ species {
       level: 51
       move: MOVE_FISSURE
       move: MOVE_FLAIL
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 56
@@ -47718,6 +47727,7 @@ species {
       level: 51
       move: MOVE_SUCKER_PUNCH
       move: MOVE_SUPER_FANG
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 56
@@ -51687,6 +51697,7 @@ species {
       move: MOVE_FISSURE
       move: MOVE_FURY_CUTTER
       move: MOVE_SHORE_UP
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 51
@@ -51844,6 +51855,7 @@ species {
       move: MOVE_FISSURE
       move: MOVE_FURY_CUTTER
       move: MOVE_SHORE_UP
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 51
@@ -52016,6 +52028,7 @@ species {
       move: MOVE_FISSURE
       move: MOVE_FURY_CUTTER
       move: MOVE_SHORE_UP
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 51
@@ -54005,6 +54018,7 @@ species {
     level {
       level: 51
       move: MOVE_POWER_TRIP
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_AGILITY
     tutor: MOVE_BITE
@@ -54184,6 +54198,7 @@ species {
     level {
       level: 51
       move: MOVE_POWER_TRIP
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_AGILITY
     tutor: MOVE_BITE
@@ -55019,6 +55034,7 @@ species {
     level {
       level: 51
       move: MOVE_HEAD_SMASH
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_AQUA_RING
     tutor: MOVE_BUG_BITE
@@ -55172,6 +55188,7 @@ species {
       level: 51
       move: MOVE_GUILLOTINE
       move: MOVE_HEAD_SMASH
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_AQUA_RING
     tutor: MOVE_BUG_BITE
@@ -57431,6 +57448,10 @@ species {
       move: MOVE_FLAIL
       move: MOVE_LAST_RESORT
       move: MOVE_DOUBLE_EDGE
+    }
+    level {
+      level: 56
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_AURORA_BEAM
     tutor: MOVE_BITE
@@ -71778,6 +71799,7 @@ species {
     level {
       level: 46
       move: MOVE_WRING_OUT
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 51
@@ -93887,6 +93909,10 @@ species {
       move: MOVE_SHIFT_GEAR
       move: MOVE_SUPERCELL_SLAM
     }
+    level {
+      level: 51
+      move: MOVE_VISE_GRIP
+    }
     tutor: MOVE_CALTROPS
     tutor: MOVE_CHARGE_BEAM
     tutor: MOVE_DISCHARGE
@@ -94028,6 +94054,7 @@ species {
       level: 51
       move: MOVE_ELECTRO_SHOT
       move: MOVE_STEEL_BEAM
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_CALTROPS
     tutor: MOVE_CHARGE_BEAM
@@ -94161,6 +94188,7 @@ species {
       move: MOVE_ELECTRO_SHOT
       move: MOVE_SEARING_SHOT
       move: MOVE_STEEL_BEAM
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_CALTROPS
     tutor: MOVE_CHARGE_BEAM
@@ -98061,6 +98089,7 @@ species {
     tutor: MOVE_HEAT_WAVE
     tutor: MOVE_HURRICANE
     tutor: MOVE_HYPER_VOICE
+    tutor: MOVE_METEOROPATH_BALL
     tutor: MOVE_PLUCK
     tutor: MOVE_RETALIATE
     tutor: MOVE_ROOST
@@ -98071,7 +98100,7 @@ species {
     tutor: MOVE_WHIRLWIND
     tutor: MOVE_WING_ATTACK
     tutor: MOVE_ZEN_HEADBUTT
-    tutor: MOVE_METEOROPATH_BALL
+    tutor: MOVE_WEATHER_BALL
   }
   visuals {
     icon {
@@ -98205,6 +98234,7 @@ species {
     tutor: MOVE_GIGA_IMPACT
     tutor: MOVE_HEADBUTT
     tutor: MOVE_HEAT_WAVE
+    tutor: MOVE_HURRICANE
     tutor: MOVE_HYPER_BEAM
     tutor: MOVE_HYPER_VOICE
     tutor: MOVE_NIGHT_SLASH
@@ -98221,8 +98251,8 @@ species {
     tutor: MOVE_WHIRLWIND
     tutor: MOVE_WING_ATTACK
     tutor: MOVE_ZEN_HEADBUTT
-    tutor: MOVE_METRONOME
-    tutor: MOVE_HURRICANE
+    tutor: MOVE_WEATHER_BALL
+    tutor: MOVE_METEOROPATH_BALL
   }
   visuals {
     icon {
@@ -107992,6 +108022,7 @@ species {
       move: MOVE_TRUMP_CARD
       move: MOVE_WYRM_WIND
       move: MOVE_RAIN_FLUSH
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_AURA_SPHERE
     tutor: MOVE_AURORA_BEAM
@@ -113817,6 +113848,7 @@ species {
     level {
       level: 51
       move: MOVE_FLAIL
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_COUNTER
     tutor: MOVE_COVET
@@ -113934,6 +113966,7 @@ species {
     level {
       level: 51
       move: MOVE_FLAIL
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_COUNTER
     tutor: MOVE_COVET
@@ -114038,6 +114071,7 @@ species {
       level: 51
       move: MOVE_GUILLOTINE
       move: MOVE_STICKY_WEB
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_BUG_BITE
     tutor: MOVE_BUG_BUZZ
@@ -114142,6 +114176,7 @@ species {
       move: MOVE_GUILLOTINE
       move: MOVE_STICKY_WEB
       move: MOVE_ZAP_CANNON
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_BUG_BITE
     tutor: MOVE_BUG_BUZZ
@@ -114254,6 +114289,7 @@ species {
       move: MOVE_GUILLOTINE
       move: MOVE_STICKY_WEB
       move: MOVE_ZAP_CANNON
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 100
@@ -114377,6 +114413,7 @@ species {
     level {
       level: 51
       move: MOVE_HAMMER_ARM
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_BREAKING_SWIPE
     tutor: MOVE_BUBBLE
@@ -114499,6 +114536,7 @@ species {
       move: MOVE_HAMMER_ARM
       move: MOVE_ICE_HAMMER
       move: MOVE_AURORA_VEIL
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_AURORA_BEAM
     tutor: MOVE_BLIZZARD
@@ -126117,6 +126155,7 @@ species {
       level: 51
       move: MOVE_HEAD_SMASH
       move: MOVE_WAVE_CRASH
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 56
@@ -126368,6 +126407,7 @@ species {
     level {
       level: 56
       move: MOVE_SMITE
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 61
@@ -133648,6 +133688,7 @@ species {
       move: MOVE_OUTRAGE
       move: MOVE_SCALE_SHOT
       move: MOVE_WYRM_WIND
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 51
@@ -136112,6 +136153,7 @@ species {
       level: 51
       move: MOVE_SLACK_OFF
       move: MOVE_TIDY_UP
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 56
@@ -137329,6 +137371,7 @@ species {
       level: 46
       move: MOVE_POWDER
       move: MOVE_WISH
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 51
@@ -142687,7 +142730,6 @@ species {
       move: MOVE_FLAIL
       move: MOVE_REVERSAL
       move: MOVE_SKY_ATTACK
-      move: MOVE_UPPER_HAND
     }
     level {
       level: 51
@@ -143050,6 +143092,7 @@ species {
     level {
       level: 51
       move: MOVE_EXCALIBUR
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 61
@@ -143646,6 +143689,7 @@ species {
     level {
       level: 51
       move: MOVE_JAW_LOCK
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_BITE
     tutor: MOVE_CALM_MIND
@@ -150991,6 +151035,7 @@ species {
     level {
       level: 51
       move: MOVE_FLAIL
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 56
@@ -154712,6 +154757,7 @@ species {
       level: 51
       move: MOVE_POWER_TRIP
       move: MOVE_RAIN_FLUSH
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_AGILITY
     tutor: MOVE_BLIZZARD
@@ -158418,6 +158464,7 @@ species {
     level {
       level: 51
       move: MOVE_TIDY_UP
+      move: MOVE_VISE_GRIP
     }
     tutor: MOVE_AGILITY
     tutor: MOVE_COVET
@@ -185626,6 +185673,7 @@ species {
       level: 51
       move: MOVE_FISSURE
       move: MOVE_FLAIL
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 56
@@ -192441,6 +192489,7 @@ species {
       level: 51
       move: MOVE_EXCALIBUR
       move: MOVE_RIP_AND_TEAR
+      move: MOVE_VISE_GRIP
     }
     level {
       level: 56
