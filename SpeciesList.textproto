@@ -81011,6 +81011,7 @@ species {
     tutor: MOVE_COPYCAT
     tutor: MOVE_COUNTER
     tutor: MOVE_DIG
+    tutor: MOVE_DISABLE
     tutor: MOVE_FIRE_BLAST
     tutor: MOVE_FIRE_PUNCH
     tutor: MOVE_FIRE_SPIN
@@ -81031,8 +81032,7 @@ species {
     tutor: MOVE_TRICK
     tutor: MOVE_WILL_O_WISP
     tutor: MOVE_WORK_UP
-    tutor: MOVE_METRONOME
-    tutor: MOVE_DISABLE
+    tutor: MOVE_DOUBLE_LARIAT
   }
   visuals {
     icon {
@@ -81130,6 +81130,7 @@ species {
       move: MOVE_FIRE_PLEDGE
       move: MOVE_FLING
       move: MOVE_MORNING_SUN
+      move: MOVE_SEISMIC_FIST
     }
     level {
       level: 37
@@ -81142,6 +81143,8 @@ species {
       level: 46
       move: MOVE_INCINERATE
       move: MOVE_PARTING_SHOT
+      move: MOVE_STOMPING_TANTRUM
+      move: MOVE_TEMPER_FLARE
     }
     level {
       level: 51
@@ -81156,6 +81159,7 @@ species {
     tutor: MOVE_COPYCAT
     tutor: MOVE_COUNTER
     tutor: MOVE_DIG
+    tutor: MOVE_DISABLE
     tutor: MOVE_ENERGY_WAVE
     tutor: MOVE_FIRE_BLAST
     tutor: MOVE_FIRE_PUNCH
@@ -81179,8 +81183,7 @@ species {
     tutor: MOVE_TRICK
     tutor: MOVE_WILL_O_WISP
     tutor: MOVE_WORK_UP
-    tutor: MOVE_METRONOME
-    tutor: MOVE_DISABLE
+    tutor: MOVE_DOUBLE_LARIAT
   }
   visuals {
     icon {
@@ -201989,6 +201992,7 @@ species {
     tutor: MOVE_PLAY_ROUGH
     tutor: MOVE_RAIN_DANCE
     tutor: MOVE_RAPID_SPIN
+    tutor: MOVE_REFRESH
     tutor: MOVE_SAFEGUARD
     tutor: MOVE_SUNNY_DAY
     tutor: MOVE_SURF
@@ -202000,7 +202004,7 @@ species {
     tutor: MOVE_WEATHER_BALL
     tutor: MOVE_WHIRLPOOL
     tutor: MOVE_WHIRLWIND
-    tutor: MOVE_REFRESH
+    tutor: MOVE_ROOST
   }
   visuals {
     icon {
