@@ -194,6 +194,7 @@ moves {
   description: "Huge, impressive pincers grip and squeeze the foe. Very high crit ratio."
   short_description: "Grips the foe with large and powerful pincers."
   split: PHYSICAL
+  type: TYPE_NORMAL
   target: SELECTED
   power: 120
   accuracy: 80
